@@ -191,7 +191,8 @@
     "release-notes/0.1.56.md",
     "release-notes/0.1.561.md",
     "release-notes/0.2.0.md",
-    "docs/model-library-published.json"
+    "docs/model-library-published.json",
+    "release-notes/0.2.1.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -208,7 +209,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.0",
+  "generatedFromVersion": "0.2.1",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -442,8 +443,8 @@
     },
     {
       "path": "docs/distribution-resources.json",
-      "bytes": 43100,
-      "sha256": "5727de3aa212c647e01d46d3faec5fab69273d55913466c4d4d73dab17b36d83"
+      "bytes": 47807,
+      "sha256": "5c17b99d1e12bbdbfadc6997483f0c2c0e562ee35220381a0835720002d57519"
     },
     {
       "path": "docs/H3图片与视频示例.md",
@@ -561,6 +562,11 @@
       "sha256": "ee0ab35ab698e67d60ee21e2d3c2ef0d60a6f4ec53171dedddad8c9ac60d8beb"
     },
     {
+      "path": "docs/model-library-published.json",
+      "bytes": 94442,
+      "sha256": "728a3688b671bfb3e111a06b16c5527dc3c9f110647229559843e73e43ccb0ac"
+    },
+    {
       "path": "docs/performance-reference.json",
       "bytes": 15148,
       "sha256": "7baee77b36e0fb5d717ef1cf9c5e6d158f2e939248225546fda03cd6911a5137"
@@ -583,7 +589,7 @@
     {
       "path": "README.md",
       "bytes": 43371,
-      "sha256": "c8cd1de74d2cba0d727cfeb3b102be6915dea58fcf90d8ac552937eee59279d5"
+      "sha256": "9f469080ca101ac3c4da6cdd1e541dfa0698cb82a51be7943356a15c6f1af114"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -746,9 +752,9 @@
       "sha256": "f99f4b0955278e0bcdf36be0fc5371658020ba234d4613478ffa285b2fd81442"
     },
     {
-      "path": "docs/model-library-published.json",
-      "bytes": 94442,
-      "sha256": "728a3688b671bfb3e111a06b16c5527dc3c9f110647229559843e73e43ccb0ac"
+      "path": "release-notes/0.2.1.md",
+      "bytes": 2145,
+      "sha256": "2d9d32e2fd1e5d9517b854d4e32278d6b1f25ca8af173a21fcd1fffa0a803d77"
     }
   ],
   "auditResult": {
