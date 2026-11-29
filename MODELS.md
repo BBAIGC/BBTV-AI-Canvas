@@ -2,6 +2,8 @@
 
 [返回主页](README.md) · [统一资源库](https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx)（提取码 **rpmx**）· [完整文件清单](docs/model-distribution-inventory.json)
 
+[魔搭基础模型](https://modelscope.cn/models/BBAIGC/bbtv-basic-models) · [魔搭扩展与 3D 模型](https://modelscope.cn/models/BBAIGC/bbtv-model-library) · [按 SHA256 查询下载直链](docs/model-library-published.json)
+
 ## 先选功能，再准备依赖
 
 桌面安装包、推理引擎与模型权重分别准备。已存在的 ComfyUI 可以通过额外模型路径复用权重；同一 SHA256 文件无需重复下载或移动原文件。

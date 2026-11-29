@@ -1,0 +1,1986 @@
+{
+  "schemaVersion": 1,
+  "verifiedDate": "2026-11-29",
+  "repositories": [
+    {
+      "repository": "BBAIGC/bbtv-basic-models",
+      "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+    },
+    {
+      "repository": "BBAIGC/bbtv-model-library",
+      "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+    },
+    {
+      "repository": "BBAIGC/bbtv-model-library",
+      "revision": "152a92f706d3aff6974f80cf15e013427d3c9f0b"
+    },
+    {
+      "repository": "BBAIGC/bbtv-model-library",
+      "revision": "28041faa40b914923279ac1618a88ad6ddf63b92"
+    },
+    {
+      "repository": "BBAIGC/bbtv-model-library",
+      "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+    }
+  ],
+  "artifacts": [
+    {
+      "sha256": "eb4dd8c612cfd10f64f25b057e6e6bbcb5737c94a7372177e456dbf7579502f1",
+      "bytes": 13141730784,
+      "resourceIds": [
+        "file-006"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Krea%202%20Turbo/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+      "bytes": 5242467968,
+      "resourceIds": [
+        "file-013"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Krea%202%20Turbo/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+      "bytes": 253806246,
+      "resourceIds": [
+        "file-019"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Krea%202%20Turbo/vae/qwen_image_vae.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "e889202c41dafb67b10d67b97f0d8541508036a6090af23425a5c2615d03c47a",
+      "bytes": 20970379616,
+      "resourceIds": [
+        "file-020"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "2339acdf19bfe123f46b971ea35d367a84adb85de43627e1eceafa5a5b2b111e",
+      "bytes": 1956193000,
+      "resourceIds": [
+        "file-023"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/H3%20%E5%8A%A0%E9%80%9F-%E5%BB%B6%E9%95%BF%20LoRA/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+      "bytes": 15687142551,
+      "resourceIds": [
+        "file-025"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+      "bytes": 605254808,
+      "resourceIds": [
+        "file-026"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/minimax_h3_audio_vae_fp32.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "52a2c8c73583c86e4f41cdcce3a6ad0ea562987bc0bf3d60a0cef5f5c8e60c0e",
+      "bytes": 2811065184,
+      "resourceIds": [
+        "file-027"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/minimax_h3_video_vae_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "79408fc23203bf161faa957c4a602cc40521ed2235a72d976bd9d375e6644611",
+      "bytes": 1655992,
+      "resourceIds": [
+        "file-031"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/OmniSR%20X2/upscale_models/OmniSR_X2_DIV2K.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "1e294faf15188e06fcb72ce09652e8fb7368bd77b8dd794b5b39fe77d610681b",
+      "bytes": 811,
+      "resourceIds": [
+        "file-033"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/Qwen-Image-vae-2d/config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "1dd2c67f3f29734d48709513ed181d4f351966d76ba95f77a5cff8e1daf547fa",
+      "bytes": 178418892,
+      "resourceIds": [
+        "file-034"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/Qwen-Image-vae-2d/diffusion_pytorch_model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "63b2f423eafae1f684ca860eb8fd0e81aa5fac858397f783d8f337871241c281",
+      "bytes": 816,
+      "resourceIds": [
+        "file-035"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/args.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "bdcaa81e4c675b6074de643e27daafe73eb8125d4d0264d1bf30a004e9644b71",
+      "bytes": 5576385424,
+      "resourceIds": [
+        "file-036"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/checkpoints/ema_model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "e6229a9534958a9e38e75ee330f172f19aaa42e2426b3d6ced8d12e7da8c4f5e",
+      "bytes": 1217506936,
+      "resourceIds": [
+        "file-037"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/dinov2_vitl14.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "19344bb025d591a322221e48c8e9de40801d0e1226fa04e83b231a973b0e6766",
+      "bytes": 620,
+      "resourceIds": [
+        "file-038"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/VOSR2/vosr2/VOSR2/source_revision.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "05f662501f8bd45607b079723a3e238a4e888fd085a10a53f4057a0e250f6934",
+      "bytes": 921704448,
+      "resourceIds": [
+        "file-067"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-9b-aggressive/models/blobs/sha256-05f662501f8bd45607b079723a3e238a4e888fd085a10a53f4057a0e250f6934",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "c0ba7beb68fd3fe47891bd549486d38dcf62d00817296ea314ad37017f5a4986",
+      "bytes": 7359259008,
+      "resourceIds": [
+        "file-088"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-9b-aggressive/models/blobs/sha256-c0ba7beb68fd3fe47891bd549486d38dcf62d00817296ea314ad37017f5a4986",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "d76249796d274ef9d7969be814b24c5737eb4c31270c8c19e30c71832066f168",
+      "bytes": 115,
+      "resourceIds": [
+        "file-090"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-9b-aggressive/models/blobs/sha256-d76249796d274ef9d7969be814b24c5737eb4c31270c8c19e30c71832066f168",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "2e19e3622649590a54b6de19b6b3e60304f7d1b7701e35ecc03d575f3e110449",
+      "bytes": 700,
+      "resourceIds": [
+        "file-105"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-9b-aggressive/models/manifests/registry.ollama.ai/library/uncensored-qwen3.5/9b-aggressive",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+      "bytes": 375042383,
+      "resourceIds": [
+        "file-113"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/06-%E6%8A%A0%E5%9B%BE%E5%88%86%E5%B1%82%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/SAM%20ViT-B%20-%20ViT-H/sams/sam_vit_b_01ec64.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        }
+      ]
+    },
+    {
+      "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+      "bytes": 17604,
+      "resourceIds": [
+        "file-132",
+        "file-136",
+        "file-142"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/LICENSE",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/Character-Swap-H3-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/MiniMax-H3-Community-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/pika-license-fixed.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "resourceIds": [
+        "file-134"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models/resolve/ad18584388f3be888c6f98ba44117576bbf3d8be/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/OmniSR%20X2/licenses/LICENSE",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-basic-models",
+          "repository": "BBAIGC/bbtv-basic-models",
+          "revision": "ad18584388f3be888c6f98ba44117576bbf3d8be"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20%E7%9B%B8%E6%9C%BA%E6%8E%A7%E5%88%B6%20V2/licenses/Qwen21-Multiple-Angles-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "f96738d8116d78b7316b57c663d8c98591ddafab7488f48e3099b7655e34ab6f",
+      "bytes": 10164655808,
+      "resourceIds": [
+        "file-007"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/diffusion_models/moss_image_sft_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8144a0182964aa8403ad6dbc011db837304167d235161b9aabaa8532e967314c",
+      "bytes": 7256787829,
+      "resourceIds": [
+        "file-009"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%20Image%202.1%20Turbo/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "996a67d3ff666946b1c25cbc16d1b1918b6cc0ac166309e23fe3b3d830263dee",
+      "bytes": 12309866400,
+      "resourceIds": [
+        "file-010"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Z-Image/diffusion_models/z_image_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "2407613050b809ffdff18a4ac99af83ea6b95443ecebdf80e064a79c825574a6",
+      "bytes": 12309866400,
+      "resourceIds": [
+        "file-011"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Z-Image%20Turbo/diffusion_models/z_image_turbo_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "7e6e9f08d598f829cb940e60ac0c698e1f1c27a47daffd7e598cd78c78b4cc53",
+      "bytes": 19306312328,
+      "resourceIds": [
+        "file-012"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/text_encoders/qwen3.5_9b_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f",
+      "bytes": 9350798360,
+      "resourceIds": [
+        "file-014"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a",
+      "bytes": 8044982048,
+      "resourceIds": [
+        "file-015"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/text_encoders/qwen_3_4b.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+      "bytes": 335304388,
+      "resourceIds": [
+        "file-016"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/ae.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b",
+      "bytes": 249521340,
+      "resourceIds": [
+        "file-017"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/flux2-vae_small.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+      "bytes": 675509688,
+      "resourceIds": [
+        "file-018"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/qwen_image_2.1_vae_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+      "bytes": 20970379616,
+      "resourceIds": [
+        "file-021"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "c396a9a06f58399e9df9754b18299818d84a2ddd371724ba48fe4a41221437dc",
+      "bytes": 1956192992,
+      "resourceIds": [
+        "file-022"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/H3%20%E5%8A%A0%E9%80%9F-%E5%BB%B6%E9%95%BF%20LoRA/loras/minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "28f3d41d1905f57bb64ac72e7b2d92d5d86cb8e333ac9243923bdd65486ec41e",
+      "bytes": 63103776,
+      "resourceIds": [
+        "file-024"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/H3%20%E5%8A%A0%E9%80%9F-%E5%BB%B6%E9%95%BF%20LoRA/loras/minimax_h3_temporal_expansion_step375_r16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+      "bytes": 501324814,
+      "resourceIds": [
+        "file-028",
+        "file-032"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/SeedVR2%203B/SEEDVR2/ema_vae_fp16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/vae/seedvr2_ema_vae_fp16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "3bf1e43ebedd570e7e7a0b1b60d6a02e105978f505c8128a241cde99a8240cff",
+      "bytes": 3391544696,
+      "resourceIds": [
+        "file-029"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/SeedVR2%203B/SEEDVR2/seedvr2_ema_3b_fp8_e4m3fn.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "c3dec8bcc5916843a8a858572970597462e1f2dc598d6dfd818f6cd40f53a157",
+      "bytes": 3458259704,
+      "resourceIds": [
+        "file-030"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/diffusion_models/seedvr2_3b_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+      "bytes": 84141911,
+      "resourceIds": [
+        "file-039"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Demucs%20HTDemucs/demucs/955717e8-8726e21a.th",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "181187b6057906bd960bc7f938d0b7a16652509776a0d52c4885b4ae5ccda0ea",
+      "bytes": 3640,
+      "resourceIds": [
+        "file-040"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/README.md",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "2e714c787c8edb98b05432685cddb634add2de4d4e645f653d68251ef72ba011",
+      "bytes": 4494,
+      "resourceIds": [
+        "file-041"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+      "bytes": 245,
+      "resourceIds": [
+        "file-042",
+        "file-049"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/generation_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/generation_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "bytes": 1671839,
+      "resourceIds": [
+        "file-043",
+        "file-050"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/merges.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/merges.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "180b3b10eb1c9f1b4db7806d5475bae3071c0243c299d49926bab1da3b6946f6",
+      "bytes": 1829344272,
+      "resourceIds": [
+        "file-044"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+      "bytes": 127,
+      "resourceIds": [
+        "file-045",
+        "file-052"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/preprocessor_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/preprocessor_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+      "bytes": 7344,
+      "resourceIds": [
+        "file-046",
+        "file-061"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/tokenizer_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/tokenizer_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "bytes": 2776833,
+      "resourceIds": [
+        "file-047",
+        "file-062"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-Base/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/vocab.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/vocab.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "81aca2b6fac304944d8acf345272d8a9a727d5fc2e2e66b222ab4729340c7455",
+      "bytes": 4908,
+      "resourceIds": [
+        "file-048"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "bc3c7e785eb961179c25450d1acff03f839e0002f2f3a5aeb67b5735c0fa2adb",
+      "bytes": 1811626576,
+      "resourceIds": [
+        "file-051"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+      "bytes": 2336,
+      "resourceIds": [
+        "file-053",
+        "file-054"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/speech_tokenizer/config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+      "bytes": 76,
+      "resourceIds": [
+        "file-055",
+        "file-056"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/speech_tokenizer/configuration.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/configuration.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+      "bytes": 682293092,
+      "resourceIds": [
+        "file-057",
+        "file-058"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/speech_tokenizer/model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/model.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+      "bytes": 234,
+      "resourceIds": [
+        "file-059",
+        "file-060"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-CustomVoice/speech_tokenizer/preprocessor_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/Qwen3-TTS-12Hz-0.6B-CustomVoice/qwen-tts/Qwen3-TTS-12Hz-0.6B-Base/speech_tokenizer/preprocessor_config.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "f71e239ba36705564b5bf2d2ffd07eece07b8e3f2bbf6d2c99d8df856339ac19",
+      "bytes": 1855,
+      "resourceIds": [
+        "file-063"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/SenseVoice%20Small/sensevoice-small/config.yaml",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "e6cae166cba6ce6c4b7556706829e653e77a80ac33956f9bf7953f28daa52c01",
+      "bytes": 937615562,
+      "resourceIds": [
+        "file-064"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/SenseVoice%20Small/sensevoice-small/model.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "a2594fc1474e78973149cba8cd1f603ebed8c39c7decb470631f66e70ce58e97",
+      "bytes": 352064,
+      "resourceIds": [
+        "file-065"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/04-%E9%9F%B3%E9%A2%91%E9%85%8D%E9%9F%B3/SenseVoice%20Small/sensevoice-small/tokens.json",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "20f018da5e1c0182701dc6a92a0eaa93f332b6cf3f36bb9c5d35e4768e29f2f0",
+      "bytes": 118,
+      "resourceIds": [
+        "file-072"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/models/blobs/sha256-20f018da5e1c0182701dc6a92a0eaa93f332b6cf3f36bb9c5d35e4768e29f2f0",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "40cd5fd37e47267f4b15d30702807d93fff3402e7a3d393e28dcce2c77b50c95",
+      "bytes": 117,
+      "resourceIds": [
+        "file-074"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/models/blobs/sha256-40cd5fd37e47267f4b15d30702807d93fff3402e7a3d393e28dcce2c77b50c95",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "5681b690bcb8eb10cd28d62d078cb4e01521a3ea4880a3fc7d54de72de2dd142",
+      "bytes": 931146624,
+      "resourceIds": [
+        "file-076"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.8-27b-aggressive-q3_k_p/models/blobs/sha256-5681b690bcb8eb10cd28d62d078cb4e01521a3ea4880a3fc7d54de72de2dd142",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "72d1629343d2d70f5811ba495ccdab7237dbf5cefda9d30ffc3675355c9e588e",
+      "bytes": 115,
+      "resourceIds": [
+        "file-081"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-4b-aggressive/models/blobs/sha256-72d1629343d2d70f5811ba495ccdab7237dbf5cefda9d30ffc3675355c9e588e",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "a94c61c09809ee3119593ecd85e6521840d409b29c871a0b18ad679381165c74",
+      "bytes": 115,
+      "resourceIds": [
+        "file-085"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-2b-aggressive/models/blobs/sha256-a94c61c09809ee3119593ecd85e6521840d409b29c871a0b18ad679381165c74",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "fab37563334149096ae5ab36112ac78a885f144d6f494224426f9d8eac72bd71",
+      "bytes": 118,
+      "resourceIds": [
+        "file-095"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.8-27b-aggressive-q3_k_p/models/blobs/sha256-fab37563334149096ae5ab36112ac78a885f144d6f494224426f9d8eac72bd71",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "db4e63d625617833fdbb39ca0fcac0052c9bf7761bf2cfef207cc48cc54a090b",
+      "bytes": 700,
+      "resourceIds": [
+        "file-100"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3-vl-8b-aggressive/models/manifests/registry.ollama.ai/library/uncensored-qwen3-vl/8b-aggressive",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "3ba5a933c02371362fb7106264222534de5503a735d4def0a5ea91d665966967",
+      "bytes": 696,
+      "resourceIds": [
+        "file-101"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3-vl-8b-balanced/models/manifests/registry.ollama.ai/library/uncensored-qwen3-vl/8b-balanced",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "fadb9547651f961aa41169a65b893ca0891f547446b12a6cd0989684623f93b3",
+      "bytes": 704,
+      "resourceIds": [
+        "file-102"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-27b-aggressive-q3_k_m/models/manifests/registry.ollama.ai/library/uncensored-qwen3.5/27b-aggressive-q3_k_m",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "61b7b2cb8ffe28a7d3b2c69e5ae2bee7db8edf2e82ce170287f810f62f895740",
+      "bytes": 477,
+      "resourceIds": [
+        "file-103"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-2b-aggressive/models/manifests/registry.ollama.ai/library/uncensored-qwen3.5/2b-aggressive",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "0f492ca5fcb449c2199464c673edf5ff0e08bcbcf70ce92958e9912b9e150e4c",
+      "bytes": 700,
+      "resourceIds": [
+        "file-104"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.5-4b-aggressive/models/manifests/registry.ollama.ai/library/uncensored-qwen3.5/4b-aggressive",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "e0dff5028046f258add91a12326cb61ae75b924b8f069a7ff81ba5f2fca6842d",
+      "bytes": 704,
+      "resourceIds": [
+        "file-106"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.6-27b-aggressive-q3_k_p/models/manifests/registry.ollama.ai/library/uncensored-qwen3.6/27b-aggressive-q3_k_p",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "dec92fe32f0fc0ee905132433329c8dbfc6dbdb7f2487bb033c15bd8bdb651cf",
+      "bytes": 705,
+      "resourceIds": [
+        "file-107"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/05-%E6%96%87%E5%AD%97%E8%A7%86%E8%A7%89%E4%B8%8E%E6%8F%90%E7%A4%BA%E8%AF%8D/uncensored-qwen3.8-27b-aggressive-q3_k_p/models/manifests/registry.ollama.ai/library/uncensored-qwen3.8/27b-aggressive-q3_k_p",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378",
+      "bytes": 99218434,
+      "resourceIds": [
+        "file-108"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/06-%E6%8A%A0%E5%9B%BE%E5%88%86%E5%B1%82%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/Depth%20Anything%20V2%20Small/custom_nodes/comfyui_controlnet_aux/ckpts/depth-anything/Depth-Anything-V2-Small/depth_anything_v2_vits.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8d10d2f3bb75ae3b6d527c77944fc5e7dcd94b29809d47a739a7a728a912b491",
+      "bytes": 175997641,
+      "resourceIds": [
+        "file-111",
+        "hunyuan3d-u2net"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/06-%E6%8A%A0%E5%9B%BE%E5%88%86%E5%B1%82%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/U2Net%20-%20U2NetP/rembg/u2net.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        },
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/06-3D%E8%BD%AC%E6%8D%A2%E6%89%A9%E5%B1%95%E5%8C%85/00-%E4%B8%BB%E4%BD%93%E6%8A%A0%E5%9B%BE%E9%85%8D%E5%A5%97/rembg/u2net.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+      "bytes": 4574861,
+      "resourceIds": [
+        "file-112"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/06-%E6%8A%A0%E5%9B%BE%E5%88%86%E5%B1%82%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/U2Net%20-%20U2NetP/rembg/u2netp.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+      "bytes": 2564550879,
+      "resourceIds": [
+        "file-114"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/06-%E6%8A%A0%E5%9B%BE%E5%88%86%E5%B1%82%E4%B8%8E%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/SAM%20ViT-B%20-%20ViT-H/sams/sam_vit_h_4b8939.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "17a48b8c605dcffdedb92a2b887d18cf316505be90802717669fb6556098dcdf",
+      "bytes": 297382216,
+      "resourceIds": [
+        "file-115"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/MOSS%20Image%20%C2%B7%20%E5%AE%98%E6%96%B9%20SFT%20%E5%8E%9F%E7%94%9F%E7%BC%96%E8%BE%91/loras/MOSS-Image/moss_image_edit_lora_rank_64_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "517cc19b85348386f4df7c806dce80d839d0899e7cdaa3e1dbb09de964381dbb",
+      "bytes": 12549794530,
+      "resourceIds": [
+        "file-118"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/MiniMax%20H3%20Image%20%C2%B7%20W4A8/diffusion_models/minimax_h3_image_pruned_w4a8.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af",
+      "bytes": 1168505312,
+      "resourceIds": [
+        "file-119"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/MiniMax%20H3%20Image%20%C2%B7%20W4A8/vae/minimax_h3_image_vae_fp16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+      "bytes": 67040989,
+      "resourceIds": [
+        "file-120"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/Real-ESRGAN%20x4plus/upscale_models/RealESRGAN_x4plus.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "f872d837d3c90ed2e05227bed711af5671a6fd1c9f7d7e91c911a61f155e99da",
+      "bytes": 17938799,
+      "resourceIds": [
+        "file-121"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/Real-ESRGAN%20x4plus%20%E5%8A%A8%E6%BC%AB%206B/upscale_models/RealESRGAN_x4plus_anime_6B.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2",
+      "bytes": 1519,
+      "resourceIds": [
+        "file-122"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/upscale_models/Real-ESRGAN-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "548c57977c3f1c09c2c9e5f4e83e930cbc6f719c878a576ab8666ce29fef39b6",
+      "bytes": 318819792,
+      "resourceIds": [
+        "file-123"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20%E7%9B%B8%E6%9C%BA%E6%8E%A7%E5%88%B6%20V2/loras/qwen21_multiple_angles_v2_step1500.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8f2c3c3eba161df8d0c6099598b4730f641f5ce01e04cd16d2427cff8a35218f",
+      "bytes": 155110792,
+      "resourceIds": [
+        "file-124"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/loras/h3_character_swap_v1.5.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "890af58bb350f0c2f6c409b1c67ea8f4196654297d037769b72de1e6f504c612",
+      "bytes": 4531220608,
+      "resourceIds": [
+        "file-125"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/H3%20FunControl%20Union%202.0/model_patches/minimax_h3_fun_controlnet_union_2.0_pruned_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "851b2dc9670ed864b7f1e951ac9da047d83b1c04ded9bfcc1a9e5bba0ee33f80",
+      "bytes": 22213723064,
+      "resourceIds": [
+        "file-126"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/FastH3%20Omni%208%E6%AD%A5/diffusion_models/fasth3_omniref_8step_pruned_int8_convrot.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "08cfe946033af7d27719b964b6e0a0e50c32138daabbd6ce4137e23df6bf9980",
+      "bytes": 1956193000,
+      "resourceIds": [
+        "file-127"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/H3%20%E4%BA%BA%E7%89%A9%E6%9B%BF%E6%8D%A2%20V1.5%20%E5%AE%98%E6%96%B98%E6%AD%A5/loras/minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad",
+      "bytes": 348632874,
+      "resourceIds": [
+        "file-128"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/GFPGAN%20%E8%A7%86%E9%A2%91%E4%BA%BA%E8%84%B8%E9%A2%84%E4%BF%AE%E5%A4%8D/facerestore_models/GFPGANv1.4.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "2979b33ffafda5d74b6948cd7a5b9a7a62f62b949cef24e95fd15d2883a65220",
+      "bytes": 1789735,
+      "resourceIds": [
+        "file-129"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/GFPGAN%20%E8%A7%86%E9%A2%91%E4%BA%BA%E8%84%B8%E9%A2%84%E4%BF%AE%E5%A4%8D/facedetection/detection_mobilenet0.25_Final.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "724f4ff2439ed61afb86fb8a1951ec39c6220682803b4a8bd4f598cd913b1843",
+      "bytes": 134399116,
+      "resourceIds": [
+        "file-130"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/DWPose%20%E5%8A%A8%E4%BD%9C%E9%AA%A8%E6%9E%B6/dwpose/dw-ll_ucoco_384.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411",
+      "bytes": 216746733,
+      "resourceIds": [
+        "file-131"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/DWPose%20%E5%8A%A8%E4%BD%9C%E9%AA%A8%E6%9E%B6/dwpose/yolox_l.onnx",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "d029194e580402f7212dd54be0b24ee5863c09ac2e994c8c2d9e498a23c767e4",
+      "bytes": 444,
+      "resourceIds": [
+        "file-133"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/Character-Swap-H3-NOTICE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "35cdc423e567585012136a141f46978503734b74646673fbc2dd4c5395eb65ee",
+      "bytes": 392,
+      "resourceIds": [
+        "file-135"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20%E7%9B%B8%E6%9C%BA%E6%8E%A7%E5%88%B6%20V2/licenses/Qwen21-Multiple-Angles-NOTICE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "b916d19bf894eb43409866adf17c9f71cbb17aefd9cd105117c4a32598ef6a46",
+      "bytes": 22990,
+      "resourceIds": [
+        "file-137"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/GFPGAN%20%E8%A7%86%E9%A2%91%E4%BA%BA%E8%84%B8%E9%A2%84%E4%BF%AE%E5%A4%8D/licenses/GFPGAN-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "db131d6ba4392941108e6adea4216475221b30accd1f59c20f69de619fd39fd8",
+      "bytes": 1068,
+      "resourceIds": [
+        "file-138"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7/GFPGAN%20%E8%A7%86%E9%A2%91%E4%BA%BA%E8%84%B8%E9%A2%84%E4%BF%AE%E5%A4%8D/licenses/facexlib-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "ec5aa54eef312195c4494873a37158b19b0d523e25cec570189e6aa86289cf42",
+      "bytes": 11996,
+      "resourceIds": [
+        "file-139"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/DWPose%20%E5%8A%A8%E4%BD%9C%E9%AA%A8%E6%9E%B6/licenses/DWPose-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "0ec3668d3274bcf29e8a29e9576d5a2cd96fc78d3c5bec4387355a796e5d9088",
+      "bytes": 11371,
+      "resourceIds": [
+        "file-140"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/DWPose%20%E5%8A%A8%E4%BD%9C%E9%AA%A8%E6%9E%B6/licenses/YOLOX-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "cc5453aeecd6189468409003fe4cf1b57e52ff3a830a0a154b87decbe07358b7",
+      "bytes": 1956172304,
+      "resourceIds": [
+        "file-141"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/Pika%20H3%20Flex%206%E6%AD%A5/loras/pika_h3_flex_fl2va_v1_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "8fc52805a4f8d034f853b5ed494574e37f292def5cdd326d22547afa2658527b",
+      "bytes": 397,
+      "resourceIds": [
+        "file-143"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/pika-notice-fixed.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "59fa45200c504c5b56625004d7d3385daf48c616613e88099e43bf83b3e249cf",
+      "bytes": 2830737652,
+      "resourceIds": [
+        "sam3d-body-bf16"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/SAM%203D%20%E4%BA%BA%E7%89%A9%E7%99%BD%E6%A8%A1/detection/sam_3d_body_dinov3_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "9ba99c92703c2e8b4f47de2d34a539bb8e18923049e238b780d70dbe6368eb03",
+      "bytes": 1745546848,
+      "resourceIds": [
+        "sam31-multiplex-fp16"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/SAM%203D%20%E4%BA%BA%E7%89%A9%E7%99%BD%E6%A8%A1/checkpoints/sam3.1_multiplex_fp16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+      "bytes": 116440756,
+      "resourceIds": [
+        "video-depth-anything-small"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/03-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/Video%20Depth%20Anything%20Small/depthanything/video_depth_anything_vits.pth",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "a8edea397ce55ae6e1a442f3ba963eb78beeb515d4fe7d217d496542317292b1",
+      "bytes": 83943952,
+      "resourceIds": [
+        "qwen21-natural-exposure"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-natural-exposure-4000.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "de3745ceb7d8d5c20898dd8fa3a05f1c0b00089ccd55297b2a8bab95c766b0e0",
+      "bytes": 1956172304,
+      "resourceIds": [
+        "h3-pika-ref2va"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/Pika%20H3%20Flex%20%E5%A4%9A%E5%8F%82%E8%80%836%E6%AD%A5/loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "5f21e98a6cb99b13b5e224abaee33929570fff7af2b6a0060001559a04ba9d72",
+      "bytes": 7365943290,
+      "resourceIds": [
+        "hunyuan3d-21"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/06-3D%E8%BD%AC%E6%8D%A2%E6%89%A9%E5%B1%95%E5%8C%85/Hunyuan3D-2.1/checkpoints/hunyuan_3d_v2.1.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "b79ac5e11ce063b6c6570dbe9686a45a03ba08bd248aa6aa82fb342a23a81c0c",
+      "bytes": 17914,
+      "resourceIds": [
+        "hunyuan3d-21-license"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/06-3D%E8%BD%AC%E6%8D%A2%E6%89%A9%E5%B1%95%E5%8C%85/Hunyuan3D-2.1/licenses/Hunyuan3D-2.1-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "d36f5881bcdc56726b73e517cd444c13c60732431622da7268145355c8d38e9c",
+      "bytes": 4928151562,
+      "resourceIds": [
+        "hunyuan3d-20-multiview"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/06-3D%E8%BD%AC%E6%8D%A2%E6%89%A9%E5%B1%95%E5%8C%85/Hunyuan3D-2.0-%E5%A4%9A%E8%A7%86%E8%A7%92/checkpoints/hunyuan3d-dit-v2-mv_fp16.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "94259df223918a5733677965c1bfe1774a2dba25042d9c3b47a3418ea6c1f324",
+      "bytes": 17829,
+      "resourceIds": [
+        "hunyuan3d-20-multiview-license"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/06-3D%E8%BD%AC%E6%8D%A2%E6%89%A9%E5%B1%95%E5%8C%85/Hunyuan3D-2.0-%E5%A4%9A%E8%A7%86%E8%A7%92/licenses/Hunyuan3D-2.0-LICENSE.txt",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "3e1d306c8a392d9cb53540c8f6b853042e008a1f604992a3800ecc99075e2fe8",
+      "bytes": 149194304,
+      "resourceIds": [
+        "h3-image-seedream-style"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/H3%20Image%20LoRA/loras/Seedreamstyle_H3_Resume_6K.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "a6c63443a069e091470d8f8bc2627f89e8fa1369a04f4038a152122d3faabee8",
+      "bytes": 228588904,
+      "resourceIds": [
+        "krea2-mj-rebel"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Krea2%20LoRA/loras/BBTV_MJ_LoRA_Test_2026-11-24/REBEL/RebelMidjourney_(Krea-2).safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "5685942a68782e4a77bd4b28911e98e71b5d4f8b9cee5291f71b1f4f4dcd803a",
+      "bytes": 228587498,
+      "resourceIds": [
+        "krea2-mj-zjourney"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/81220129dedf71804f3a5145da38f3849e0b7a7e/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Krea2%20LoRA/loras/BBTV_MJ_LoRA_Test_2026-11-24/ZJOURNEY/zjourneykreav1.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "81220129dedf71804f3a5145da38f3849e0b7a7e"
+        }
+      ]
+    },
+    {
+      "sha256": "0bb3f6ffbe31acbf6f7ace31d3f6afac80df67a4f6ca1abdd322e433578a61de",
+      "bytes": 298292984,
+      "resourceIds": [
+        "h3-image-pose-transfer"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/152a92f706d3aff6974f80cf15e013427d3c9f0b/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/H3%20Image%20LoRA/loras/minimax-h3-image_pose-transfer_v2.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "152a92f706d3aff6974f80cf15e013427d3c9f0b"
+        }
+      ]
+    },
+    {
+      "sha256": "e14bb312109333b3d73b92ad9b9ac8b29b51f2edca1e7b86d1af1981bf1c4ee3",
+      "bytes": 5876556576,
+      "resourceIds": [
+        "file-008"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/28041faa40b914923279ac1618a88ad6ddf63b92/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/diffusion_models/qwen-image-2.1-UC-Q6_K.gguf",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "28041faa40b914923279ac1618a88ad6ddf63b92"
+        }
+      ]
+    },
+    {
+      "sha256": "0f8e9277676cd2f818759f9fa2c4cf5c6c7b2cde5622e5ac25810fed3a449ab2",
+      "bytes": 67144248,
+      "resourceIds": [
+        "qwen21-photo-v1-512-50k"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/4d82481c99cfa6157854a947b8afc824dca04fd1/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-photo-v1-512-50k.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+        }
+      ]
+    },
+    {
+      "sha256": "350d218555ac74bb6c5ca6969136b0b75b83861e496c43e1373fe241e39b261a",
+      "bytes": 67144248,
+      "resourceIds": [
+        "qwen21-photo-v1-1024-10k"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/4d82481c99cfa6157854a947b8afc824dca04fd1/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-photo-v1-1024-10k.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+        }
+      ]
+    },
+    {
+      "sha256": "7a5f5866911ebb9cdd87a6e647c56389a9e9b014b62d056e3b1dd3bdafabb4b2",
+      "bytes": 67142272,
+      "resourceIds": [
+        "qwen21-photo-v2-multiscale-50k"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/4d82481c99cfa6157854a947b8afc824dca04fd1/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-photo-v2-multiscale-50k.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+        }
+      ]
+    },
+    {
+      "sha256": "f961f620ba4d98c906422c2525a4aae374d83a6725833c989d7daa01f0633f3d",
+      "bytes": 67144248,
+      "resourceIds": [
+        "qwen21-photo-v3-512-50k"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/4d82481c99cfa6157854a947b8afc824dca04fd1/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-photo-v3-512-50k.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+        }
+      ]
+    },
+    {
+      "sha256": "562587cd952a33e982ff177b567215e98b9578da16c2d6ea4175b9a0f9ad4493",
+      "bytes": 67144248,
+      "resourceIds": [
+        "qwen21-photo-v3-1024-10k"
+      ],
+      "sources": [
+        {
+          "id": "modelscope",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/4d82481c99cfa6157854a947b8afc824dca04fd1/%E9%9D%9E%E5%95%86%E4%B8%9A%E7%A0%94%E7%A9%B6%E8%AF%84%E4%BC%B0/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/01-%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90/Qwen%202.1%20LoRA/loras/BBTV-research-qwen21/qwen21-photo-v3-1024-10k.safetensors",
+          "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-model-library",
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "4d82481c99cfa6157854a947b8afc824dca04fd1"
+        }
+      ]
+    }
+  ]
+}

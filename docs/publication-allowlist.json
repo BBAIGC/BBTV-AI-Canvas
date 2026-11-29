@@ -79,7 +79,8 @@
     "docs/images/krea2/silver-selected-dual.jpg",
     "docs/images/krea2/wisteria-selected-dual-soft.jpg",
     "docs/distribution-resources.json",
-    "AGENT_INSTALL.md"
+    "AGENT_INSTALL.md",
+    "config/model-library-published.json"
   ],
   "outputAllowlist": [
     "README.md",
@@ -189,7 +190,8 @@
     "release-notes/0.1.55.md",
     "release-notes/0.1.56.md",
     "release-notes/0.1.561.md",
-    "release-notes/0.2.0.md"
+    "release-notes/0.2.0.md",
+    "docs/model-library-published.json"
   ],
   "prohibitedContent": [
     "program source",
@@ -210,8 +212,8 @@
   "files": [
     {
       "path": "AGENT_INSTALL.md",
-      "bytes": 15072,
-      "sha256": "827c39e96f1d0096b2042eefb8f1dfdd76b30ce280e844c58232f4aa61029af6"
+      "bytes": 19755,
+      "sha256": "6d7b4dea1af38ef9cb09e7bc8692ae2f66cdab13e8b5e748fedfe98ae4fb50a3"
     },
     {
       "path": "docs/模型安装说明.txt",
@@ -440,8 +442,8 @@
     },
     {
       "path": "docs/distribution-resources.json",
-      "bytes": 41543,
-      "sha256": "d40bbf882974a7b1dca1571237b0ad85190278f60d4cff36c52d133e10d976d1"
+      "bytes": 43100,
+      "sha256": "5727de3aa212c647e01d46d3faec5fab69273d55913466c4d4d73dab17b36d83"
     },
     {
       "path": "docs/H3图片与视频示例.md",
@@ -570,8 +572,8 @@
     },
     {
       "path": "MODELS.md",
-      "bytes": 14958,
-      "sha256": "20fd54b25286f884db8be092bc32d307677d5c5a2cdb68d73a9c285c3b966f80"
+      "bytes": 15192,
+      "sha256": "0050e96132b50ef57dd6bb848cba8f68e6ac56972e0c3bc6565083ee6ed4d2e6"
     },
     {
       "path": "NOTICE.md",
@@ -580,8 +582,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 38688,
-      "sha256": "a8cfbe5bbfa1449d6ad90b9e5fddd70dcc9596151ab0f9fe533093bb8a2476d2"
+      "bytes": 43371,
+      "sha256": "c8cd1de74d2cba0d727cfeb3b102be6915dea58fcf90d8ac552937eee59279d5"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -742,6 +744,11 @@
       "path": "release-notes/0.2.0.md",
       "bytes": 4432,
       "sha256": "f99f4b0955278e0bcdf36be0fc5371658020ba234d4613478ffa285b2fd81442"
+    },
+    {
+      "path": "docs/model-library-published.json",
+      "bytes": 94442,
+      "sha256": "728a3688b671bfb3e111a06b16c5527dc3c9f110647229559843e73e43ccb0ac"
     }
   ],
   "auditResult": {
