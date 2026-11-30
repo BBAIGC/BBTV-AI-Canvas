@@ -192,7 +192,8 @@
     "release-notes/0.1.561.md",
     "release-notes/0.2.0.md",
     "docs/model-library-published.json",
-    "release-notes/0.2.1.md"
+    "release-notes/0.2.1.md",
+    "release-notes/0.2.2.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -209,7 +210,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.1",
+  "generatedFromVersion": "0.2.2",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -589,7 +590,7 @@
     {
       "path": "README.md",
       "bytes": 43371,
-      "sha256": "9f469080ca101ac3c4da6cdd1e541dfa0698cb82a51be7943356a15c6f1af114"
+      "sha256": "1e0b43001005797141f049fefc1acbc70f6df0d48553921c31ec67223ff1d6b4"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -755,6 +756,11 @@
       "path": "release-notes/0.2.1.md",
       "bytes": 2145,
       "sha256": "2d9d32e2fd1e5d9517b854d4e32278d6b1f25ca8af173a21fcd1fffa0a803d77"
+    },
+    {
+      "path": "release-notes/0.2.2.md",
+      "bytes": 1472,
+      "sha256": "b5b413d96ce5b4cf62426dbb432a94583e5fd294f90f9642bfed5289feb11bb7"
     }
   ],
   "auditResult": {
