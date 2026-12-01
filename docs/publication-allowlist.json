@@ -80,7 +80,8 @@
     "docs/images/krea2/wisteria-selected-dual-soft.jpg",
     "docs/distribution-resources.json",
     "AGENT_INSTALL.md",
-    "config/model-library-published.json"
+    "config/model-library-published.json",
+    "public/branding/bbtv-startup.svg"
   ],
   "outputAllowlist": [
     "README.md",
@@ -193,7 +194,8 @@
     "release-notes/0.2.0.md",
     "docs/model-library-published.json",
     "release-notes/0.2.1.md",
-    "release-notes/0.2.2.md"
+    "release-notes/0.2.2.md",
+    "docs/assets/bbtv-startup-banner.svg"
   ],
   "prohibitedContent": [
     "program source",
@@ -589,8 +591,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 43371,
-      "sha256": "1e0b43001005797141f049fefc1acbc70f6df0d48553921c31ec67223ff1d6b4"
+      "bytes": 48173,
+      "sha256": "b325e63b71de042278ca1cccd54f12b287f1f3ee370b87b36d50af2aa67fc206"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -761,6 +763,11 @@
       "path": "release-notes/0.2.2.md",
       "bytes": 1472,
       "sha256": "b5b413d96ce5b4cf62426dbb432a94583e5fd294f90f9642bfed5289feb11bb7"
+    },
+    {
+      "path": "docs/assets/bbtv-startup-banner.svg",
+      "bytes": 448,
+      "sha256": "e0407bd89710bef3ab2c2ad390425e604b34f3668b1abe1dce3a29030b749c2b"
     }
   ],
   "auditResult": {

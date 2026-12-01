@@ -1,26 +1,27 @@
 <div align="center">
 
-# BBTV 无限画布
+<img src="docs/assets/bbtv-startup-banner.svg" width="960" alt="BBTV 启动字标">
 
-### 图片、视频与声音，在一张画布中创作
+# BBTV 无限画布 · Windows 本地 AI 图片、视频与声音创作
 
-[![版本 v0.2.2](https://img.shields.io/badge/版本-v0.2.2-2563eb)](https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest)
-[![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4)](https://bbtv.ainivox.cn)
-[![本地永久免费](https://img.shields.io/badge/本地功能-永久免费-16a34a)](#开始使用下载与安装)
-[![无需购买 API](https://img.shields.io/badge/API-无需购买-0891b2)](#开始使用下载与安装)
-[![MCP Agent 控制](https://img.shields.io/badge/MCP-Agent%E6%8E%A7%E5%88%B6-3b82f6)](#agent-control)
+
+<a href="https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest"><img height="32" alt="版本 v0.2.2" src="https://img.shields.io/badge/版本-v0.2.2-2563eb?style=for-the-badge"></a>
+<a href="https://bbtv.ainivox.cn"><img height="32" alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4?style=for-the-badge"></a>
+<a href="#开始使用下载与安装"><img height="32" alt="本地永久免费" src="https://img.shields.io/badge/本地功能-永久免费-16a34a?style=for-the-badge"></a>
+<a href="#开始使用下载与安装"><img height="32" alt="无需购买 API" src="https://img.shields.io/badge/API-无需购买-0891b2?style=for-the-badge"></a>
+<a href="#agent-control"><img height="32" alt="MCP Agent 控制" src="https://img.shields.io/badge/MCP-Agent%E6%8E%A7%E5%88%B6-3b82f6?style=for-the-badge"></a>
 
 **支持的本地模型**
 
-[![Qwen Image](https://img.shields.io/badge/Qwen-Image-615ced)](https://huggingface.co/Qwen/Qwen-Image)
-[![MOSS Image](https://img.shields.io/badge/MOSS-Image-18877d)](https://huggingface.co/Comfy-Org/MOSS-Image)
-[![FLUX Krea](https://img.shields.io/badge/FLUX-Krea-444444)](https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev)
-[![Z Image](https://img.shields.io/badge/Z-Image-e27132)](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)
+<a href="https://huggingface.co/Qwen/Qwen-Image"><img height="32" alt="通义千问 Qwen Image" src="https://img.shields.io/badge/Qwen-Image-615ced?style=for-the-badge"></a>
+<a href="https://huggingface.co/Comfy-Org/MOSS-Image"><img height="32" alt="MOSS Image" src="https://img.shields.io/badge/MOSS-Image-18877d?style=for-the-badge"></a>
+<a href="https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev"><img height="32" alt="FLUX Krea" src="https://img.shields.io/badge/FLUX-Krea-444444?style=for-the-badge"></a>
+<a href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"><img height="32" alt="Z Image" src="https://img.shields.io/badge/Z-Image-e27132?style=for-the-badge"></a>
 <br>
-[![MiniMax H3](https://img.shields.io/badge/MiniMax-H3-3959c8)](https://huggingface.co/Comfy-Org/MiniMax-H3)
-[![MiniMax H3 Image](https://img.shields.io/badge/MiniMax-H3_Image-7754be)](https://huggingface.co/Comfy-Org/MiniMax-H3-Image)
-[![SeedVR2](https://img.shields.io/badge/SeedVR2-放大-278a6a)](https://huggingface.co/numz/SeedVR2_comfyUI)
-[![Qwen 视觉](https://img.shields.io/badge/Qwen-视觉反推-615ced)](https://huggingface.co/Qwen)
+<a href="https://huggingface.co/Comfy-Org/MiniMax-H3"><img height="32" alt="MiniMax H3" src="https://img.shields.io/badge/MiniMax-H3-3959c8?style=for-the-badge"></a>
+<a href="https://huggingface.co/Comfy-Org/MiniMax-H3-Image"><img height="32" alt="MiniMax H3 Image" src="https://img.shields.io/badge/MiniMax-H3_Image-7754be?style=for-the-badge"></a>
+<a href="https://huggingface.co/numz/SeedVR2_comfyUI"><img height="32" alt="SeedVR2" src="https://img.shields.io/badge/SeedVR2-放大-278a6a?style=for-the-badge"></a>
+<a href="https://huggingface.co/Qwen"><img height="32" alt="Qwen 视觉" src="https://img.shields.io/badge/Qwen-视觉反推-615ced?style=for-the-badge"></a>
 
 [使用说明](#从参考素材到完整创作) · [下载安装](#开始使用下载与安装) · [模型下载](MODELS.md) · [智能体部署](#让智能体协助部署) · [版本清单](release-notes/0.2.2.md) · [Agent 控制](#agent-control)
 
@@ -38,6 +39,8 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 [官网](https://bbtv.ainivox.cn/) · [功能介绍](https://bbtv.ainivox.cn/features/) · [下载中心](https://bbtv.ainivox.cn/download/) · [模型教程](https://bbtv.ainivox.cn/models/) · [使用指南](https://bbtv.ainivox.cn/guides/) · [English](https://bbtv.ainivox.cn/en/)
 <!-- BBTV_BRAND_END -->
 
+![MiniMax H3 视频生成：画布中的生成耗时与实际画面](docs/assets/video-generation-speed.png)
+
 <!-- BBTV_KREA2_FEATURE_START -->
 ## Krea2 风格与连续双采
 
@@ -49,6 +52,15 @@ Krea2 的影视柔光、风格滤镜可逐项调节；支持连续双采、MOSS 
 
 [查看采样参数、真实4K验证与来源说明](docs/Krea2采样与风格对照.md)。双采可能改变细节，不承诺逐像素保内容；三款固定 LoRA 通过独立资源库下载，安装包不捆绑权重。
 <!-- BBTV_KREA2_FEATURE_END -->
+
+<!-- BBTV_ENGINE_CHOICE_START -->
+## 选择推理引擎与模型目录
+
+- 只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+- 使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+<!-- BBTV_ENGINE_CHOICE_END -->
 
 ## 开始使用：下载与安装
 
@@ -66,8 +78,6 @@ Krea2 的影视柔光、风格滤镜可逐项调节；支持连续双采、MOSS 
 **把想法、参考图、分镜和生成结果放进一张无限画布，接着创作。** BBTV 将常用的本地图片、视频与放大流程做成可以直接使用的操作：选择模型、提供参考、写下要求，无需手动搭建 ComfyUI 节点工作流。
 
 **无需购买 API。本地功能永久免费，也没有按次生成费用。** 本地模型在自己的电脑运行，需要适合的硬件、推理引擎和相应模型。
-
-![MiniMax H3 视频生成：画布中的生成耗时与实际画面](docs/assets/video-generation-speed.png)
 
 从参考图、剧本到多镜头视频，生成耗时和结果直接显示在画布上。图中两条 15 秒、384 × 672 视频的本机生成记录约为 **6 分 38 秒**和 **7 分 16 秒**；速度会随模型、参数、缓存和硬件变化。
 
@@ -187,7 +197,7 @@ BBTV 提供标准 MCP，让智能体直接操作**正在打开的真实画布**�
 
 智能体可先用 `bbtv_live_actions` 发现图片/视频工具栏、画布与节点右键、设置和生成历史，再用 `bbtv_live_invoke` 调用原功能，或在原面板中操作真实控件。高清使用用户选择的实际放大模型和参数，保留原图；不会用普通图片生成代替放大。视频复刻、重拍、图层分离、裁剪、字幕等功能也通过各自原入口执行。
 
-**[下载通用 BBTV MCP Skill](https://bbtv.ainivox.cn/download/bbtv-canvas-mcp-skill.zip)** · [GitHub 备用下载](https://github.com/BBAIGC/BBTV-AI-Canvas/releases/download/v0.2.2/bbtv-canvas-mcp-skill.zip)，交给支持 Skill 的智能体安装。它包含真实画布操作、素材保护、模型选择与任务恢复规则，不含密钥或模型权重；不支持持久 Skill 的产品可在当前对话读取使用。
+**[下载通用 BBTV MCP Skill](https://bbtv.ainivox.cn/download/bbtv-canvas-mcp-skill.zip)** · [GitHub 备用下载](https://github.com/BBAIGC/BBTV-AI-Canvas/releases/download/v0.1.27/bbtv-canvas-mcp-skill.zip)，交给支持 Skill 的智能体安装。它包含真实画布操作、素材保护、模型选择与任务恢复规则，不含密钥或模型权重；不支持持久 Skill 的产品可在当前对话读取使用。
 
 ### 连接 Codex、Claude Code 或其他智能体
 
@@ -269,6 +279,10 @@ Authorization: Bearer <软件内复制的连接令牌>
 1. 优先根据这台电脑的实际显存、内存和磁盘空间推荐组合；先完成可运行的最小闭环，再按我的用途逐项增加功能。
 2. 如果显存或存储不足，说明具体不满足的模型与替代方案，不因为作者电脑能运行就承诺本机也能运行。
 
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
 2. 如果尚未安装 BBTV，只从官网或官方 GitHub Releases 获取 Windows 二进制安装器，核对版本和校验值后安装；GitHub 是安装包与使用文档入口，不要求克隆源码或在本机编译。
@@ -312,6 +326,10 @@ Authorization: Bearer <软件内复制的连接令牌>
 1. 先询问我主要需要图片生成、视频生成还是图片放大，只部署选定功能和必须的配套依赖，不把作者完整模型库全部下载。
 2. 轻量是相对作者全套减少资源，并不是低显存保证。特别核对视频模型、编码器、VAE 和默认加速 LoRA 的总大小，以及本机可用显存与内存。
 
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
 2. 如果尚未安装 BBTV，只从官网或官方 GitHub Releases 获取 Windows 二进制安装器，核对版本和校验值后安装；GitHub 是安装包与使用文档入口，不要求克隆源码或在本机编译。
@@ -354,6 +372,10 @@ Authorization: Bearer <软件内复制的连接令牌>
 方案：作者全量配置
 1. 以作者公开清单为目标逐项核对图片、视频、编辑、放大与配套资源；先统计整套下载和解压空间，列明现有文件可复用的部分。
 2. 完整资源数量不等于本机能同时加载。按我的硬件选择精度、分辨率和资源释放策略；作者硬件仅作参考，不把所有模型强行常驻显存。
+
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
 
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
