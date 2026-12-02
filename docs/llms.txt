@@ -65,6 +65,16 @@
 - [裁剪图片](https://bbtv.ainivox.cn/docs/image-crop/) 确定交付比例或必须保留的主体部位。
 - [创建对比](https://bbtv.ainivox.cn/docs/image-compare/) 准备两张想比较的图片，例如原图和编辑结果。
 - [自定义图片工具栏](https://bbtv.ainivox.cn/docs/image-toolbar-custom/) 想把常用动作放到图片上方时，先选中一张已有图片。
+- [剧情四宫格](https://bbtv.ainivox.cn/docs/image-preset-story-four/) 把同一场景的一个动作拆成四个连续时刻，按左上、右上、左下、右下阅读。也可从「更多 → 生成宫格」选同一预设。
+- [25格分镜](https://bbtv.ainivox.cn/docs/image-preset-story-twenty-five/) 在一张方形分镜板上把同一场景展开为五行五列。也可以从「更多 → 生成宫格 → 25格分镜」进入。
+- [3秒后](https://bbtv.ainivox.cn/docs/image-preset-three-seconds-after/) 从参考图现在的时刻向后拍三秒。图片成为视频的首帧。
+- [5秒前](https://bbtv.ainivox.cn/docs/image-preset-five-seconds-before/) 以现有图片作为最后一帧，补拍此前五秒的镜头。
+- [电影光影](https://bbtv.ainivox.cn/docs/image-preset-cinematic-light/) 通过有方向的主光和明暗层次，让主体从背景中显现出来。
+- [柔和布光](https://bbtv.ainivox.cn/docs/image-preset-soft-light/) 在同一场景中柔化硬阴影和刺眼高光，同时保留物体落地处的接触阴影。
+- [轮廓光](https://bbtv.ainivox.cn/docs/image-preset-rim-light/) 通过侧后方来的光勾出主体边缘，让边缘与相邻背景容易区分。
+- [棚拍布光](https://bbtv.ainivox.cn/docs/image-preset-studio-light/) 在已有场景里安排柔和的主光、补光与干净的高光，适合检查材质和体积。
+- [自然质感](https://bbtv.ainivox.cn/docs/image-preset-natural-texture/) 整理过度磨皮、过锐或压缩后的质感，保留参考图中已有的外观特征。
+- [清晰质感](https://bbtv.ainivox.cn/docs/image-preset-detail-texture/) 加强原图能看见的纹理和边界，适合服装织纹、发丝或产品接缝。
 - [多角度镜头调节](https://bbtv.ainivox.cn/docs/multi-angle/) 用同一张参考图生成正面俯拍、侧面或背面视角。BBTV 0.2.2 的多角度编辑器可以分别控制相机方向、俯仰和景别。
 - [局部重绘与涂抹选区](https://bbtv.ainivox.cn/docs/image-edit/) BBTV 0.2.2 支持在图片上圈定修改范围。这里把透明晶体里的一段光带换成琥珀色，金属支架和背景继续作为原图参考。
 - [高清放大与交付尺寸](https://bbtv.ainivox.cn/docs/upscale/) 用 BBTV 0.2.2 把图片放大到指定倍数，或者按交付要求指定最长边。以下示例原图为 640 × 374 像素。
