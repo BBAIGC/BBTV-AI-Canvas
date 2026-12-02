@@ -181,6 +181,18 @@ article pre code { padding: 0; border: 0; background: transparent; color: inheri
 .toc a:hover, .mobile-toc a:hover, .toc a.active { color: var(--link); }
 .toc a.active { font-weight: 600; }
 .mobile-toc { display: none; }
+/* Keep short articles' reading links at the bottom; longer articles grow naturally. */
+.reading:not(.overview-reading) {
+  display: grid;
+  min-height: calc(100dvh - var(--top));
+  padding-block-end: 20px;
+}
+.reading:not(.overview-reading) > article {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+.article-content { display: flow-root; flex: 1 0 auto; }
 .adjacent { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-top: 13px; margin-top: 32px; border-top: 1px solid var(--rule); }
 .adjacent small { display: block; color: var(--muted); font-size: 13px; }
 .adjacent a { text-decoration: none; font-size: 15px; }
@@ -333,8 +345,8 @@ article pre code { padding: 0; border: 0; background: transparent; color: inheri
   .docs-bar button .docs-caret, .tree-branch > summary::after { transition: transform 160ms ease; }
   .docs-site-menu[data-open] .docs-site-nav, .docs-bar .bbtv-language[data-language-open] .bbtv-language-options,
   .tree-branch[open] > .tree-children, #categories.open { animation: docs-menu-in 200ms ease-out; }
-  .reading article > :is(h1, .intro, .crumb) { animation: docs-rise 340ms cubic-bezier(.2,.75,.25,1) both; }
-  .reading article > .intro { animation-delay: 35ms; }
+  .reading :is(.overview, .article-content) > :is(h1, .intro, .crumb) { animation: docs-rise 340ms cubic-bezier(.2,.75,.25,1) both; }
+  .reading :is(.overview, .article-content) > .intro { animation-delay: 35ms; }
   .reading article .docs-reveal { animation: docs-rise 380ms cubic-bezier(.2,.75,.25,1) backwards; }
   .reading article .docs-anchor-reveal { animation: docs-rise 340ms cubic-bezier(.2,.75,.25,1) backwards; }
 }
@@ -425,10 +437,19 @@ article pre code { padding: 0; border: 0; background: transparent; color: inheri
   }
 }
 
+.article-content:has(.community-invite),
+.article-content > section:has(> .community-invite) {
+  display: flex;
+  flex-direction: column;
+}
+.article-content > section:has(> .community-invite) { flex: 1 0 auto; }
+.article-content > section:has(> .community-invite) > h2 { margin-bottom: 0; }
+.article-content > section:has(> .community-invite) + section { margin-top: 0; }
 .community-invite {
   width: fit-content;
   max-width: 100%;
-  margin: 8px auto 24px;
+  margin: auto;
+  padding-block: 16px;
 }
 .community-invite img {
   display: block;
