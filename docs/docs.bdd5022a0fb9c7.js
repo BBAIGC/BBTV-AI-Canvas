@@ -147,7 +147,7 @@
     if (dark) root.dataset.theme = 'dark';
     else delete root.dataset.theme;
     themeButton.setAttribute('aria-pressed', String(dark));
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#191b1e' : '#ffffff';
+    document.querySelector('meta[name="theme-color"]').content = dark ? getComputedStyle(root).getPropertyValue('--docs-background').trim() : '#ffffff';
   }
   function restoreTheme() {
     try { setTheme(localStorage.getItem('bbtv.docs.theme') === 'dark', false); }

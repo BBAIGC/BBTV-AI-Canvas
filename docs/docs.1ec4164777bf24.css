@@ -408,16 +408,17 @@ article pre code { padding: 0; border: 0; background: transparent; color: inheri
   .docs-site-toggle .docs-caret { flex: none; }
 }
 :root[data-theme="dark"] {
-  color-scheme: dark; --ink: #e1e3e6; --muted: #aeb3ba; --rule: #363a40;
-  --sidebar: #202226; --link: #9cc7ec; background: #191b1e;
+  color-scheme: dark; --docs-background: #0e0e0e; --ink: #e4e4e4; --muted: #b2b2b2; --rule: #333333;
+  --sidebar: #161616; --link: #9cc7ec; background: var(--docs-background);
 }
-[data-theme="dark"] :is(.bar, .reading, .search-popup, .bbtv-language-options, .docs-site-menu[data-open] .docs-site-nav, .copy, .skip) { background: #191b1e; border-color: var(--rule); }
-[data-theme="dark"] :is(.brand, .docs-site-current, .docs-site-toggle, .tree-title, .category-nav > .tree-branch > summary, article h1, article h2, article h3, .toc strong, .match-heading strong) { color: #f2f3f4; }
-[data-theme="dark"] :is(.docs-site-nav a, .docs-bar .bbtv-language-trigger, .docs-bar .bbtv-language-options a, .docs-site-menu[data-open] .docs-site-nav a, .category-nav a, .tree-branch > summary, article .intro, .mobile-toc summary, .match-excerpt, article blockquote, .docs-resource-actions) { color: #c4c8ce; }
+[data-theme="dark"] :is(.bar, .reading, .search-popup, .bbtv-language-options, .docs-site-menu[data-open] .docs-site-nav, .copy, .skip) { background: var(--docs-background); border-color: var(--rule); }
+[data-theme="dark"] :is(.brand, .docs-site-current, .docs-site-toggle, .tree-title, .category-nav > .tree-branch > summary, article h1, article h2, article h3, .toc strong, .match-heading strong) { color: #f3f3f3; }
+[data-theme="dark"] :is(.docs-site-nav a, .docs-bar .bbtv-language-trigger, .docs-bar .bbtv-language-options a, .docs-site-menu[data-open] .docs-site-nav a, .category-nav a, .tree-branch > summary, article .intro, .mobile-toc summary, .match-excerpt, article blockquote, .docs-resource-actions) { color: #c8c8c8; }
 [data-theme="dark"] :is(.docs-site-nav .docs-site-current, .docs-site-nav a:hover, .docs-bar .bbtv-language-options a[aria-current]) { color: white; }
-[data-theme="dark"] .category-nav a[aria-current="page"] { background:#363c44; color: white; }
-[data-theme="dark"] :is(.category-nav a:hover, .tree-branch > summary:hover, .bbtv-language-options a:hover, .docs-site-menu[data-open] .docs-site-nav a:hover, .results a:hover, .results a[aria-selected="true"], .results a:focus-visible) { background: #2d3138; color: white; }
-[data-theme="dark"] :is(#search, article th, article code, article pre, .codebar, kbd) { background: #272a30; color: var(--ink); border-color: var(--rule); }
+[data-theme="dark"] .category-nav a[aria-current="page"] { background:#333333; color: white; }
+[data-theme="dark"] :is(.category-nav a:hover, .tree-branch > summary:hover, .bbtv-language-options a:hover, .docs-site-menu[data-open] .docs-site-nav a:hover, .results a:hover, .results a[aria-selected="true"], .results a:focus-visible) { background: #282828; color: white; }
+[data-theme="dark"] :is(#search, article th, article code, article pre, .codebar, kbd) { background: #202020; color: var(--ink); border-color: var(--rule); }
+[data-theme="dark"] .docs-tree-scroll { scrollbar-color: #555555 transparent; }
 [data-theme="dark"] article pre code { background: transparent; }
 [data-theme="dark"] :is(.codebox, .codebar, .copy, .search-popup) { border-color: var(--rule); }
 [data-theme="dark"] :is(article a:hover, .toc a.active) { color: #bdddfa; }

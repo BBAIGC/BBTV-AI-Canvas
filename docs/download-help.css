@@ -43,10 +43,10 @@
   --resource-border: #d6d8dc;
 }
 [data-theme="dark"] .docs-bar .bbtv-header-source {
-  --resource-bg: #232428;
-  --resource-active: #393b40;
-  --resource-fg: #ececef;
-  --resource-border: #484a51;
+  --resource-bg: #1c1c1c;
+  --resource-active: #333333;
+  --resource-fg: #ececec;
+  --resource-border: #414141;
 }
 .bbtv-header-source > summary.bbtv-source-trigger {
   width: max-content;
