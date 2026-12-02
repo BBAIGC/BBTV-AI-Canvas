@@ -1,4 +1,8 @@
 (() => {
+  const launchFilm = document.querySelector('video[data-launch-film]');
+  if (launchFilm && !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+    launchFilm.play().catch(() => {});
+  }
   const search = document.querySelector('#search');
   const input = search.querySelector('input');
   const popup = search.querySelector('.search-popup');
