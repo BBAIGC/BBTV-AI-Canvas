@@ -5,7 +5,7 @@
 - [既存の ComfyUI モデルを共用する](https://bbtv.ainivox.cn/ja/docs/share-comfyui/) ComfyUI モデルのセットがすでにある場合は、BBTV にこれらのファイルを直接読み取らせることができます。すでに開始されている ComfyUI サービスに生成タスクをオフロードすることもできます。
 - [正式版、エンジン、モデルをダウンロードする](https://bbtv.ainivox.cn/ja/docs/downloads/) 使いたい機能に合わせてダウンロードしてください。デスクトップアプリ、推論エンジン、モデルは個別にインストールします。
 - [正式版と独立したベータ版を見分ける](https://bbtv.ainivox.cn/ja/docs/internal-edition/) 公式サイトの現在の正式バージョンは0.2.2です。 0.2.3 Standalone Internal Beta 5 を入手したユーザーは、同じ Windows コンピュータ上の 2 つのキャンバス スペースを区別できます。
-- [ベータテスターの交流](https://bbtv.ainivox.cn/ja/docs/settings-community/) BBTV 0.2.2 では、設定に公式コミュニケーション ポータルが提供され、現在表示されているグループ情報をデスクトップから取得できます。
+- [ベータテスターの交流](https://bbtv.ainivox.cn/ja/docs/settings-community/) QQ でコードをスキャンすると BBTV のベータテスターグループに参加できます。グループ番号をコピーして QQ で検索することもできます。
 - [BBTV に BBAPI 接続を追加する](https://bbtv.ainivox.cn/ja/docs/bbapi-desktop-setup/) 0.2.2 デスクトップ バージョンでは、接続はアドレス、キー、および目的のセットを保持します。デスクトップからサービス プロバイダーのページを開いてキーを取得し、戻って構成を完了できます。
 - [BBAPI にログインまたは新規登録する](https://bbtv.ainivox.cn/ja/docs/bbapi-register/) BBTV から BBAPI に初めてアクセスする場合は、まずブラウザで BBAPI アカウントにログインします。すでにアカウントをお持ちの場合は、直接キー管理に入ることができます。
 - [BBTV 固有の API キーを作成する](https://bbtv.ainivox.cn/ja/docs/bbapi-create-key/) BBTV 接続に別の名前を付け、メーカーとグループを選択して、キーの量と有効期間を設定します。

@@ -5,7 +5,7 @@
 - [共用已有 ComfyUI 模型](https://bbtv.ainivox.cn/docs/share-comfyui/) 已经拥有一套 ComfyUI 模型时，可让 BBTV 直接读取这些文件。也可以把生成任务交给一个已经启动的 ComfyUI 服务。
 - [下载正式版、引擎与模型](https://bbtv.ainivox.cn/docs/downloads/) 按准备使用的功能选择下载内容。桌面程序、推理引擎和模型分别安装。
 - [辨认正式版与独立内测版](https://bbtv.ainivox.cn/docs/internal-edition/) 当前官网正式版为 0.2.2。已取得 0.2.3 独立内测版 5 的用户，可在同一台 Windows 电脑上区分两个画布空间。
-- [内测交流](https://bbtv.ainivox.cn/docs/settings-community/) BBTV 0.2.2 在设置中提供官方交流入口，可从桌面端获取当前展示的群信息。
+- [内测交流](https://bbtv.ainivox.cn/docs/settings-community/) 使用 QQ 扫码加入 BBTV 内测交流群，也可以复制群号，在 QQ 中搜索。
 - [在 BBTV 添加 BBAPI 连接](https://bbtv.ainivox.cn/docs/bbapi-desktop-setup/) 在 0.2.2 桌面版中，一条连接保存一组地址、密钥与用途。可以从桌面打开服务商页面取得密钥，再回来完成配置。
 - [登录或注册 BBAPI](https://bbtv.ainivox.cn/docs/bbapi-register/) 第一次从 BBTV 接入 BBAPI，先在浏览器登录自己的 BBAPI 账户。已有账户可以直接进入密钥管理。
 - [创建 BBTV 专用 API 密钥](https://bbtv.ainivox.cn/docs/bbapi-create-key/) 给 BBTV 的连接单独命名，选好厂商和分组，再设置该密钥能消耗的额度与有效期。
