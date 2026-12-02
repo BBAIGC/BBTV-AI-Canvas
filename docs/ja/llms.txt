@@ -3,8 +3,9 @@
 - [Windows 版 BBTV の正式版をインストールする](https://bbtv.ainivox.cn/ja/docs/install-windows/) BBTV 0.2.2 をダウンロードし、最初のキャンバスを開くまでの手順です。初回起動時にクラウド API を選ぶか、セットアップに沿ってローカルの推論エンジンとモデルを準備します。
 - [最初のローカルモデルを準備する](https://bbtv.ainivox.cn/ja/docs/prepare-local-model/) BBTV 0.2.2 に付属する構成ガイドを使用してローカル推論エンジンを準備し、モデル リストに従ってテキストから画像ファイルへのセットを完成させます。
 - [既存の ComfyUI モデルを共用する](https://bbtv.ainivox.cn/ja/docs/share-comfyui/) ComfyUI モデルのセットがすでにある場合は、BBTV にこれらのファイルを直接読み取らせることができます。すでに開始されている ComfyUI サービスに生成タスクをオフロードすることもできます。
-- [正式版、エンジン、モデルをダウンロードする](https://bbtv.ainivox.cn/ja/docs/downloads/) 使いたい機能に合わせてダウンロードしてください。デスクトップアプリ、推論エンジン、モデルは個別にインストールします。
-- [正式版と独立したベータ版を見分ける](https://bbtv.ainivox.cn/ja/docs/internal-edition/) 公式サイトの現在の正式バージョンは0.2.2です。 0.2.3 Standalone Internal Beta 5 を入手したユーザーは、同じ Windows コンピュータ上の 2 つのキャンバス スペースを区別できます。
+- [正式版、エンジン、モデルをダウンロードする](https://bbtv.ainivox.cn/ja/docs/downloads/) 初めてインストールする場合は、まず Windows デスクトップアプリをダウンロードします。クラウドで生成する場合は API 接続を追加してください。自分の GPU を使う場合は、推論エンジンと最初のタスクに必要なモデルもダウンロードします。
+- [BBTV の公式リソース配布先](https://bbtv.ainivox.cn/ja/docs/resource-platforms/) BBTV は BBAIGC アカウントでデスクトップ正式版を GitHub に公開し、推論エンジン、モデル、テンプレート素材を ModelScope で配布しています。一部のモデルは Hugging Face にある各提供元のリポジトリからもダウンロードできます。
+- [正式版と独立したベータ版を見分ける](https://bbtv.ainivox.cn/ja/docs/internal-edition/) 公式サイトの現在の正式版は BBTV 0.2.2 です。両方をインストールしている場合は、Windows のショートカットとアプリ内のバージョン番号で見分けます。以下では独立したベータ版 0.2.3 の第 14 ビルドを例に説明します。
 - [ベータテスターの交流](https://bbtv.ainivox.cn/ja/docs/settings-community/) QQ でコードをスキャンすると BBTV のベータテスターグループに参加できます。グループ番号をコピーして QQ で検索することもできます。
 - [BBTV に BBAPI 接続を追加する](https://bbtv.ainivox.cn/ja/docs/bbapi-desktop-setup/) 0.2.2 デスクトップ バージョンでは、接続はアドレス、キー、および目的のセットを保持します。デスクトップからサービス プロバイダーのページを開いてキーを取得し、戻って構成を完了できます。
 - [BBAPI にログインまたは新規登録する](https://bbtv.ainivox.cn/ja/docs/bbapi-register/) BBTV から BBAPI に初めてアクセスする場合は、まずブラウザで BBAPI アカウントにログインします。すでにアカウントをお持ちの場合は、直接キー管理に入ることができます。
