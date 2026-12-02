@@ -432,7 +432,7 @@ article pre code { padding: 0; border: 0; background: transparent; color: inheri
 .community-invite {
   width: fit-content;
   max-width: 100%;
-  margin-block: 8px 24px;
+  margin: 8px auto 24px;
 }
 .community-invite img {
   display: block;
