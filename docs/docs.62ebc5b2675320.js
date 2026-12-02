@@ -70,6 +70,32 @@
   matchMedia('(min-width:791px)').addEventListener('change', () => showMenu(false));
   addEventListener('pageshow', () => { showMenu(false); revealCurrentPage(); });
 
+  function highlight(node, value, needles) {
+    const lower = value.toLowerCase();
+    let offset = 0;
+    while (offset < value.length) {
+      let start = -1, length = 0;
+      for (const term of needles) {
+        const index = lower.indexOf(term, offset);
+        if (index !== -1 && (start === -1 || index < start || (index === start && term.length > length))) {
+          start = index; length = term.length;
+        }
+      }
+      if (start < 0) { node.append(value.slice(offset)); break; }
+      node.append(value.slice(offset,start));
+      const mark = document.createElement('mark');
+      mark.textContent = value.slice(start,start+length);
+      node.append(mark);
+      offset = start+length;
+    }
+  }
+  function excerpt(entry, needles) {
+    const source = entry.text;
+    const lower = source.toLowerCase();
+    const match = needles.find(term => lower.includes(term));
+    const start = match ? Math.max(0,lower.indexOf(match)-8) : 0;
+    return (start ? '…' : '') + source.slice(start,start+120);
+  }
   function render() {
     results.replaceChildren();
     selected = -1;
@@ -87,23 +113,37 @@
       const exact = (title.includes(query) ? 28 : 0) + (page.includes(query) ? 12 : 0) + (body.includes(query) ? 4 : 0);
       return {entry, score: exact + (hits && hits >= Math.ceil(words.length * .65) ? scores.reduce((a,b) => a+b,0) + hits * 8 : 0)};
     }).filter(match => match.score).sort((a,b) => b.score-a.score);
-    status.textContent = ranked.length ? '找到 ' + ranked.length + ' 个段落' : '没有找到相关段落。试试功能名称或按钮上的文字。';
-    for (const {entry} of ranked.slice(0,30)) {
+    const seen = new Set();
+    const matches = ranked.filter(({entry}) => {
+      const path = entry.url.split('#')[0];
+      if (seen.has(path)) return false;
+      seen.add(path); return true;
+    });
+    const directTerms = words.flat().filter(term => query.includes(term));
+    const needles = [...new Set([query,...directTerms,...words.flat()])].filter(Boolean);
+    status.classList.toggle('sr-only',matches.length > 0);
+    status.textContent = matches.length ? '找到 ' + matches.length + ' 篇文档' : '没有找到相关文档';
+    for (const {entry} of matches.slice(0,30)) {
       const a = document.createElement('a');
       a.href = entry.url;
       a.id = 'match-' + results.children.length;
       a.setAttribute('role','option');
       a.tabIndex = -1;
-      for (const [tag,value] of [['small',entry.group + ' / ' + entry.page],['strong',entry.title]]) {
-        const el = document.createElement(tag);
-        el.textContent = value;
-        a.append(el);
-      }
-      const preview = document.createElement('span');
-      const word = words.flat().find(term => entry.text.toLowerCase().includes(term)) || query;
-      const start = Math.max(0, entry.text.toLowerCase().indexOf(word) - 16);
-      preview.textContent = (start ? '…' : '') + entry.text.slice(start,start+98);
-      a.append(preview);
+      const header = document.createElement('div');
+      header.className = 'match-heading';
+      const title = document.createElement('strong'), category = document.createElement('small');
+      const inPageTitle = directTerms.some(term => entry.page.toLowerCase().includes(term));
+      const name = inPageTitle ? entry.page : entry.title;
+      const parent = inPageTitle ? entry.group : entry.page;
+      highlight(title,name,needles);
+      category.append('/ ');
+      highlight(category,parent,needles);
+      header.append(title,category);
+      const preview = document.createElement('div');
+      preview.className = 'match-excerpt';
+      highlight(preview,excerpt(entry,needles),needles);
+      a.setAttribute('aria-label',name + ' / ' + parent + '。' + preview.textContent);
+      a.append(header,preview);
       a.addEventListener('click',closeResults);
       results.append(a);
     }
@@ -119,6 +159,7 @@
     popup.hidden = false;
     input.setAttribute('aria-expanded','true');
     if (!index.length) {
+      status.classList.remove('sr-only');
       status.textContent = '正在加载搜索索引…';
       try {
         indexRequest ??= fetch(search.dataset.index).then(r => {
