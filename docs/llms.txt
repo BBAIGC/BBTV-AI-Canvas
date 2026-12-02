@@ -25,10 +25,37 @@
 - [重新生成当前图片或按 +1 保留分支](https://bbtv.ainivox.cn/docs/image-regenerate-or-variant/) 重做已生成的图片之前，先决定是否还要对照旧版。结果是否由当前节点生成，也决定这里可以使用哪个动作。
 - [下载单张图片与批量交付](https://bbtv.ainivox.cn/docs/image-save-and-download/) 把选中的终稿保存为图片文件。成组交付时，桌面端可以逐张下载，也可以生成 ZIP。
 - [图片节点的快捷工具](https://bbtv.ainivox.cn/docs/image-toolbar/) 选中已经显示图片的节点，图片上方会展开工具栏。以下为 0.2.2 正式版的默认排列。
+- [图片顶部「编辑」的五种方式](https://bbtv.ainivox.cn/docs/image-editor/) 选中一张已经显示在画布上的图片，点上方有文字的「编辑」。BBTV 0.2.2 会在原图旁打开五个入口。可以直接拖入自己的图片，也可以从模板已有的参考图开始。
+- [发送标注并生成编辑图](https://bbtv.ainivox.cn/docs/image-editor-annotation/) 用「天宫长廊」做一次局部打光修改。原图负责建筑和人物的外观，手绘指引告诉模型在哪儿增加晨光。
+- [用编号气泡为图片添加位置评论](https://bbtv.ainivox.cn/docs/image-editor-comments/) 需要分别修改道路和云海时，在两个位置添加两条评论。BBTV 会记住每条评论的编号、文字及在原图中的位置。
+- [移除图片背景并检查透明边缘](https://bbtv.ainivox.cn/docs/image-editor-background/) 「移除背景」以当前图片作为前景来源。对人物、产品或其他明确主体，先选好支持图像编辑的模型，再提交背景处理。
+- [按类别准备去水印节点](https://bbtv.ainivox.cn/docs/image-editor-watermark/) 在有权修改的图片上，选择需要处理的叠加标记。按图片实际情况选择类型，保留商品本身的文字、商标、服饰印花和场景招牌。
+- [擦除对象并发送黑白蒙版](https://bbtv.ainivox.cn/docs/image-editor-erase/) 擦除用于移除选区中的对象，让模型根据周边画面补齐内容。需要把原物件换成指定的新内容时，可使用「局部重绘」。
+- [图片复刻](https://bbtv.ainivox.cn/docs/image-recreate/) 从原图提取画面描述，再用选定的图片模型生成一张新图。以下步骤使用 BBTV 0.2.2 和「人物多角度」项目的「人物参考」图片。
+- [反推提示词](https://bbtv.ainivox.cn/docs/image-reverse-prompt/) 从选中的图片创建一个关联的文本节点，让视觉模型描述画面。BBTV 0.2.2 会先准备节点，由你核对模型和参数后提交。
+- [图片二采](https://bbtv.ainivox.cn/docs/image-second-pass/) 在 0.2.2 中，可将当前节点已经生成的本地 Krea2 或 MOSS 成图重新编码，再用 Krea2 二采设置生成一张派生结果。
+- [画笔、文字与形状标注](https://bbtv.ainivox.cn/docs/image-annotation/) 在原图上画线、圈选位置或写字，再把要求送到新的标注编辑节点。以下操作使用 BBTV 0.2.2。
+- [修复人脸细节](https://bbtv.ainivox.cn/docs/image-face-restore/) 用已安装的人脸检测与修复模型处理原图里的人脸。先选择有人脸的图片，再调整修复力度。
+- [移除图片中的叠加水印](https://bbtv.ainivox.cn/docs/image-remove-watermark/) 对自己的素材选择需要清理的水印类别，再用支持图片编辑的模型填补遮挡区域。
+- [将宫格图切为单张图片](https://bbtv.ainivox.cn/docs/image-grid-split/) 在一张拼图上设定行列与分割线，取出需要的格子。BBTV 会把选中的格子放到画布上。
+- [按框选区域分离图层](https://bbtv.ainivox.cn/docs/image-layer-separation/) 在原图上标出要单独取出的对象，再对相应选区执行拆分。
+- [旋转与镜像图片](https://bbtv.ainivox.cn/docs/image-rotate/) 点击图片工具栏右端的旋转按钮，预览角度和镜像效果后再保存。
+- [下载节点里的图片](https://bbtv.ainivox.cn/docs/image-download/) 选中需要交付的成图，通过图片工具栏右端的下载按钮保存文件。
+- [预览大图与检查细节](https://bbtv.ainivox.cn/docs/image-preview/) 在独立的大图预览中核对当前节点的画面和分辨率，再决定是否导出。
+- [多机位九宫格](https://bbtv.ainivox.cn/docs/asset-camera-grid/) 从一张场景或人物参考里挑选镜头。
+- [脸部三视图](https://bbtv.ainivox.cn/docs/asset-face-three-view/) 用一张头肩照制作选角或人物连续性参考。
+- [角色设定板](https://bbtv.ainivox.cn/docs/asset-character-sheet/) 在一张角色设计稿里同时交付全身、头部和材质细节。
+- [三视图（横向）](https://bbtv.ainivox.cn/docs/asset-three-view/) 对照同一主体从正面、侧面和背面看到的轮廓。
+- [六视图（横向）](https://bbtv.ainivox.cn/docs/asset-six-view/) 为建模或多方向展示补齐一组可比的参考。
+- [面部四视图](https://bbtv.ainivox.cn/docs/asset-face-four-view/) 比较同一人物的平视、侧视、俯视和仰视面部。
+- [人物细节四视图](https://bbtv.ainivox.cn/docs/asset-character-detail-four-view/) 同时交付人物辨识、服装细节与背面造型。
+- [正背面与肖像](https://bbtv.ainivox.cn/docs/asset-front-back-portrait/) 一张横图内同时看正面全身、背面全身和面部肖像。
+- [白底图](https://bbtv.ainivox.cn/docs/asset-white-background/) 为角色或产品制作保持原构图的纯白背景图。
+- [场景设定图](https://bbtv.ainivox.cn/docs/asset-scene-sheet/) 把一个空间的全貌、不同观察角度和局部构造整理到同一张图。
+- [产品设定图](https://bbtv.ainivox.cn/docs/asset-product-sheet/) 给产品展示准备一张包含整体外形、不同视角和材质细节的设定板。
 - [图片节点的更多操作](https://bbtv.ainivox.cn/docs/image-more/) 选中图片，在顶部工具栏点「更多」。带箭头的菜单可继续展开，带说明按钮的预设可先查看效果说明。
 - [全景生成](https://bbtv.ainivox.cn/docs/panorama-generate/) 选一张能辨认空间方向的原图，例如室内走廊。
 - [全景球形图](https://bbtv.ainivox.cn/docs/panorama-view/) 先准备能表达一圈视野的全景展开图。常见的等距柱状展开图宽高比为 2:1。
-- [复刻图片](https://bbtv.ainivox.cn/docs/image-recreate/) 使用想要参考构图、材质或照明的图片。需要一个能读图的反推模型及一个可用的生图模型。
 - [灯光控制](https://bbtv.ainivox.cn/docs/image-light-control/) 选择一张照明方向明显的图片，便于确认主光和高光变化。
 - [分镜与推演](https://bbtv.ainivox.cn/docs/image-story-branches/) 准备一张主体和动作清楚的图。静态分镜使用图像编辑能力，前后推演需要支持首帧或尾帧的视频模型。
 - [电影光影与布光预设](https://bbtv.ainivox.cn/docs/image-light-presets/) 选择同一原图建立几个分支，可以比较同一人物或产品在四种光照下的外观。

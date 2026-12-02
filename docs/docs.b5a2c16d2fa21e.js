@@ -32,6 +32,10 @@
     'bbapi-quick-import':'BBAPI 快速导入 快捷导入 一键导入 BBTV 唤起 桌面 确认导入 文本 图片 连接用途',
     'api-feedback-request':'申请 API 兼容问题 反馈 诊断',
     'settings-generation':'生成设置 水印 参数 缓存',
+    'image-editor':'编辑图片 图片编辑 改图 编辑菜单',
+    'image-editor-comments':'位置评论 评论气泡 编号 N1 N2 批注',
+    'image-annotation':'图片标注 文字箭头 画笔 矩形 圈选',
+    'image-reverse-prompt':'反推提示词 反对提示 反推图片 识图描述',
     'image-more':'图片节点 更多 工具栏',
     'video-more':'视频节点 更多 工具栏',
     'bbapi':'BBAPI 接口 分组 Key 选模型',
@@ -119,7 +123,8 @@
       const scores = words.map(family => Math.max(...family.map(word => (title.includes(word) ? 10 : 0) + (page.includes(word) ? 3 : 0) + (body.includes(word) ? 2 : 0))));
       const hits = scores.filter(Boolean).length;
       const exact = (title.includes(query) ? 28 : 0) + (page.includes(query) ? 12 : 0) + (body.includes(query) ? 4 : 0);
-      return {entry, score: exact + (hits && hits >= Math.ceil(words.length * .65) ? scores.reduce((a,b) => a+b,0) + hits * 8 : 0)};
+      const toolMatch = entry.keywords?.some(label => normalize(label) === query) ? 80 : 0;
+      return {entry, score: toolMatch + exact + (hits && hits >= Math.ceil(words.length * .65) ? scores.reduce((a,b) => a+b,0) + hits * 8 : 0)};
     }).filter(match => match.score).sort((a,b) => b.score-a.score);
     const seen = new Set();
     const matches = ranked.filter(({entry}) => {
@@ -140,7 +145,7 @@
       const header = document.createElement('div');
       header.className = 'match-heading';
       const title = document.createElement('strong'), category = document.createElement('small');
-      const inPageTitle = directTerms.some(term => entry.page.toLowerCase().includes(term));
+      const inPageTitle = entry.keywords?.some(label => normalize(label) === query) || directTerms.some(term => entry.page.toLowerCase().includes(term));
       const name = inPageTitle ? entry.page : entry.title;
       const parent = inPageTitle ? entry.group : entry.page;
       highlight(title,name,needles);
