@@ -7,8 +7,9 @@
 - [在 BBTV 添加 BBAPI 连接](https://bbtv.ainivox.cn/docs/bbapi-desktop-setup/) 在 0.2.2 桌面版中，一条连接保存一组地址、密钥与用途。可以从桌面打开服务商页面取得密钥，再回来完成配置。
 - [登录或注册 BBAPI](https://bbtv.ainivox.cn/docs/bbapi-register/) 第一次从 BBTV 接入 BBAPI，先在浏览器登录自己的 BBAPI 账户。已有账户可以直接进入密钥管理。
 - [创建 BBTV 专用 API 密钥](https://bbtv.ainivox.cn/docs/bbapi-create-key/) 给 BBTV 的连接单独命名，选好厂商和分组，再设置该密钥能消耗的额度与有效期。
-- [选择文字、图片或全景分组](https://bbtv.ainivox.cn/docs/bbapi-choose-group/) 分组决定这把密钥能使用哪些模型。先按想做的任务选模型，再在创建表单中找到提供该模型的厂商和分组。
+- [选择文字、图片或全景分组](https://bbtv.ainivox.cn/docs/bbapi-choose-group/) 两把密钥都选 OpenAI。文字优先用 gpt-6-luna，图片优先用 gpt-image-2.6-sunburst。选择对应分组后，回画布设置不同的连接用途。
 - [复制密钥并返回 BBTV](https://bbtv.ainivox.cn/docs/bbapi-copy-key/) 找到刚建好的密钥，在自己的电脑上手动粘贴到画布，或使用网页提供的「导入 BBTV」。
+- [从 BBAPI 网页快捷导入 BBTV](https://bbtv.ainivox.cn/docs/bbapi-quick-import/) 在 BBAPI 选中一把密钥，点「导入 BBTV」，再到桌面确认用途。文字和生图分别保存为两条连接，便于在助手和图片节点中直接选择。
 - [按任务选择分组、连接用途和模型类型](https://bbtv.ainivox.cn/docs/bbapi-model-types/) BBAPI 网站的分组决定密钥能调用哪些模型。BBTV 的用途和模型类型决定这些模型会出现在哪个菜单。配置时需要两边都选对。
 - [配置文本与视觉理解模型](https://bbtv.ainivox.cn/docs/bbapi-language-models/) 用文本模型写分镜、润色提示词。要让助手描述素材内容，模型还需要支持图像输入。
 - [在画布助手选模型并发送](https://bbtv.ainivox.cn/docs/bbapi-assistant/) 助手输入框可以写创作要求，也可以通过 @ 引用画布素材。本页从选择云端模型讲到核对回复。

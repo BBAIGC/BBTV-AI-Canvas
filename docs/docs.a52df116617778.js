@@ -25,6 +25,7 @@
     'bbapi-create-key':'BBAPI Key 密钥 申请 令牌 新建',
     'bbapi-choose-group':'BBAPI 分组 大语言模型 图片 视频',
     'bbapi-desktop-setup':'BBAPI Base URL 接口地址 添加连接',
+    'bbapi-quick-import':'BBAPI 快速导入 快捷导入 一键导入 BBTV 唤起 桌面 确认导入 文本 图片 连接用途',
     'api-feedback-request':'申请 API 兼容问题 反馈 诊断',
     'settings-generation':'生成设置 水印 参数 缓存',
     'image-more':'图片节点 更多 工具栏',
@@ -68,7 +69,10 @@
   }
   menu.addEventListener('click', () => showMenu(!categories.classList.contains('open')));
   matchMedia('(min-width:791px)').addEventListener('change', () => showMenu(false));
-  addEventListener('pageshow', () => { showMenu(false); revealCurrentPage(); });
+  addEventListener('pageshow', () => {
+    showMenu(false);
+    revealCurrentPage();
+  });
 
   function highlight(node, value, needles) {
     const lower = value.toLowerCase();
