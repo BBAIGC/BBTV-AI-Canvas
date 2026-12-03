@@ -113,12 +113,14 @@
 - [画布 · 通用](https://bbtv.ainivox.cn/docs/settings-general/) 在 0.2.2 的「设置 → 画布 → 通用」调整素材位置、整理方向和卡片操作。在下次批量导入前选好排列方式，能省去逐张移动。
 - [画布 · 生成](https://bbtv.ainivox.cn/docs/settings-generation/) 在「设置 → 画布 → 生成」管理新节点的默认行为、任务完成提醒以及导出图片携带的内容。本页按 0.2.2 正式版说明。
 - [画布 · 外观](https://bbtv.ainivox.cn/docs/settings-appearance/) 在 0.2.2 的「设置 → 画布 → 外观」调整节点显示。打开一条有连线、有生成结果的工作流，改变开关后可直接对照画面。
+- [全局磨砂玻璃](https://bbtv.ainivox.cn/docs/settings-frosted-glass/) 本页实拍 BBTV 0.2.3 内测版 18。画布工具条、节点工具条和面板可分别透出背景颜色。
 - [画布 · Agent](https://bbtv.ainivox.cn/docs/settings-agent/) 0.2.2 的「设置 → 画布 → Agent」控制进入画布时的助手面板。要让助手回应消息，还需配置可用的语言模型。
 - [画布 · 快捷键](https://bbtv.ainivox.cn/docs/settings-shortcuts/) 在「设置 → 画布 → 快捷键」查看或重设本机按键。以下为 0.2.2 Windows 正式版的默认组合，界面显示的是你当前保存的组合。
 - [模型与引擎 · 引擎](https://bbtv.ainivox.cn/docs/settings-engine/) 打开「设置 → 模型与引擎 → 引擎」，决定这次创作使用 BBTV 管理的环境、外部 ComfyUI 或云端 API。以下为 0.2.2 的设置项。
 - [模型与引擎 · 模型](https://bbtv.ainivox.cn/docs/settings-models/) 0.2.2 的「模型」页把一个模型用到的文件按用途列出。找不到模型时先对文件名、分类和状态，再决定要下载还是复用现有文件。
 - [模型与引擎 · 安装方式](https://bbtv.ainivox.cn/docs/settings-installation/) 0.2.2 支持导入完整引擎包、选择已解压引擎，也可以检测已有的 ComfyUI。进入「设置 → 模型与引擎 → 安装方式」按手上的资源选一条路径。
 - [API 接口设置项](https://bbtv.ainivox.cn/docs/settings-api/) 0.2.3 内测版 15 起，打开「设置 → API 接口」即可查看连接列表。点铅笔编辑连接，或拖动左侧手柄调整顺序。
+- [API 连接列表与快速测试](https://bbtv.ainivox.cn/docs/settings-api-quick-test/) 本教程适用于 0.2.3 内测版 19 的 API 界面。可查看连接延迟、编辑接口，并把选好的测试任务放进画布。
 - [素材存储](https://bbtv.ainivox.cn/docs/settings-storage/) 0.2.2 将素材存储方式和本机素材目录放在两个入口。想把新生成的图片、视频保存到其他磁盘时，请使用画布通用设置。
 - [前置提示词 · 处理与优化](https://bbtv.ainivox.cn/docs/settings-prompts/) 0.2.2 的「设置 → 前置提示词 → 处理与优化」可编辑图片反推、提示词优化、文本处理及目标模型说明。在左侧选条目，右侧编辑其文字。
 - [前置提示词 · 风格预设](https://bbtv.ainivox.cn/docs/settings-styles/) 在 0.2.2 的「设置 → 前置提示词 → 风格预设提示词」编辑预设，下次在适用的图片工具中选择该风格即可使用。
