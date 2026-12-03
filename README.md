@@ -112,10 +112,11 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 <table align="center">
 <tr><th>原图</th><th>H3 照片恢复</th><th>4 倍高清放大</th></tr>
 <tr>
-<td align="center"><a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/dog-original-thumb.webp" width="220" alt="两只狗看手机的原图" /></a><br>628 × 628</td>
-<td align="center"><a href="docs/assets/prd4/photo-restored.png?raw=true"><img src="docs/assets/prd4/dog-restored-thumb.webp" width="220" alt="H3 恢复后的毛发和五官细节" /></a><br>2048 × 2048</td>
-<td align="center"><a href="docs/assets/prd4/dog-vosr2-8192.jpg?raw=true"><img src="docs/assets/prd4/dog-vosr2-thumb.webp" width="220" alt="VOSR2 将 H3 恢复结果放大 4 倍后的图像" /></a><br>8192 × 8192</td>
+<td align="center"><a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/dog-original-thumb.webp" width="220" alt="两只狗看手机的原图" /></a></td>
+<td align="center"><a href="docs/assets/prd4/photo-restored.png?raw=true"><img src="docs/assets/prd4/dog-restored-thumb.webp" width="220" alt="H3 恢复后的毛发和五官细节" /></a></td>
+<td align="center"><a href="docs/assets/prd4/dog-vosr2-8192.jpg?raw=true"><img src="docs/assets/prd4/dog-vosr2-thumb.webp" width="220" alt="VOSR2 将 H3 恢复结果放大 4 倍后的图像" /></a></td>
 </tr>
+<tr><td align="center">628×628</td><td align="center">2048×2048</td><td align="center">8192×8192</td></tr>
 </table>
 
 <details>
