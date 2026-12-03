@@ -341,6 +341,7 @@
       "bytes": 318819792
     },
     "studio:minimax-h3:pika6-ref": {
+      "updateNotice": false,
       "fileIds": [
         "file-021",
         "file-025",

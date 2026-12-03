@@ -4,6 +4,15 @@
 
 选择一套方案，将代码块内的完整内容发给 [Codex](https://chatgpt.com/codex)、[Claude Code](https://claude.com/product/claude-code)、[豆包工作](https://www.doubao.com/work)、[WorkBuddy](https://www.workbuddy.cn/)、[字节 TRAE](https://www.trae.cn/download)、[MiniMax Code](https://code.minimax.cn/about) 等可以检查本机文件与运行环境的智能体。三种方案都先核对实际硬件和已存在的 ComfyUI，保留原有模型、项目与设置。网盘下载可能需要本人登录或提供已下载的本地压缩包。
 
+<!-- BBTV_ENGINE_CHOICE_START -->
+## 选择推理引擎与模型目录
+
+- 只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+- 使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+<!-- BBTV_ENGINE_CHOICE_END -->
+
 ## 按电脑配置推荐
 
 先检测硬件与已有资源，再选择适合本机的图片、视频或放大能力。
@@ -13,6 +22,10 @@
 方案：按电脑配置推荐
 1. 优先根据这台电脑的实际显存、内存和磁盘空间推荐组合；先完成可运行的最小闭环，再按我的用途逐项增加功能。
 2. 如果显存或存储不足，说明具体不满足的模型与替代方案，不因为作者电脑能运行就承诺本机也能运行。
+
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
 
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
@@ -33,10 +46,10 @@
 已公开文件直链清单：https://raw.githubusercontent.com/BBAIGC/BBTV-AI-Canvas/main/docs/model-library-published.json
 魔搭基础模型：https://modelscope.cn/models/BBAIGC/bbtv-basic-models
 魔搭扩展与 3D 模型：https://modelscope.cn/models/BBAIGC/bbtv-model-library
-推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/e7505ea2d07f17544225bfa966c9b59e82ab0899/BBTV-Engine-0.1.18-Windows-x64.zip
-引擎文件：BBTV-Engine-0.1.18-Windows-x64.zip
-引擎字节数：4872523089
-引擎 SHA256：0095404efa405db16b332c159256e8a3becad4f639212214e674a9fbce323d64
+推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/24da27440524bb695d4540c8044feb19ab45cf92/BBTV-Engine-0.2.0-Windows-x64.zip
+引擎文件：BBTV-Engine-0.2.0-Windows-x64.zip
+引擎字节数：4924840946
+引擎 SHA256：3f1e595a11402cbe6afb8c2927665464a99abaadc6078565ae7c89dec369397c
 引擎百度网盘备用：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx#list/path=%2FBBTV%E6%9B%B4%E6%96%B0%E8%B5%84%E6%BA%90%E5%BA%93%2FBBTV%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%2B%E5%85%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%2F02-%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E&vmode=list（提取码：rpmx）
 模型资源：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx（提取码：rpmx）
 作者电脑：i7-12700KF · 64 GB 内存 · RTX 5060 Ti 16 GB
@@ -52,6 +65,10 @@
 1. 先询问我主要需要图片生成、视频生成还是图片放大，只部署选定功能和必须的配套依赖，不把作者完整模型库全部下载。
 2. 轻量是相对作者全套减少资源，并不是低显存保证。特别核对视频模型、编码器、VAE 和默认加速 LoRA 的总大小，以及本机可用显存与内存。
 
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
 2. 如果尚未安装 BBTV，只从官网或官方 GitHub Releases 获取 Windows 二进制安装器，核对版本和校验值后安装；GitHub 是安装包与使用文档入口，不要求克隆源码或在本机编译。
@@ -71,10 +88,10 @@
 已公开文件直链清单：https://raw.githubusercontent.com/BBAIGC/BBTV-AI-Canvas/main/docs/model-library-published.json
 魔搭基础模型：https://modelscope.cn/models/BBAIGC/bbtv-basic-models
 魔搭扩展与 3D 模型：https://modelscope.cn/models/BBAIGC/bbtv-model-library
-推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/e7505ea2d07f17544225bfa966c9b59e82ab0899/BBTV-Engine-0.1.18-Windows-x64.zip
-引擎文件：BBTV-Engine-0.1.18-Windows-x64.zip
-引擎字节数：4872523089
-引擎 SHA256：0095404efa405db16b332c159256e8a3becad4f639212214e674a9fbce323d64
+推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/24da27440524bb695d4540c8044feb19ab45cf92/BBTV-Engine-0.2.0-Windows-x64.zip
+引擎文件：BBTV-Engine-0.2.0-Windows-x64.zip
+引擎字节数：4924840946
+引擎 SHA256：3f1e595a11402cbe6afb8c2927665464a99abaadc6078565ae7c89dec369397c
 引擎百度网盘备用：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx#list/path=%2FBBTV%E6%9B%B4%E6%96%B0%E8%B5%84%E6%BA%90%E5%BA%93%2FBBTV%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%2B%E5%85%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%2F02-%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E&vmode=list（提取码：rpmx）
 模型资源：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx（提取码：rpmx）
 作者电脑：i7-12700KF · 64 GB 内存 · RTX 5060 Ti 16 GB
@@ -90,6 +107,10 @@
 1. 以作者公开清单为目标逐项核对图片、视频、编辑、放大与配套资源；先统计整套下载和解压空间，列明现有文件可复用的部分。
 2. 完整资源数量不等于本机能同时加载。按我的硬件选择精度、分辨率和资源释放策略；作者硬件仅作参考，不把所有模型强行常驻显存。
 
+只复用已有模型目录时，在「设置 → 模型与引擎 → 引擎」选「BBTV 推理引擎（推荐）」，在配置引导的「共用模型文件夹」选择原有 models 目录。校验并复用已有权重，仅补缺失文件。
+使用自备 ComfyUI 时，先启动该环境，再选「连接已运行的 ComfyUI」，填写实际服务地址并保存。核对该服务的核心版本、Python 环境、模型搜索目录和所选功能需要的节点。
+使用 H3 Image 时，到所选引擎的实际服务地址请求 /object_info/MiniMaxH3ImageConditioning，确认响应包含同名节点。权重齐全但缺少节点时，可切换到已验证支持该节点的 BBTV 配套引擎，继续使用原模型目录。若要保留自备环境，先备份核心版本、Python 依赖和配置，核对插件兼容性后更新到提供该节点的兼容核心。重启所选引擎，复查节点，在 BBTV 刷新模型列表并生成一张图片。
+
 共同执行要求：
 1. 先按“01-软件包 → 02-推理引擎 → 03-基础模型”准备常用本地能力；其他模型按软件提示下载“04-可选扩展”内对应真实权重文件夹并直接拖入 BBTV。共享组件位于各功能的“00-共享配套”，已匹配文件只需一份，不重复下载。再检测本机 Windows、CPU、内存、GPU、可用显存、驱动和目标磁盘空间，不用作者配置代替实际硬件。
 2. 如果尚未安装 BBTV，只从官网或官方 GitHub Releases 获取 Windows 二进制安装器，核对版本和校验值后安装；GitHub 是安装包与使用文档入口，不要求克隆源码或在本机编译。
@@ -109,10 +130,10 @@
 已公开文件直链清单：https://raw.githubusercontent.com/BBAIGC/BBTV-AI-Canvas/main/docs/model-library-published.json
 魔搭基础模型：https://modelscope.cn/models/BBAIGC/bbtv-basic-models
 魔搭扩展与 3D 模型：https://modelscope.cn/models/BBAIGC/bbtv-model-library
-推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/e7505ea2d07f17544225bfa966c9b59e82ab0899/BBTV-Engine-0.1.18-Windows-x64.zip
-引擎文件：BBTV-Engine-0.1.18-Windows-x64.zip
-引擎字节数：4872523089
-引擎 SHA256：0095404efa405db16b332c159256e8a3becad4f639212214e674a9fbce323d64
+推理引擎 · 魔搭直链：https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/24da27440524bb695d4540c8044feb19ab45cf92/BBTV-Engine-0.2.0-Windows-x64.zip
+引擎文件：BBTV-Engine-0.2.0-Windows-x64.zip
+引擎字节数：4924840946
+引擎 SHA256：3f1e595a11402cbe6afb8c2927665464a99abaadc6078565ae7c89dec369397c
 引擎百度网盘备用：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx#list/path=%2FBBTV%E6%9B%B4%E6%96%B0%E8%B5%84%E6%BA%90%E5%BA%93%2FBBTV%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%2B%E5%85%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%2F02-%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E&vmode=list（提取码：rpmx）
 模型资源：https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx（提取码：rpmx）
 作者电脑：i7-12700KF · 64 GB 内存 · RTX 5060 Ti 16 GB

@@ -195,7 +195,8 @@
     "docs/model-library-published.json",
     "release-notes/0.2.1.md",
     "release-notes/0.2.2.md",
-    "docs/assets/bbtv-startup-banner.svg"
+    "docs/assets/bbtv-startup-banner.svg",
+    "release-notes/0.2.3.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -212,12 +213,12 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.2",
+  "generatedFromVersion": "0.2.3",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
-      "bytes": 19755,
-      "sha256": "6d7b4dea1af38ef9cb09e7bc8692ae2f66cdab13e8b5e748fedfe98ae4fb50a3"
+      "bytes": 23722,
+      "sha256": "670c50e2712378b5a009b22b50ea31205977f472fcc1899c4767fec9bd4001fa"
     },
     {
       "path": "docs/模型安装说明.txt",
@@ -233,6 +234,11 @@
       "path": "docs/assets/bbtv-qq-group.jpg",
       "bytes": 601435,
       "sha256": "990ccb2bfd52b96c9e3e36812fab8e3ceb05c3d7d4cf4d06037ffcd2190859cf"
+    },
+    {
+      "path": "docs/assets/bbtv-startup-banner.svg",
+      "bytes": 448,
+      "sha256": "e0407bd89710bef3ab2c2ad390425e604b34f3668b1abe1dce3a29030b749c2b"
     },
     {
       "path": "docs/assets/canvas-preferences.png",
@@ -446,8 +452,8 @@
     },
     {
       "path": "docs/distribution-resources.json",
-      "bytes": 47807,
-      "sha256": "5c17b99d1e12bbdbfadc6997483f0c2c0e562ee35220381a0835720002d57519"
+      "bytes": 51837,
+      "sha256": "be7f249851f68982f171ee7a6d8848b81a0cbd4f1b45a2402d67ca1521123a56"
     },
     {
       "path": "docs/H3图片与视频示例.md",
@@ -561,8 +567,8 @@
     },
     {
       "path": "docs/model-distribution-inventory.json",
-      "bytes": 181363,
-      "sha256": "ee0ab35ab698e67d60ee21e2d3c2ef0d60a6f4ec53171dedddad8c9ac60d8beb"
+      "bytes": 181392,
+      "sha256": "2d3941d2a607aebb021a126c1647665ddfd0ffd6b1777ed2c8d4e9f21bd3f6e0"
     },
     {
       "path": "docs/model-library-published.json",
@@ -591,8 +597,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 48173,
-      "sha256": "b325e63b71de042278ca1cccd54f12b287f1f3ee370b87b36d50af2aa67fc206"
+      "bytes": 48166,
+      "sha256": "1b940041d54173c14fb475217a49c9aea19c28fc7b628ae7b67f451b63a7f56e"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -765,9 +771,9 @@
       "sha256": "b5b413d96ce5b4cf62426dbb432a94583e5fd294f90f9642bfed5289feb11bb7"
     },
     {
-      "path": "docs/assets/bbtv-startup-banner.svg",
-      "bytes": 448,
-      "sha256": "e0407bd89710bef3ab2c2ad390425e604b34f3668b1abe1dce3a29030b749c2b"
+      "path": "release-notes/0.2.3.md",
+      "bytes": 2687,
+      "sha256": "6b0bec63cca21f42a794d02d4e302b2b6f6d39952e071a9f2b24d7d19520e11b"
     }
   ],
   "auditResult": {
