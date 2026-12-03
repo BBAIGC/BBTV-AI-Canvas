@@ -107,20 +107,16 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 
 ### MiniMax H3 Image 细节增强
 
-同一张照片先用 MiniMax H3 Image 恢复细节，再用 VOSR2 将恢复结果放大 4 倍。点小图可查看对应分辨率的图片。
+**原图 · 628 × 628**
 
-<table align="center">
-<tr><th>原图</th><th>H3 照片恢复</th><th>4 倍高清放大</th></tr>
-<tr>
-<td align="center"><a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/dog-original-thumb.webp" width="220" alt="两只狗看手机的原图" /></a></td>
-<td align="center"><a href="docs/assets/prd4/photo-restored.png?raw=true"><img src="docs/assets/prd4/dog-restored-thumb.webp" width="220" alt="H3 恢复后的毛发和五官细节" /></a></td>
-<td align="center"><a href="docs/assets/prd4/dog-vosr2-8192.jpg?raw=true"><img src="docs/assets/prd4/dog-vosr2-thumb.webp" width="220" alt="VOSR2 将 H3 恢复结果放大 4 倍后的图像" /></a></td>
-</tr>
-<tr><td align="center">628×628</td><td align="center">2048×2048</td><td align="center">8192×8192</td></tr>
-</table>
+<a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/photo-original.png" width="320" alt="两只狗看手机的原图" /></a>
+
+**原图与 H3 细节增强** · [手动滑动对比](https://bbtv.ainivox.cn/review/prd4/#image)
+
+<a href="https://bbtv.ainivox.cn/review/prd4/#image"><img src="docs/assets/prd4/compare-original-detail.webp" width="480" alt="左侧为原图，右侧为 H3 细节增强结果。点图打开手动对比。" /></a>
 
 <details>
-<summary>查看另一次 H3 细节增强的画布截图与参数</summary>
+<summary>查看这次 H3 细节增强的画布截图与参数</summary>
 
 ![MiniMax H3 Image 原生图生图与狗狗细节增强的完整实机截图](docs/assets/prd4/h3-image-detail.png)
 
