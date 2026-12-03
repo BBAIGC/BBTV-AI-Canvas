@@ -41,10 +41,7 @@
       options.append(link);
     }
     group.append(trigger, options);
-    const measure = () => {
-      group.style.setProperty('--source-closed', trigger.offsetWidth + 'px');
-      group.style.setProperty('--source-open', options.scrollWidth + 'px');
-    };
+    const measure = () => group.style.setProperty('--source-open', (options.scrollWidth + 2) + 'px');
     requestAnimationFrame(measure);
     document.fonts?.ready.then(measure);
     function expand(open) {
@@ -142,6 +139,7 @@
     fitNavigation(); window.addEventListener('resize', fitNavigation); document.fonts?.ready.then(fitNavigation);
   }
   const resources = document.querySelector('[data-resource-downloads]');
+  let rowSizeObserver;
   async function showEngineVersion(heading) {
     try {
       const response = await fetch('/releases/engine-latest.json', { cache: 'no-cache', signal: AbortSignal.timeout(12000) });
@@ -153,23 +151,32 @@
     } catch { /* The download sources remain usable if the release feed is offline. */ }
   }
   function enhanceResourceRows() {
+    rowSizeObserver?.disconnect();
     const articles = resources.querySelectorAll(':scope > article');
-    if (articles.length !== 2) return false;
+    if (articles.length !== 2) return;
     articles.forEach((article, index) => {
       const actions = article.querySelector('.engine-download-actions');
       actions?.querySelector(':scope > small')?.remove();
       const baidu = actions?.querySelector('a[href^="https://pan.baidu.com/"]');
-      if (!baidu || actions.querySelector('.bbtv-source-picker')) return;
       const kind = index === 0 ? 'engine' : 'models';
-      const oldControl = baidu.closest('[data-engine-source]') || baidu;
-      oldControl.replaceWith(sourcePicker(kind, baidu.href, modelScope + '/models/BBAIGC/' + (index === 0 ? 'bbtv-engine' : 'bbtv-model-library')));
+      if (!baidu || actions.querySelector(':scope > [data-source-kind="' + kind + '"]')) return;
+      const picker = sourcePicker(kind, baidu.href, modelScope + '/models/BBAIGC/' + (index === 0 ? 'bbtv-engine' : 'bbtv-model-library'));
+      actions.replaceChildren(picker);
       if (kind === 'engine') showEngineVersion(article.querySelector('h3'));
     });
-    return resources.querySelectorAll('.bbtv-source-picker').length === 2;
+    const triggers = [...resources.querySelectorAll('.engine-download-actions > [data-source-kind] > button')];
+    if (triggers.length !== 2) return;
+    const alignWidths = () => {
+      const width = Math.max(...triggers.map(trigger => trigger.offsetWidth));
+      if (width) resources.style.setProperty('--resource-trigger-width', (width + 2) + 'px');
+    };
+    alignWidths();
+    rowSizeObserver = new ResizeObserver(alignWidths);
+    triggers.forEach(trigger => rowSizeObserver.observe(trigger));
   }
-  if (resources && !enhanceResourceRows()) {
-    const observer = new MutationObserver(() => { if (enhanceResourceRows()) observer.disconnect(); });
-    observer.observe(resources, { childList: true, subtree: true });
+  if (resources) {
+    new MutationObserver(enhanceResourceRows).observe(resources, { childList: true });
+    enhanceResourceRows();
   }
 
   const installerLabels = ({

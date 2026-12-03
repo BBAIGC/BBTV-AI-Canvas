@@ -142,7 +142,19 @@
   cursor: pointer;
 }
 .bbtv-source-trigger { flex: none; transition: opacity .14s; }
-.engine-download-actions .bbtv-source-picker { border: 1px solid #414141; border-radius: 5px; height: 36px; }
+#engine [data-resource-downloads] .engine-download-actions {
+  justify-self: end;
+  justify-content: flex-end;
+  min-width: 0;
+}
+.engine-download-actions .bbtv-source-picker {
+  --source-closed: var(--resource-trigger-width, auto);
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid #414141;
+  border-radius: 5px;
+  height: 36px;
+}
 .engine-download-actions .bbtv-source-trigger { padding: 0 15px; }
 .bbtv-source-options {
   display: grid;
