@@ -22,6 +22,7 @@
 - [创建项目、保存与建立副本](https://bbtv.ainivox.cn/docs/canvas-project-management/) 为一个设计任务建立独立画布，把初稿和改稿分别保存在两个项目中。以下入口适用于 0.2.2 正式版。
 - [给生成节点连接一张或多张参考](https://bbtv.ainivox.cn/docs/canvas-connect-references/) 参考图的身份由连线和输入区确定。以建筑渲染和双图姿势迁移为例，先确认接的是哪张图，再运行。
 - [给工作流打组和整理方向](https://bbtv.ainivox.cn/docs/canvas-group-layout/) 当参考、提示词和一组输出散开时，可以把相关节点编成一组，再把整幅画布整理成横向或纵向工作流。
+- [在画布上克隆声音与制作配音](https://bbtv.ainivox.cn/docs/voice-cloning/) 本文适用于 0.2.3 本地候选版18。在画布中录制或上传声音样本，用新台词生成配音，再把音色保存到本地声音库。
 - [图片节点与生成参数](https://bbtv.ainivox.cn/docs/image-nodes/) 从一张咖啡馆人像出发，在旁边生成换色结果，再保留一个分支做比较。以下按钮适用于 0.2.2，参数随所选模型变化。
 - [设置图片画幅、清晰度与实际尺寸](https://bbtv.ainivox.cn/docs/image-size-and-ratio/) 在图片节点的生成参数中，顶部是现有图片宽高，下方是下一次生成的画幅。需要同机位做编辑时，先分清这两个尺寸。
 - [用种子和步数比较两版出图](https://bbtv.ainivox.cn/docs/image-seed-and-steps/) 想知道一条提示词改动是否起作用，可以先固定种子和采样设置，两次只改一项。
@@ -104,6 +105,7 @@
 - [连续长视频](https://bbtv.ainivox.cn/docs/video-continuum/) 本地 MiniMax H3 连续长视频能力及配套就绪后，选择作为起点的已有视频。
 - [视频主体替换](https://bbtv.ainivox.cn/docs/video-replacement/) 用一段原视频提供镜头和动作，用一张参考图指定新主体。适用于 BBTV 0.2.2 桌面端。
 - [视频补帧](https://bbtv.ainivox.cn/docs/video-interpolation/) 使用 BBTV 0.2.2 的本地补帧工具提升已有视频的帧率。例如把 24 帧/秒的镜头处理为 48 帧/秒，便于检查横移时的运动连续性。
+- [声音库 · 试听与配音](https://bbtv.ainivox.cn/docs/voice-library-presets/) 本页对应当前开发版。公开正式版为 0.2.2。开发版把 12 个阿里云预设加入声音库，可先听样音，再用自己的台词生成音频。
 - [模板库与实拍成片](https://bbtv.ainivox.cn/docs/templates/) 从 BBTV 自带的模板入口把完整案例放到画布。先查看原始输入和已有结果，再替换自己的素材。
 - [下载模板素材包并导入](https://bbtv.ainivox.cn/docs/template-pack-install/) 模板脚本、示例素材和本地模型承担不同作用。先把素材包导入桌面端，再按照目标模板的提示补齐模型配套。
 - [替换模板里的参考素材并保留范例](https://bbtv.ainivox.cn/docs/template-replace-references/) 第一次用模板制作自己的版本，可把范例与改稿分别保存在两个画布项目，避免找不到原来的参考关系。
@@ -116,7 +118,7 @@
 - [模型与引擎 · 引擎](https://bbtv.ainivox.cn/docs/settings-engine/) 打开「设置 → 模型与引擎 → 引擎」，决定这次创作使用 BBTV 管理的环境、外部 ComfyUI 或云端 API。以下为 0.2.2 的设置项。
 - [模型与引擎 · 模型](https://bbtv.ainivox.cn/docs/settings-models/) 0.2.2 的「模型」页把一个模型用到的文件按用途列出。找不到模型时先对文件名、分类和状态，再决定要下载还是复用现有文件。
 - [模型与引擎 · 安装方式](https://bbtv.ainivox.cn/docs/settings-installation/) 0.2.2 支持导入完整引擎包、选择已解压引擎，也可以检测已有的 ComfyUI。进入「设置 → 模型与引擎 → 安装方式」按手上的资源选一条路径。
-- [API 接口设置项](https://bbtv.ainivox.cn/docs/settings-api/) 0.2.2 的「设置 → API 接口」支持多条连接。在上方标签中先选要修改的连接，再检查用途、接口地址和模型类型。
+- [API 接口设置项](https://bbtv.ainivox.cn/docs/settings-api/) 0.2.3 内测版 15 起，打开「设置 → API 接口」即可查看连接列表。点铅笔编辑连接，或拖动左侧手柄调整顺序。
 - [素材存储](https://bbtv.ainivox.cn/docs/settings-storage/) 0.2.2 将素材存储方式和本机素材目录放在两个入口。想把新生成的图片、视频保存到其他磁盘时，请使用画布通用设置。
 - [前置提示词 · 处理与优化](https://bbtv.ainivox.cn/docs/settings-prompts/) 0.2.2 的「设置 → 前置提示词 → 处理与优化」可编辑图片反推、提示词优化、文本处理及目标模型说明。在左侧选条目，右侧编辑其文字。
 - [前置提示词 · 风格预设](https://bbtv.ainivox.cn/docs/settings-styles/) 在 0.2.2 的「设置 → 前置提示词 → 风格预设提示词」编辑预设，下次在适用的图片工具中选择该风格即可使用。
