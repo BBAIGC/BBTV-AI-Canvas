@@ -37,6 +37,10 @@
     "output/prd4-public-media/compare-detail-restored.webp",
     "output/prd4-public-media/compare-original-restored.webp",
     "output/prd4-public-media/compare-original-detail.webp",
+    "output/prd4-public-media/dog-original-thumb.webp",
+    "output/prd4-public-media/dog-restored-thumb.webp",
+    "output/prd4-public-media/dog-vosr2-thumb.webp",
+    "output/prd4-public-media/dog-vosr2-8192.jpg",
     "output/prd4-public-media/reference-dogs.png",
     "output/prd4-public-media/dance-source.mp4",
     "output/prd4-public-media/dance-result.mp4",
@@ -137,6 +141,10 @@
     "docs/assets/prd4/compare-detail-restored.webp",
     "docs/assets/prd4/compare-original-restored.webp",
     "docs/assets/prd4/compare-original-detail.webp",
+    "docs/assets/prd4/dog-original-thumb.webp",
+    "docs/assets/prd4/dog-restored-thumb.webp",
+    "docs/assets/prd4/dog-vosr2-thumb.webp",
+    "docs/assets/prd4/dog-vosr2-8192.jpg",
     "docs/assets/prd4/reference-dogs.png",
     "docs/assets/prd4/dance-source.mp4",
     "docs/assets/prd4/dance-result.mp4",
@@ -422,6 +430,26 @@
       "sha256": "0e518f8d1a0f063470eb9ae9634f0122d81cb422f7844f775d40de125d34253d"
     },
     {
+      "path": "docs/assets/prd4/dog-original-thumb.webp",
+      "bytes": 19902,
+      "sha256": "98c5f27b820d6a5917486db247d7929228f48ea326c74420c03aba2ee624217e"
+    },
+    {
+      "path": "docs/assets/prd4/dog-restored-thumb.webp",
+      "bytes": 40002,
+      "sha256": "612963114ee948f60b382460553c9399e432563a92359a94c54b43ff3c5905e5"
+    },
+    {
+      "path": "docs/assets/prd4/dog-vosr2-thumb.webp",
+      "bytes": 39492,
+      "sha256": "e4ddd79ee6a4fab20702625b8e2c086bb2c16f6348f2b433b4aa8de13bfcc80c"
+    },
+    {
+      "path": "docs/assets/prd4/dog-vosr2-8192.jpg",
+      "bytes": 8497268,
+      "sha256": "dca9ed038c047e7e0e47c1895cf229bfdab4994b4769110e6e9824e9506bca6b"
+    },
+    {
       "path": "docs/assets/prd4/photo-detail.png",
       "bytes": 6424834,
       "sha256": "45156f3160b3cc03845b944a5dfe061f75846dd0ed4398ad65f719cc0acf96cd"
@@ -478,8 +506,8 @@
     },
     {
       "path": "docs/H3图片与视频示例.md",
-      "bytes": 4703,
-      "sha256": "b4ed1e2b52d5278abfda10f08b070de08a3c484b06c4af79cd8656ddedd58fb4"
+      "bytes": 4668,
+      "sha256": "4dac420c702c4c20da80bcc82fe145b99d1579f78c56dd457e6a2ddd399564cd"
     },
     {
       "path": "docs/images/krea2/silver-dual-4k-preview.jpg",
@@ -618,8 +646,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 47818,
-      "sha256": "f665d0d9dabc38befc411646678f4b288bed35b2f8a4780741bec5d82a838b51"
+      "bytes": 47643,
+      "sha256": "205d9c9d8921b4fedac95306887681ebcfc3d05e5ba3327b4e522c3f6df196cb"
     },
     {
       "path": "release-notes/0.1.12.md",

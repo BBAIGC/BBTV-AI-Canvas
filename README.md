@@ -107,27 +107,25 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 
 ### MiniMax H3 Image 细节增强
 
-从低清原图继续恢复毛发、牙齿、布料和食品细节。MiniMax H3 Image 使用原生图生图，既能围绕参考图编辑，也能生成更清晰的画面。下面是作者提供的完整实机截图。
+同一张照片先用 MiniMax H3 Image 恢复细节，再用 VOSR2 将恢复结果放大 4 倍。点小图可查看对应分辨率的图片。
+
+<table align="center">
+<tr><th>原图</th><th>H3 照片恢复</th><th>4 倍高清放大</th></tr>
+<tr>
+<td align="center"><a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/dog-original-thumb.webp" width="220" alt="两只狗看手机的原图" /></a><br>628 × 628</td>
+<td align="center"><a href="docs/assets/prd4/photo-restored.png?raw=true"><img src="docs/assets/prd4/dog-restored-thumb.webp" width="220" alt="H3 恢复后的毛发和五官细节" /></a><br>2048 × 2048</td>
+<td align="center"><a href="docs/assets/prd4/dog-vosr2-8192.jpg?raw=true"><img src="docs/assets/prd4/dog-vosr2-thumb.webp" width="220" alt="VOSR2 将 H3 恢复结果放大 4 倍后的图像" /></a><br>8192 × 8192</td>
+</tr>
+</table>
+
+<details>
+<summary>查看另一次 H3 细节增强的画布截图与参数</summary>
 
 ![MiniMax H3 Image 原生图生图与狗狗细节增强的完整实机截图](docs/assets/prd4/h3-image-detail.png)
 
 在 BBTV 导入 628 × 628 原图，选择 **MiniMax H3 Image · 图生图**，输入「高清放大图像，增加画面细节，消除噪点」，生成 2048 × 2048 结果，再用对比节点检查。该次真实记录为 **6 步、CFG 1、denoise 1、seed 859403524、euler_ancestral / sgm_uniform，259.933 秒**；完整模型输入见[提示词与参数](docs/assets/prd4/parameters.json)。
 
-同一张原图还做过一次照片恢复，使用更详细的提示词，耗时 164.355 秒。下方三组大图自动左右滑动，可以直接观察毛发、牙齿和沙发纹理的变化。
-
-**左：原图　右：细节增强**
-
-<img src="docs/assets/prd4/compare-original-detail.webp" width="960" alt="原图与 H3 细节增强自动左右对比，观察两只狗的毛发和牙齿" />
-
-**左：原图　右：照片恢复**
-
-<img src="docs/assets/prd4/compare-original-restored.webp" width="960" alt="原图与 H3 照片恢复自动左右对比，观察沙发和手机的纹理" />
-
-**左：细节增强　右：照片恢复**
-
-<img src="docs/assets/prd4/compare-detail-restored.webp" width="960" alt="两次 H3 生成结果自动左右对比，观察毛发、手机和食物的重绘差异" />
-
-生成式细节增强可能局部重绘手机、手部或食品；需要逐像素保留原图时，可选择专用高清放大模型。
+</details>
 
 ![从剧本、镜头提示词到 MiniMax H3 视频的画布创作](docs/assets/story-to-video.png)
 
