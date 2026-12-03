@@ -142,16 +142,28 @@
     fitNavigation(); window.addEventListener('resize', fitNavigation); document.fonts?.ready.then(fitNavigation);
   }
   const resources = document.querySelector('[data-resource-downloads]');
+  async function showEngineVersion(heading) {
+    try {
+      const response = await fetch('/releases/engine-latest.json', { cache: 'no-cache', signal: AbortSignal.timeout(12000) });
+      if (!response.ok) return;
+      const manifest = await response.json();
+      if (manifest.schemaVersion === 1 && /^\d+\.\d+\.\d+$/.test(manifest.version)) {
+        heading.append(' V' + manifest.version);
+      }
+    } catch { /* The download sources remain usable if the release feed is offline. */ }
+  }
   function enhanceResourceRows() {
     const articles = resources.querySelectorAll(':scope > article');
     if (articles.length !== 2) return false;
     articles.forEach((article, index) => {
       const actions = article.querySelector('.engine-download-actions');
+      actions?.querySelector(':scope > small')?.remove();
       const baidu = actions?.querySelector('a[href^="https://pan.baidu.com/"]');
       if (!baidu || actions.querySelector('.bbtv-source-picker')) return;
       const kind = index === 0 ? 'engine' : 'models';
       const oldControl = baidu.closest('[data-engine-source]') || baidu;
       oldControl.replaceWith(sourcePicker(kind, baidu.href, modelScope + '/models/BBAIGC/' + (index === 0 ? 'bbtv-engine' : 'bbtv-model-library')));
+      if (kind === 'engine') showEngineVersion(article.querySelector('h3'));
     });
     return resources.querySelectorAll('.bbtv-source-picker').length === 2;
   }
