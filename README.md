@@ -113,12 +113,19 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 
 在 BBTV 导入 628 × 628 原图，选择 **MiniMax H3 Image · 图生图**，输入「高清放大图像，增加画面细节，消除噪点」，生成 2048 × 2048 结果，再用对比节点检查。该次真实记录为 **6 步、CFG 1、denoise 1、seed 859403524、euler_ancestral / sgm_uniform，259.933 秒**；完整模型输入见[提示词与参数](docs/assets/prd4/parameters.json)。
 
-<table align="center">
-<tr><th align="center">原始低清图片</th><th align="center">H3 Image 细节增强</th></tr>
-<tr><td><a href="https://bbtv.ainivox.cn/review/prd4/#image"><img src="docs/assets/prd4/photo-original.png" width="420" alt="628×628 原始低清图片" /></a></td><td><a href="https://bbtv.ainivox.cn/review/prd4/#image"><img src="docs/assets/prd4/photo-detail.png" width="420" alt="2048×2048 H3 Image 细节增强结果" /></a></td></tr>
-</table>
+同一张原图还做过一次照片恢复，使用更详细的提示词，耗时 164.355 秒。下方三组大图自动左右滑动，可以直接观察毛发、牙齿和沙发纹理的变化。
 
-<p align="center"><a href="https://bbtv.ainivox.cn/review/prd4/#image"><strong>打开滑动对比 · 拖动查看原图与增强结果</strong></a> · <a href="https://bbtv.ainivox.cn/review/prd4/parameters.json">完整提示词与参数</a></p>
+**左：原图　右：细节增强**
+
+<img src="docs/assets/prd4/compare-original-detail.webp" width="960" alt="原图与 H3 细节增强自动左右对比，观察两只狗的毛发和牙齿" />
+
+**左：原图　右：照片恢复**
+
+<img src="docs/assets/prd4/compare-original-restored.webp" width="960" alt="原图与 H3 照片恢复自动左右对比，观察沙发和手机的纹理" />
+
+**左：细节增强　右：照片恢复**
+
+<img src="docs/assets/prd4/compare-detail-restored.webp" width="960" alt="两次 H3 生成结果自动左右对比，观察毛发、手机和食物的重绘差异" />
 
 生成式细节增强可能局部重绘手机、手部或食品；需要逐像素保留原图时，可选择专用高清放大模型。
 
