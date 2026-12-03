@@ -132,7 +132,15 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 
 <table align="center">
 <tr><th align="center">舞蹈原片</th><th align="center">人物参考照</th><th align="center">替换结果</th></tr>
-<tr><td><a href="https://bbtv.ainivox.cn/review/prd4/dance-source.mp4"><img src="docs/assets/prd4/dance-source.jpg" width="260" alt="3秒舞蹈原片" /></a></td><td><a href="docs/assets/prd4/reference-woman.jpg"><img src="docs/assets/prd4/reference-woman.jpg" width="260" alt="成年女性参考照" /></a></td><td><a href="https://bbtv.ainivox.cn/review/prd4/dance-result.mp4"><img src="docs/assets/prd4/dance-result.jpg" width="260" alt="H3 人物替换视频结果" /></a></td></tr>
+<tr><td>
+
+https://github.com/user-attachments/assets/92c089b8-68d5-434a-b5f7-4654e32bec2d
+
+</td><td><img src="docs/assets/prd4/reference-woman.jpg" width="260" alt="成年女性参考照" /></td><td>
+
+https://github.com/user-attachments/assets/6eae92d2-15ef-4745-a244-64bcc8225d33
+
+</td></tr>
 <tr><td align="center"><a href="docs/assets/prd4/dance-source.mp4">下载原片</a></td><td align="center"><a href="docs/assets/prd4/reference-woman.jpg">下载参考照</a></td><td align="center"><a href="docs/assets/prd4/dance-result.mp4">下载结果</a></td></tr>
 </table>
 

@@ -597,8 +597,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 48166,
-      "sha256": "1b940041d54173c14fb475217a49c9aea19c28fc7b628ae7b67f451b63a7f56e"
+      "bytes": 47731,
+      "sha256": "6cbcc12f7067a80ce12a36f46b93987cb369ca9ec9f5ad1d809630f899e799b1"
     },
     {
       "path": "release-notes/0.1.12.md",
