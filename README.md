@@ -147,9 +147,9 @@ https://github.com/user-attachments/assets/6eae92d2-15ef-4745-a244-64bcc8225d33
 
 ### Pi-H3 两步采样 · 星环突围
 
-拦截机从星环的冰块间穿过，远处的舰队逐渐进入画面。这段约 3 秒的镜头由 MiniMax H3 用 Pi-H3 两步采样生成。
+拦截机从星环的冰块间穿过，远处的舰队逐渐进入画面。MiniMax H3 用 Pi-H3 两步采样生成了这段 3.04 秒的镜头。本次在 RTX 5060 Ti 16GB 上完成整次生成用时 5 分 59 秒（359.43 秒）。
 
-![星环突围：拦截机穿过冰块，飞向远处的舰队](docs/assets/pi-h3-star-ring.gif)
+<img src="docs/assets/pi-h3-star-ring.gif" width="100%" alt="星环突围：拦截机穿过冰块，飞向远处的舰队">
 
 [播放有声原片](https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@03204d2/docs/assets/pi-h3-star-ring.mp4)（896 × 512，24 FPS）。在 BBTV 模板库搜索「星环突围」，点「使用模板」即可在画布中查看提示词和采样参数。
 

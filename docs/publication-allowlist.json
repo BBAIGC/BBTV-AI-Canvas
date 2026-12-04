@@ -650,8 +650,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 47711,
-      "sha256": "f0c18fc1bbdc5476259f06e35e0d079008d2cea40560987fb0bb13217e5ee9c9"
+      "bytes": 47823,
+      "sha256": "b13afce05c9e96c636bd82801cd063eb310b07b9524ca860661c1f9625faf489"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -830,8 +830,8 @@
     },
     {
       "path": "docs/assets/pi-h3-star-ring.gif",
-      "bytes": 5720032,
-      "sha256": "94b0caeb2ae3c9d701c91ec0e34c0b7f562709268bf1409a5e0028d6458e0bb4"
+      "bytes": 9873108,
+      "sha256": "42c3c13d73cce0ed2184350f83258a7c71f53c72922fdde613e23977eefd06b9"
     },
     {
       "path": "docs/assets/pi-h3-star-ring.mp4",
