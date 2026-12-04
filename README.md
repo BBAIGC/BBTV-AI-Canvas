@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="left"><img src="docs/assets/bbtv-startup-banner.svg" width="960" alt="BBTV 启动字标"><br>
+<p align="center"><img src="docs/assets/bbtv-startup-banner.svg" width="960" alt="BBTV 启动字标"><br>
 <a href="https://bbtv.ainivox.cn/">官网</a> · <a href="https://bbtv.ainivox.cn/features/">功能介绍</a> · <a href="https://bbtv.ainivox.cn/#download">下载中心</a> · <a href="https://bbtv.ainivox.cn/models/">模型教程</a> · <a href="https://bbtv.ainivox.cn/guides/">使用指南</a> · <a href="https://bbtv.ainivox.cn/docs/">开发者文档</a></p>
 
 # BBTV 无限画布 · Windows 本地 AI 图片、视频与声音创作
@@ -106,13 +106,9 @@ MiniMax H3 在远景、小脸画面中可能出现面部细节失真。可在视
 
 ### MiniMax H3 Image 细节增强
 
-**原图 · 628 × 628**
-
-<a href="docs/assets/prd4/photo-original.png?raw=true"><img src="docs/assets/prd4/photo-original.png" width="320" alt="两只狗看手机的原图" /></a>
-
 **原图与 H3 细节增强** · [手动滑动对比](https://bbtv.ainivox.cn/review/prd4/#image)
 
-<a href="https://bbtv.ainivox.cn/review/prd4/#image"><img src="docs/assets/prd4/compare-original-detail.webp" width="480" alt="左侧为原图，右侧为 H3 细节增强结果。点图打开手动对比。" /></a>
+<a href="https://bbtv.ainivox.cn/review/prd4/#image"><img src="docs/assets/prd4/compare-original-detail.webp" width="100%" alt="左侧为原图，右侧为 H3 细节增强结果。点图打开手动对比。" /></a>
 
 <details>
 <summary>查看这次 H3 细节增强的画布截图与参数</summary>

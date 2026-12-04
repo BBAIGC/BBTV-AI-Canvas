@@ -510,8 +510,8 @@
     },
     {
       "path": "docs/H3图片与视频示例.md",
-      "bytes": 4825,
-      "sha256": "66799887e034faed03af1f820f7536868f67cbd47fb8076a436bd1e5069c11bd"
+      "bytes": 4798,
+      "sha256": "a24b5c4fde9439d55a0a6a68ad7e3672aab4f926a9ff998466129c267d8045c1"
     },
     {
       "path": "docs/images/krea2/silver-dual-4k-preview.jpg",
@@ -650,8 +650,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 47890,
-      "sha256": "60d8a6346b5c75db5c02fa43f67a79a12bda136c4bb0b9a2b912624e3672b2af"
+      "bytes": 47711,
+      "sha256": "f0c18fc1bbdc5476259f06e35e0d079008d2cea40560987fb0bb13217e5ee9c9"
     },
     {
       "path": "release-notes/0.1.12.md",
