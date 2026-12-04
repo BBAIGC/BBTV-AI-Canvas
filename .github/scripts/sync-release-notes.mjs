@@ -72,7 +72,7 @@ async function github(path,options={}){
   const r=await fetch('https://api.github.com/repos/'+repository+'/releases/'+path,
     {...options,headers,redirect:'error',cache:'no-store',signal:AbortSignal.timeout(20000)});
   if(r.status===404 && !options.method)return null;
-  if(!r.ok)throw Error('GitHub returned '+r.status);
+  if(!r.ok)throw Error('GitHub '+(options.method || 'GET')+' returned '+r.status);
   return {data:await r.json(),etag:r.headers.get('etag')};
 }
 
@@ -94,7 +94,10 @@ async function update(note){
   }
   const fresh=await fetchRelease();
   if(!fresh || fresh.data.id!==release.data.id || fresh.data.tag_name!==tag || fresh.data.draft || fresh.data.prerelease || (fresh.data.body||'')!==body)throw Error('Release changed during synchronization');
-  await github(String(fresh.data.id),{method:'PATCH',headers:{'Content-Type':'application/json',...(fresh.etag?{'If-Match':fresh.etag}:{})},body:JSON.stringify({body:updated})});
+  const headers = {'Content-Type':'application/json'};
+  // If-Match uses strong comparison. GitHub normally supplies a weak validator for a release.
+  if (fresh.etag?.startsWith('"')) headers['If-Match'] = fresh.etag;
+  await github(String(fresh.data.id),{method:'PATCH',headers,body:JSON.stringify({body:updated})});
   const verified=await fetchRelease();
   if(!verified||verified.data.body!==updated)throw Error('Release verification failed');
   console.log(tag+' synchronized, revision '+note.revision);
