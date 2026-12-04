@@ -137,8 +137,8 @@
 - [开启 MCP 连接](https://bbtv.ainivox.cn/docs/mcp-connect/) 在 BBTV 打开一张画布，把连接配置和操作说明发给这台电脑上的智能体，就可以用聊天的方式让它帮你改图。下面以裁一张方形头像为例。
 - [用 Codex 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-codex/) 让 Codex 帮你比较画布上的两张图。先在运行 BBTV 的电脑上打开 Codex 本地会话，把要比较的两张图放在画布上。
 - [用 MiniMax Code 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-minimax/) 在 BBTV 所在电脑上打开 MiniMax Code 的本地任务，让它把镜头想法写到画布上。
-- [用 WorkBuddy 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-workbuddy/) 点「新建任务」，把主体、总时长、镜头数量和输出格式写进同一条请求。本例先让 WorkBuddy 准备交给画布的分镜文字。
-- [用豆包工作或豆包排查画布](https://bbtv.ainivox.cn/docs/mcp-doubao/) 先看豆包工作里的任务是否能启用本机 BBTV 连接器。普通云端聊天只能帮你写提示词；用它时，把下面的创作需求发过去，再把回复贴到画布即可。
+- [用 WorkBuddy 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-workbuddy/) 在这台电脑上打开 WorkBuddy 的本地任务，在「专家·技能·连接器 → 连接器」中启用 BBTV。远程运行的任务无法直接访问这台电脑上的画布。
+- [用豆包工作连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-doubao/) 在豆包工作里打开能访问本机 BBTV 的任务，确认可以连接目标画布。仅在受信任的本机任务中提供配置，普通云端聊天请勿发送配置。
 - [用本地 stdio 桥接客户端](https://bbtv.ainivox.cn/docs/mcp-stdio/) 当客户端的 MCP 设置只接受本地命令和参数时，让它通过 BBTV 安装包里的 stdio 桥连接。桥、智能体任务和画布需要运行在同一台电脑上。
 - [用 MCP 生成第一张图](https://bbtv.ainivox.cn/docs/mcp-first-run/) 以本地图片模型做一张方形静物图，从读取可见窗口到取回成图。适用于 BBTV 0.2.2。开始前先在引擎设置里启动本地引擎，确认准备好一个文生图模型。
 - [MCP 接入与生成排错](https://bbtv.ainivox.cn/docs/mcp-troubleshooting/) 根据最后一个成功的步骤，定位 BBTV 0.2.2 中的客户端连接、窗口、节点或生成任务问题。
