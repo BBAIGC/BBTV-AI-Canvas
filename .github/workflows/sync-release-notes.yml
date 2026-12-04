@@ -1,0 +1,26 @@
+name: Sync BBTV release notes
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: bbtv-release-notes
+  cancel-in-progress: false
+
+jobs:
+  synchronize:
+    if: github.repository == 'BBAIGC/BBTV-AI-Canvas' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Synchronize published release notes
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node .github/scripts/sync-release-notes.mjs
