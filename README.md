@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="docs/assets/bbtv-startup-banner.svg" width="960" alt="BBTV 启动字标">
+<p align="left"><img src="docs/assets/bbtv-startup-banner.svg" width="960" alt="BBTV 启动字标"><br>
+<a href="https://bbtv.ainivox.cn/">官网</a> · <a href="https://bbtv.ainivox.cn/features/">功能介绍</a> · <a href="https://bbtv.ainivox.cn/#download">下载中心</a> · <a href="https://bbtv.ainivox.cn/models/">模型教程</a> · <a href="https://bbtv.ainivox.cn/guides/">使用指南</a> · <a href="https://bbtv.ainivox.cn/docs/">开发者文档</a></p>
 
 # BBTV 无限画布 · Windows 本地 AI 图片、视频与声音创作
 
@@ -35,8 +36,6 @@
 **BBTV AI Canvas（BBTV 无限画布）** 是 Windows 本地 AI 无限画布创作软件，支持 ComfyUI 图片与视频生成、智能分镜、高清放大及 MCP 智能体控制。本地功能永久免费，使用本地模型无需购买 API；可选云端服务按服务商规则计费。
 
 BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and video creation, storyboarding, upscaling and MCP agent control.
-
-[官网](https://bbtv.ainivox.cn/) · [功能介绍](https://bbtv.ainivox.cn/features/) · [下载中心](https://bbtv.ainivox.cn/download/) · [模型教程](https://bbtv.ainivox.cn/models/) · [使用指南](https://bbtv.ainivox.cn/guides/) · [English](https://bbtv.ainivox.cn/en/)
 <!-- BBTV_BRAND_END -->
 
 ![MiniMax H3 视频生成：画布中的生成耗时与实际画面](docs/assets/video-generation-speed.png)
