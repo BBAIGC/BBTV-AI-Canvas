@@ -140,15 +140,46 @@
   }
   const resources = document.querySelector('[data-resource-downloads]');
   let rowSizeObserver;
-  async function showEngineVersion(heading) {
-    try {
-      const response = await fetch('/releases/engine-latest.json', { cache: 'no-cache', signal: AbortSignal.timeout(12000) });
-      if (!response.ok) return;
-      const manifest = await response.json();
-      if (manifest.schemaVersion === 1 && /^\d+\.\d+\.\d+$/.test(manifest.version)) {
-        heading.append(' V' + manifest.version);
+  async function readCurrentEngine() {
+    const options = { cache: 'no-store', signal: AbortSignal.timeout(12000) };
+    const desktopResponse = await fetch('/releases/latest.json', options);
+    if (!desktopResponse.ok) return;
+    const desktop = await desktopResponse.json();
+    const version = /^\d+\.\d+\.\d+$/;
+    if (!version.test(desktop.version)) return;
+    const response = await fetch('/support/api/public/engine-feed?clientVersion=' + desktop.version, options);
+    if (!response.ok) return;
+    const { release } = await response.json();
+    if (release?.schemaVersion === 1 && version.test(release.version) &&
+        Number.isSafeInteger(release.bytes) && release.bytes > 0) return release;
+  }
+  const currentEngine = resources && readCurrentEngine().catch(() => null);
+  function downloadUrl(value, hosts) {
+    if (!URL.canParse(value)) return;
+    const url = new URL(value);
+    if (url.protocol === 'https:' && !url.username && !url.password && hosts.includes(url.hostname)) return url.href;
+  }
+  async function showCurrentEngine(article, picker) {
+    const detail = article.querySelector('.engine-resource-meta');
+    if (detail) detail.textContent = detail.textContent.replace(/^[\d.,]+\s+[MG]B\s*·\s*/, '');
+    const release = await currentEngine;
+    if (!release) return;
+    article.querySelector('h3').append(' V' + release.version);
+    const bytes = release.bytes;
+    const size = bytes >= 1e9 ? (bytes / 1e9).toFixed(2) + ' GB' : Math.round(bytes / 1e6) + ' MB';
+    detail?.prepend(size + ' · ');
+    const baidu = downloadUrl(release.downloadUrl, ['pan.baidu.com', 'yun.baidu.com']);
+    const sources = Array.isArray(release.onlineSources) ? release.onlineSources : [];
+    const source = sources.find(item => item.id === 'modelscope') || sources.find(item => item.id === 'huggingface');
+    const repository = downloadUrl(source?.pageUrl, ['modelscope.cn', 'www.modelscope.cn', 'huggingface.co']);
+    for (const group of [picker, ...headerPickers.filter(item => item.dataset.docDownload === 'engine')]) {
+      const [drive, community] = group.querySelectorAll('.bbtv-source-options a');
+      if (baidu && drive) drive.href = baidu;
+      if (repository && community) {
+        community.href = repository;
+        if (source.id === 'huggingface') community.textContent = 'Hugging Face';
       }
-    } catch { /* The download sources remain usable if the release feed is offline. */ }
+    }
   }
   function enhanceResourceRows() {
     rowSizeObserver?.disconnect();
@@ -162,7 +193,7 @@
       if (!baidu || actions.querySelector(':scope > [data-source-kind="' + kind + '"]')) return;
       const picker = sourcePicker(kind, baidu.href, modelScope + '/models/BBAIGC/' + (index === 0 ? 'bbtv-engine' : 'bbtv-model-library'));
       actions.replaceChildren(picker);
-      if (kind === 'engine') showEngineVersion(article.querySelector('h3'));
+      if (kind === 'engine') showCurrentEngine(article, picker);
     });
     const triggers = [...resources.querySelectorAll('.engine-download-actions > [data-source-kind] > button')];
     if (triggers.length !== 2) return;
