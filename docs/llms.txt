@@ -134,13 +134,12 @@
 - [上传诊断并取得反馈编号](https://bbtv.ainivox.cn/docs/api-feedback-report/) 同一个模型在服务商的 API 中可以调用、在 BBTV 持续报错时，先留下能关联本次失败的编号。入口取决于使用的桌面版本。
 - [填写 API 兼容申请](https://bbtv.ainivox.cn/docs/api-feedback-request/) 适用于 0.2.3 独立内测版 5 的云端失败节点。先确认同一上游 API 能生成结果，再从诊断回执进入申请表。
 - [安全提交限次测试 Key](https://bbtv.ainivox.cn/docs/api-feedback-test-key/) 申请接口兼容时，支持人员有时需要复现上游调用。用单独创建、最多能调用 1～3 次的临时 Key 完成测试。
-- [开启 MCP 连接](https://bbtv.ainivox.cn/docs/mcp-connect/) 从 BBTV 0.2.2 的可见画布开始，让同一台电脑上的智能体读取节点、创建画布并执行生成。
-- [用 Codex 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-codex/) 适用于与 BBTV 运行在同一台电脑上的 Codex。通过 Streamable HTTP 连接画布，认证使用 BBTV 生成的令牌。
-- [用 Claude Code 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-claude/) 适用于 Claude Code 的本地终端会话。项目级本机连接可从当前项目使用，BBTV 的 HTTP 服务提供工具和画布状态。
-- [用 MiniMax Code 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-minimax/) MiniMax Code 的本地 Runtime 能读取工作目录里的 .mcp.json。以下以 Windows 上的 mcode 交互终端为例。
-- [用 WorkBuddy 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-workbuddy/) 在与画布同机运行的 WorkBuddy 中，使用支持自定义 MCP 的连接器或本地命令入口。连接器入口取决于客户端版本和账户权限。
-- [用豆包工作或豆包排查画布](https://bbtv.ainivox.cn/docs/mcp-doubao/) 先看正在使用的是本地工作任务，还是普通聊天。不同版本和账号提供的连接入口可能不同。
-- [用本地 stdio 桥接客户端](https://bbtv.ainivox.cn/docs/mcp-stdio/) 客户端只能配置「命令」和「参数」时，可以通过随 BBTV 安装的本地桥连接画布。需要客户端、桥和目标 BBTV 窗口位于同一台电脑。
+- [开启 MCP 连接](https://bbtv.ainivox.cn/docs/mcp-connect/) 在 BBTV 打开一张画布，把连接配置和操作说明发给这台电脑上的智能体，就可以用聊天的方式让它帮你改图。下面以裁一张方形头像为例。
+- [用 Codex 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-codex/) 让 Codex 帮你比较画布上的两张图。先在运行 BBTV 的电脑上打开 Codex 本地会话，把要比较的两张图放在画布上。
+- [用 MiniMax Code 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-minimax/) 在 BBTV 所在电脑上打开 MiniMax Code 的本地任务，让它把镜头想法写到画布上。
+- [用 WorkBuddy 连接 BBTV](https://bbtv.ainivox.cn/docs/mcp-workbuddy/) 点「新建任务」，把主体、总时长、镜头数量和输出格式写进同一条请求。本例先让 WorkBuddy 准备交给画布的分镜文字。
+- [用豆包工作或豆包排查画布](https://bbtv.ainivox.cn/docs/mcp-doubao/) 先看豆包工作里的任务是否能启用本机 BBTV 连接器。普通云端聊天只能帮你写提示词；用它时，把下面的创作需求发过去，再把回复贴到画布即可。
+- [用本地 stdio 桥接客户端](https://bbtv.ainivox.cn/docs/mcp-stdio/) 当客户端的 MCP 设置只接受本地命令和参数时，让它通过 BBTV 安装包里的 stdio 桥连接。桥、智能体任务和画布需要运行在同一台电脑上。
 - [用 MCP 生成第一张图](https://bbtv.ainivox.cn/docs/mcp-first-run/) 以本地图片模型做一张方形静物图，从读取可见窗口到取回成图。适用于 BBTV 0.2.2。开始前先在引擎设置里启动本地引擎，确认准备好一个文生图模型。
 - [MCP 接入与生成排错](https://bbtv.ainivox.cn/docs/mcp-troubleshooting/) 根据最后一个成功的步骤，定位 BBTV 0.2.2 中的客户端连接、窗口、节点或生成任务问题。
 - [常见问题](https://bbtv.ainivox.cn/docs/faq/) 首次使用 BBTV 时，关于电脑配置、下载内容、已有模型和启动问题的解答。

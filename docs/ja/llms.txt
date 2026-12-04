@@ -134,13 +134,12 @@
 - [診断レポートを送信して受付番号を確認する](https://bbtv.ainivox.cn/ja/docs/api-feedback-report/) 同じモデルをサービス プロバイダーの API で呼び出すことができます。 BBTV がエラーを報告し続ける場合、まず、このエラーに関連付けられる可能性のある番号を残します。エントリは使用するデスクトップのバージョンによって異なります。
 - [API互換性申請書に記入します。](https://bbtv.ainivox.cn/ja/docs/api-feedback-request/) 0.2.3 スタンドアロン内部ベータ 5 のクラウド障害ノード。最初に同じアップストリーム API が結果を生成できることを確認し、診断レシートから申請フォームを入力します。
 - [利用回数を制限したテストキーを安全に提出する](https://bbtv.ainivox.cn/ja/docs/api-feedback-test-key/) インターフェイスの互換性を申請する場合、サポート スタッフはアップストリーム コールを再現する必要がある場合があります。テストを完了するために最大 1 ～ 3 回呼び出すことができる、別途作成された一時キーを使用します。
-- [MCP 接続を有効にする](https://bbtv.ainivox.cn/ja/docs/mcp-connect/) BBTV 0.2.2 の表示可能なキャンバスから始めて、同じコンピュータ上のエージェントにノードを読み取り、キャンバスを作成させ、生成を実行させます。
-- [Codex を使用して BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-codex/) BBTV と同じコンピューター上で実行されている Codex で動作します。 Streamable HTTP 経由でキャンバスに接続し、BBTV で生成されたトークンを使用して認証します。
-- [Claude Code で BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-claude/) Claude Code のローカル端末セッション。プロジェクト レベルのネイティブ接続は現在のプロジェクトから利用でき、BBTV の HTTP サービスはツールとキャンバス状態を提供します。
-- [BBTV を MiniMax Code に接続します](https://bbtv.ainivox.cn/ja/docs/mcp-minimax/) MiniMax Code のローカル ランタイムは、作業ディレクトリ内の .mcp.json を読み取ることができます。以下では、Windows 上の mcode 対話型ターミナルを例として取り上げます。
-- [WorkBuddy で BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-workbuddy/) Canvas と同じマシン上で実行されている WorkBuddy では、カスタム MCP をサポートするコネクタまたはローカル コマンド エントリを使用します。コネクタのエントリは、クライアントのバージョンとアカウントの権限によって異なります。
-- [Doubao Work または Doubao でキャンバスの問題を調べる](https://bbtv.ainivox.cn/ja/docs/mcp-doubao/) まず、ローカル作業タスクを使用しているか、通常のチャットを使用しているかを確認してください。バージョンやアカウントによって提供される接続入口は異なる場合があります。
-- [ローカルの stdio ブリッジでクライアントを接続する](https://bbtv.ainivox.cn/ja/docs/mcp-stdio/) クライアントが「コマンド」と「パラメータ」のみを設定できる場合、BBTV とともにインストールされたローカル ブリッジを介してキャンバスに接続できます。クライアント、ブリッジ、ターゲット BBTV ウィンドウが同じコンピュータ上にある必要があります。
+- [MCP 接続を有効にする](https://bbtv.ainivox.cn/ja/docs/mcp-connect/) BBTV でキャンバスを開き、同じパソコン上のエージェントに接続設定と操作ガイドを送ります。あとはチャットで写真の編集を頼めます。ここでは正方形のプロフィール画像を作ります。
+- [Codex を使用して BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-codex/) Codex に2枚の画像を比較してもらいます。BBTV を起動したパソコンで Codex のローカルチャットを開き、比較したい画像をキャンバスに置きます。
+- [BBTV を MiniMax Code に接続します](https://bbtv.ainivox.cn/ja/docs/mcp-minimax/) BBTV を起動したパソコンで MiniMax Code のローカルタスクを開き、ショットのアイデアをキャンバスに書いてもらいます。
+- [WorkBuddy で BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-workbuddy/) 新しいタスクを開き、被写体、全体の尺、ショット数、出力形式を 1 つの依頼にまとめます。この例ではまずキャンバスに渡す絵コンテの文章を作成します。
+- [Doubao Work または Doubao でキャンバスの問題を調べる](https://bbtv.ainivox.cn/ja/docs/mcp-doubao/) 豆包工作のタスクでローカルの BBTV コネクタを有効にできるか確認します。通常のクラウドチャットでは下の制作依頼だけを送り、返ってきたプロンプトを自分でキャンバスに貼り付けます。
+- [ローカルの stdio ブリッジでクライアントを接続する](https://bbtv.ainivox.cn/ja/docs/mcp-stdio/) クライアントの MCP 設定がローカルコマンドと引数だけに対応している場合は、BBTV 同梱の stdio ブリッジを使います。ブリッジ、タスク、キャンバスを同じパソコンで実行します。
 - [MCP を使用して最初のイメージを生成する](https://bbtv.ainivox.cn/ja/docs/mcp-first-run/) ローカル画像モデルを使用して、表示ウィンドウの読み取りから最終画像の取得まで、正方形の静物画像を作成します。 BBTV 0.2.2 で利用可能です。開始する前に、エンジン設定でローカル エンジンを起動し、テキストから画像へのモデルが準備されていることを確認してください。
 - [MCP 接続と生成のトラブルシューティング](https://bbtv.ainivox.cn/ja/docs/mcp-troubleshooting/) 最後に成功したステップに基づいて、BBTV 0.2.2 でクライアント接続、ウィンドウ、ノード、またはビルド タスクの問題を特定します。
 - [よくある質問](https://bbtv.ainivox.cn/ja/docs/faq/) BBTV を初めて使用する場合のコンピューターの構成、ダウンロード、既存のモデル、および起動の問題に対する回答。
