@@ -22,7 +22,7 @@
 - [创建项目、保存与建立副本](https://bbtv.ainivox.cn/docs/canvas-project-management/) 为一个设计任务建立独立画布，把初稿和改稿分别保存在两个项目中。以下入口适用于 0.2.2 正式版。
 - [给生成节点连接一张或多张参考](https://bbtv.ainivox.cn/docs/canvas-connect-references/) 参考图的身份由连线和输入区确定。以建筑渲染和双图姿势迁移为例，先确认接的是哪张图，再运行。
 - [给工作流打组和整理方向](https://bbtv.ainivox.cn/docs/canvas-group-layout/) 当参考、提示词和一组输出散开时，可以把相关节点编成一组，再把整幅画布整理成横向或纵向工作流。
-- [在画布上克隆声音与制作配音](https://bbtv.ainivox.cn/docs/voice-cloning/) 本文适用于 0.2.3 本地候选版18。在画布中录制或上传声音样本，用新台词生成配音，再把音色保存到本地声音库。
+- [在画布上克隆声音与制作配音](https://bbtv.ainivox.cn/docs/voice-cloning/) 如果画布中提供声音克隆，可以按以下步骤操作。在画布中录制或上传声音样本，用新台词生成配音，再把音色保存到本地声音库。
 - [图片节点与生成参数](https://bbtv.ainivox.cn/docs/image-nodes/) 从一张咖啡馆人像出发，在旁边生成换色结果，再保留一个分支做比较。以下按钮适用于 0.2.2，参数随所选模型变化。
 - [设置图片画幅、清晰度与实际尺寸](https://bbtv.ainivox.cn/docs/image-size-and-ratio/) 在图片节点的生成参数中，顶部是现有图片宽高，下方是下一次生成的画幅。需要同机位做编辑时，先分清这两个尺寸。
 - [用种子和步数比较两版出图](https://bbtv.ainivox.cn/docs/image-seed-and-steps/) 想知道一条提示词改动是否起作用，可以先固定种子和采样设置，两次只改一项。
