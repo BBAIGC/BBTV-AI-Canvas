@@ -149,6 +149,14 @@ https://github.com/user-attachments/assets/6eae92d2-15ef-4745-a244-64bcc8225d33
 
 狗对白的[原 15 秒完整六段稿实测](https://bbtv.ainivox.cn/review/prd4/#dialogue)保留用户原稿、实际原图与原参数，仅固定测试种子。两句台词均完整识别，但「黄果」被识别为同音的「黄国」，部分笑的画面两狗同时张嘴，严格逐字与口型验收仍有限制。[完整提示词与参数](docs/assets/prd4/dialogue-original15.json) · [可复现工作流](docs/assets/prd4/dialogue-original15-graph.json)。此前 6 秒和本轮 8 秒短句样本分别保留，参考图、时长及稿件不同，不作为单变量对照。
 
+### Pi-H3 两步采样 · 星环突围
+
+拦截机从星环的冰块间穿过，远处的舰队逐渐进入画面。这段约 3 秒的镜头由 MiniMax H3 用 Pi-H3 两步采样生成。
+
+![星环突围：拦截机穿过冰块，飞向远处的舰队](docs/assets/pi-h3-star-ring.gif)
+
+[播放有声原片](docs/assets/pi-h3-star-ring.mp4)（896 × 512，24 FPS）。在 BBTV 模板库搜索「星环突围」，点「使用模板」即可在画布中查看提示词和采样参数。
+
 以下展示均为作者提供的软件实机截图。
 
 ## 从参考素材到完整创作
