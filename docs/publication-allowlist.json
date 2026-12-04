@@ -237,8 +237,8 @@
   "files": [
     {
       "path": "AGENT_INSTALL.md",
-      "bytes": 23722,
-      "sha256": "670c50e2712378b5a009b22b50ea31205977f472fcc1899c4767fec9bd4001fa"
+      "bytes": 14572,
+      "sha256": "97c682b76719a5dc90a6fffad51059c05c36359a67cd61319e0dc5a8048ab316"
     },
     {
       "path": "docs/模型安装说明.txt",
@@ -507,8 +507,8 @@
     },
     {
       "path": "docs/distribution-resources.json",
-      "bytes": 51837,
-      "sha256": "be7f249851f68982f171ee7a6d8848b81a0cbd4f1b45a2402d67ca1521123a56"
+      "bytes": 41344,
+      "sha256": "7af47a6de8147f3cc885aa4085902e0e6bfe6b0426cd4d6dc1c253f829c77458"
     },
     {
       "path": "docs/H3图片与视频示例.md",
@@ -652,8 +652,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 48468,
-      "sha256": "6214eaac827d0a46edb5a92798562ed84345b72c9076d2a0ad249c9e3a4183f4"
+      "bytes": 39266,
+      "sha256": "b98a4964c52d36ae7506f87a04b2d1dd6d296a380ab6531a9ca8ce008ec0021e"
     },
     {
       "path": "release-notes/0.1.12.md",
