@@ -61,6 +61,14 @@ Krea2 的影视柔光、风格滤镜可逐项调节；支持连续双采、MOSS 
 [查看采样参数、真实4K验证与来源说明](docs/Krea2采样与风格对照.md)。双采可能改变细节，不承诺逐像素保内容；三款固定 LoRA 通过独立资源库下载，安装包不捆绑权重。
 <!-- BBTV_KREA2_FEATURE_END -->
 
+## 声音克隆与音色库
+
+在音频节点录制 3–30 秒清晰人声，或上传已有的声音样本。输入新台词，就能用这个音色在本地生成配音。「音色库 → 我的音色」会保存克隆音色，下次可按名称查找、试听，继续给同一个角色配音。
+
+<a href="docs/assets/voice-cloning-canvas.png?raw=true"><img src="docs/assets/voice-cloning-canvas.png" width="100%" alt="角色画布中的声音克隆配音节点，已生成的音频下方是音色库和新台词" /></a>
+
+BBTV 0.2.4 内测版 3 实机截图 · [声音克隆与音色库使用说明](https://bbtv.ainivox.cn/docs/voice-cloning/)
+
 ## 开始使用：下载与安装
 
 ### [官网下载 Windows 安装包](https://bbtv.ainivox.cn) · [GitHub 直接下载](https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest)
@@ -147,7 +155,7 @@ https://github.com/user-attachments/assets/6eae92d2-15ef-4745-a244-64bcc8225d33
 
 ### Pi-H3 两步采样 · 星环突围
 
-拦截机从星环的冰块间穿过，远处的舰队逐渐进入画面。MiniMax H3 用 Pi-H3 两步采样生成了这段 3.04 秒的镜头。本次在 RTX 5060 Ti 16GB 上完成整次生成用时 5 分 59 秒（359.43 秒）。
+拦截机从星环的冰块间穿过，远处的舰队逐渐进入画面。MiniMax H3 用 Pi-H3 两步采样生成了这段 3.04 秒的镜头。作者后续在 RTX 5060 Ti 16GB 上复测，生成同规格镜头约需 110 秒。
 
 <img src="docs/assets/pi-h3-star-ring.gif" width="100%" alt="星环突围：拦截机穿过冰块，飞向远处的舰队">
 

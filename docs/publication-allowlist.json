@@ -90,7 +90,8 @@
     "config/model-library-published.json",
     "public/branding/bbtv-startup.svg",
     "output/public-repo-assets/pi-h3-star-ring.gif",
-    "output/public-repo-assets/pi-h3-star-ring.mp4"
+    "output/public-repo-assets/pi-h3-star-ring.mp4",
+    "output/public-repo-assets/voice-cloning-canvas.png"
   ],
   "outputAllowlist": [
     "README.md",
@@ -214,7 +215,8 @@
     "docs/assets/bbtv-startup-banner.svg",
     "release-notes/0.2.3.md",
     "docs/assets/pi-h3-star-ring.gif",
-    "docs/assets/pi-h3-star-ring.mp4"
+    "docs/assets/pi-h3-star-ring.mp4",
+    "docs/assets/voice-cloning-canvas.png"
   ],
   "prohibitedContent": [
     "program source",
@@ -650,8 +652,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 47823,
-      "sha256": "b13afce05c9e96c636bd82801cd063eb310b07b9524ca860661c1f9625faf489"
+      "bytes": 48468,
+      "sha256": "6214eaac827d0a46edb5a92798562ed84345b72c9076d2a0ad249c9e3a4183f4"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -837,6 +839,11 @@
       "path": "docs/assets/pi-h3-star-ring.mp4",
       "bytes": 2030560,
       "sha256": "660e861cd569a5d45cb3f81c2c3dc33ce976bf4db19077c552dd25e1f5234ba6"
+    },
+    {
+      "path": "docs/assets/voice-cloning-canvas.png",
+      "bytes": 1911015,
+      "sha256": "c0a39f5961ce8c62e64aaa8a895a500ef3d2bc6539884a5975e2093c87279657"
     }
   ],
   "auditResult": {
