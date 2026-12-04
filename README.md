@@ -155,7 +155,7 @@ https://github.com/user-attachments/assets/6eae92d2-15ef-4745-a244-64bcc8225d33
 
 ![星环突围：拦截机穿过冰块，飞向远处的舰队](docs/assets/pi-h3-star-ring.gif)
 
-[播放有声原片](docs/assets/pi-h3-star-ring.mp4)（896 × 512，24 FPS）。在 BBTV 模板库搜索「星环突围」，点「使用模板」即可在画布中查看提示词和采样参数。
+[播放有声原片](https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@03204d2/docs/assets/pi-h3-star-ring.mp4)（896 × 512，24 FPS）。在 BBTV 模板库搜索「星环突围」，点「使用模板」即可在画布中查看提示词和采样参数。
 
 以下展示均为作者提供的软件实机截图。
 
