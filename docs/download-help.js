@@ -1,5 +1,139 @@
 (() => {
   'use strict';
+
+  const officialOrigin = 'https://bbtv.ainivox.cn';
+  const metadataTimeout = 3000;
+  const probeTimeout = 2500;
+  const sampleSize = 512 * 1024;
+  const minimumPartialSample = 64 * 1024;
+  let cachedRelease;
+  let releaseRequest;
+
+  function downloadSource(raw, version) {
+    if (typeof raw !== 'string' || !raw) return null;
+    let url;
+    try { url = new URL(raw, location.href); } catch { return null; }
+    if (url.protocol !== 'https:' || url.username || url.password || url.hash) return null;
+
+    const filename = `BBTV-Setup-${version}.exe`;
+    if (url.origin === officialOrigin && url.pathname === `/download/${filename}`) {
+      return { id: 'official', url: url.href };
+    }
+    if (url.origin === 'https://github.com' && url.pathname === `/BBAIGC/BBTV-AI-Canvas/releases/download/v${version}/${filename}`) {
+      return { id: 'github', url: url.href };
+    }
+    const modelPath = /^\/models\/BBAIGC\/bbtv-releases\/resolve\/[0-9a-f]{40}\/downloads\//;
+    if (url.origin === 'https://modelscope.cn' && url.pathname.replace(modelPath, '') === filename) {
+      return { id: 'modelscope', url: url.href };
+    }
+    return null;
+  }
+
+  function readManifest(manifest) {
+    const { version, size, sha256, urls } = manifest || {};
+    if (!/^\d+\.\d+\.\d+$/.test(version) || !Number.isSafeInteger(size) || size <= 0
+      || !/^[a-f0-9]{64}$/i.test(sha256) || !Array.isArray(urls)) return null;
+    const sources = [];
+    for (const raw of urls) {
+      const source = downloadSource(raw, version);
+      if (source && !sources.some(item => item.id === source.id)) sources.push(source);
+    }
+    return sources.some(source => source.id === 'official') ? { size, sources } : null;
+  }
+
+  async function readJson(path) {
+    try {
+      const response = await fetch(path, { cache: 'no-store', signal: AbortSignal.timeout(metadataTimeout) });
+      return response.ok ? await response.json() : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function loadRelease() {
+    if (cachedRelease && cachedRelease.until > Date.now()) return Promise.resolve(cachedRelease.release);
+    if (!releaseRequest) {
+      releaseRequest = readJson('/releases/latest.json').then(readManifest).then(release => {
+        if (release) cachedRelease = { release, until: Date.now() + 60_000 };
+        return release;
+      }).finally(() => { releaseRequest = undefined; });
+    }
+    return releaseRequest;
+  }
+
+  function fallbackSource(raw) {
+    const version = /\/BBTV-Setup-(\d+\.\d+\.\d+)\.exe(?:\?|$)/.exec(raw || '')?.[1];
+    const source = version && downloadSource(raw, version);
+    return source?.id === 'official' ? source : null;
+  }
+
+  async function mirrors({ fallbackUrl } = {}) {
+    const release = await loadRelease();
+    const fallback = fallbackSource(fallbackUrl);
+    return release?.sources.map(source => ({ ...source })) || (fallback ? [fallback] : []);
+  }
+
+  async function probe(url, size, signal) {
+    const length = Math.min(size, sampleSize);
+    const started = performance.now();
+    let response, reader, received = 0;
+    try {
+      response = await fetch(url, {
+        headers: { Range: `bytes=0-${length - 1}` },
+        credentials: 'omit',
+        cache: 'no-store',
+        signal,
+      });
+      if (response.status !== 206 || !response.body) return 0;
+      const range = response.headers.get('Content-Range');
+      const contentLength = response.headers.get('Content-Length');
+      // A CORS-enabled file host can return a valid 206 without exposing Content-Range.
+      if ((range !== null && range !== `bytes 0-${length - 1}/${size}`)
+        || (contentLength !== null && Number(contentLength) !== length)) return 0;
+      reader = response.body.getReader();
+      while (received < length) {
+        const { done, value } = await reader.read();
+        if (done) return 0;
+        if (value.length === 0) continue;
+        if (received === 0 && value[0] !== 77) return 0;
+        if (received < 2 && received + value.length >= 2 && value[1 - received] !== 90) return 0;
+        received += value.length;
+      }
+      if (received !== length) return 0;
+    } catch {
+      // A deadline can still leave enough real installer bytes for a throughput measurement.
+      if (!signal.aborted || received < minimumPartialSample) return 0;
+    } finally {
+      if (reader) void reader.cancel().catch(() => {});
+      else if (response?.body) void response.body.cancel().catch(() => {});
+    }
+    return received / Math.max(1, performance.now() - started);
+  }
+
+  async function select({ fallbackUrl } = {}) {
+    const country = readJson('/docs/download-route.json');
+    const release = await loadRelease();
+    if (!release) return fallbackSource(fallbackUrl)?.url || '';
+
+    const signal = AbortSignal.timeout(probeTimeout);
+    const measurements = Promise.all(release.sources.map(async source => ({
+      ...source, rate: await probe(source.url, release.size, signal),
+    })));
+    const [route, results] = await Promise.all([country, measurements]);
+    const china = route?.country === 'CN';
+    const preference = china ? ['modelscope', 'official', 'github'] : ['official', 'modelscope', 'github'];
+    results.sort((a, b) => b.rate - a.rate || preference.indexOf(a.id) - preference.indexOf(b.id));
+    const fastest = results[0];
+    const regional = china && results.find(source => source.id === 'modelscope');
+    if (regional && regional.rate >= fastest.rate * 0.9) return regional.url;
+    return fastest.url;
+  }
+
+  window.bbtvInstallerRouting = { select, mirrors };
+})();
+
+(() => {
+  'use strict';
   if (window.bbtvDownloadHelpReady) return;
   window.bbtvDownloadHelpReady = true;
   const cloudUrl = 'https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx';
@@ -211,18 +345,60 @@
   }
 
   const installerLabels = ({
-    zh: ['在线下载', '网盘下载'],
-    en: ['Direct download', 'Baidu Drive'],
-    ja: ['直接ダウンロード', 'Baidu Drive'],
-    ko: ['바로 다운로드', 'Baidu Drive'],
-    ru: ['Скачать напрямую', 'Baidu Drive'],
-  })[language] || ['Direct download', 'Baidu Drive'];
+    zh: ['在线下载', '网盘下载', '选择下载源', '正在测速…', '官网', '魔搭', '关闭'],
+    en: ['Direct download', 'Baidu Drive', 'Choose a mirror', 'Testing…', 'Official site', 'ModelScope', 'Close'],
+    ja: ['直接ダウンロード', 'Baidu Drive', '配信元を選択', '速度を確認中…', '公式サイト', 'ModelScope', '閉じる'],
+    ko: ['바로 다운로드', 'Baidu Drive', '미러 선택', '속도 테스트 중…', '공식 사이트', 'ModelScope', '닫기'],
+    ru: ['Скачать напрямую', 'Baidu Drive', 'Выбрать зеркало', 'Проверка скорости…', 'Официальный сайт', 'ModelScope', 'Закрыть'],
+  })[language] || ['Direct download', 'Baidu Drive', 'Choose a mirror', 'Testing…', 'Official site', 'ModelScope', 'Close'];
+  const [onlineLabel, driveLabel, mirrorLabel, testingLabel, officialLabel, modelScopeLabel, closeLabel] = installerLabels;
+  let selectingDownload = false;
+
+  function showMirrors(online, choose) {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'windows-download-mirrors';
+    dialog.setAttribute('aria-label', mirrorLabel);
+    const heading = document.createElement('h2');
+    heading.textContent = mirrorLabel;
+    const sources = document.createElement('ul');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = closeLabel;
+    close.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+      dialog.remove();
+      if (!choose.closest('.windows-download-options').inert) choose.focus();
+    }, {once:true});
+    dialog.append(heading, sources, close);
+    document.body.append(dialog);
+    const render = mirrors => {
+      const names = {official:officialLabel, modelscope:modelScopeLabel, github:'GitHub'};
+      for (const {id, url} of mirrors) {
+        if (!names[id]) continue;
+        const existing = sources.querySelector('a[data-installer-mirror="' + id + '"]');
+        if (existing) { existing.href = url; continue; }
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = new URL(url).pathname.split('/').pop();
+        link.dataset.installerMirror = id;
+        link.textContent = names[id];
+        link.addEventListener('click', () => dialog.close());
+        row.append(link);
+        sources.append(row);
+      }
+    };
+    render([{id:'official', url:online.href}]);
+    dialog.showModal();
+    window.bbtvInstallerRouting?.mirrors({fallbackUrl:online.href}).then(render, () => {});
+  }
 
   document.querySelectorAll('a[data-download="installer"]').forEach((online, index) => {
     const group = document.createElement('span');
     const trigger = document.createElement('button');
     const choices = document.createElement('span');
     const drive = document.createElement('a');
+    const choose = document.createElement('button');
     const isNav = online.classList.contains('nav-download');
     group.className = 'windows-download-picker' + (isNav ? ' is-nav' : '');
     trigger.type = 'button';
@@ -236,17 +412,47 @@
     drive.href = cloudUrl;
     drive.target = '_blank';
     drive.rel = 'noopener noreferrer';
-    drive.textContent = installerLabels[1];
+    drive.textContent = driveLabel;
+    choose.type = 'button';
+    choose.textContent = mirrorLabel;
+    choose.setAttribute('aria-haspopup', 'dialog');
+    choose.addEventListener('click', () => showMirrors(online, choose));
     online.before(group);
     online.className = 'windows-download-online';
-    online.textContent = installerLabels[0];
-    choices.append(online, drive);
+    online.textContent = onlineLabel;
+    online.setAttribute('aria-live', 'polite');
+    online.addEventListener('click', async event => {
+      if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const routing = window.bbtvInstallerRouting;
+      if (!routing) return;
+      event.preventDefault();
+      if (selectingDownload) return;
+      selectingDownload = true;
+      online.textContent = testingLabel;
+      online.setAttribute('aria-disabled', 'true');
+      try {
+        const href = await routing.select({fallbackUrl:online.href}).catch(() => online.href);
+        const link = document.createElement('a');
+        link.href = href || online.href;
+        link.download = new URL(link.href).pathname.split('/').pop();
+        link.hidden = true;
+        document.body.append(link);
+        link.click();
+        link.remove();
+      } finally {
+        online.textContent = onlineLabel;
+        online.removeAttribute('aria-disabled');
+        selectingDownload = false;
+      }
+    });
+    choices.append(online, choose, drive);
     group.append(trigger, choices);
     const measure = () => {
       const width = trigger.offsetWidth;
       if (!width) return;
       group.style.setProperty('--win-closed', width + 'px');
-      group.style.setProperty('--win-open', Math.max(width + 48, choices.scrollWidth + 8) + 'px');
+      const labelsWidth = [...choices.children].reduce((sum, item) => sum + item.scrollWidth, 0);
+      group.style.setProperty('--win-open', Math.max(width + 48, labelsWidth + 14) + 'px');
     };
     measure();
     document.fonts?.ready.then(measure);
@@ -264,7 +470,13 @@
     group.addEventListener('keydown', e => {
       if (e.key === 'Escape') { expand(false); trigger.focus(); e.preventDefault(); }
       if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        expand(true); (document.activeElement === online ? drive : online).focus(); e.preventDefault();
+        const items = [online, choose, drive];
+        const current = items.indexOf(document.activeElement);
+        const step = e.key === 'ArrowRight' ? 1 : -1;
+        const next = current === -1 ? 0 : (current + step + items.length) % items.length;
+        expand(true);
+        items[next].focus();
+        e.preventDefault();
       }
     });
     document.addEventListener('pointerdown', e => { if (!group.contains(e.target)) expand(false); });
