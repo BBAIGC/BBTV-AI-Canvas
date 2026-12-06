@@ -8,6 +8,7 @@
   const minimumPartialSample = 64 * 1024;
   let cachedRelease;
   let releaseRequest;
+  let routeRequest;
 
   function downloadSource(raw, version) {
     if (typeof raw !== 'string' || !raw) return null;
@@ -50,10 +51,26 @@
     }
   }
 
+  function loadRoute() {
+    if (!routeRequest) {
+      routeRequest = readJson('/docs/download-route.json')
+        .finally(() => { routeRequest = undefined; });
+    }
+    return routeRequest;
+  }
+
   function loadRelease() {
     if (cachedRelease && cachedRelease.until > Date.now()) return Promise.resolve(cachedRelease.release);
     if (!releaseRequest) {
-      releaseRequest = readJson('/releases/latest.json').then(readManifest).then(release => {
+      const required = manifest => {
+        const release = readManifest(manifest);
+        if (!release) throw new Error('Installer manifest unavailable');
+        return release;
+      };
+      releaseRequest = Promise.any([
+        loadRoute().then(route => required(route?.release)),
+        readJson('/releases/latest.json').then(required),
+      ]).catch(() => null).then(release => {
         if (release) cachedRelease = { release, until: Date.now() + 60_000 };
         return release;
       }).finally(() => { releaseRequest = undefined; });
@@ -111,7 +128,7 @@
   }
 
   async function select({ fallbackUrl } = {}) {
-    const country = readJson('/docs/download-route.json');
+    const country = loadRoute();
     const release = await loadRelease();
     if (!release) return fallbackSource(fallbackUrl)?.url || '';
 
@@ -462,6 +479,7 @@
       group.classList.toggle('is-open', open);
       choices.inert = !open;
       trigger.setAttribute('aria-expanded', String(open));
+      if (open) void window.bbtvInstallerRouting?.mirrors({fallbackUrl:online.href});
     }
     group.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') expand(true); });
     group.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') expand(false); });
