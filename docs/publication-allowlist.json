@@ -216,7 +216,8 @@
     "release-notes/0.2.3.md",
     "docs/assets/pi-h3-star-ring.gif",
     "docs/assets/pi-h3-star-ring.mp4",
-    "docs/assets/voice-cloning-canvas.png"
+    "docs/assets/voice-cloning-canvas.png",
+    "release-notes/0.2.4.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -233,7 +234,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.3",
+  "generatedFromVersion": "0.2.4",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -281,9 +282,19 @@
       "sha256": "e210a77b19da9757b7334220067db07b58a7ffb967d08b24bff52649e7ace868"
     },
     {
-      "path": "docs/assets/prd4/dance-result.jpg",
-      "bytes": 14510,
-      "sha256": "4a9c3fff49c9b4425a991bda40b3b0dba02bd4ad9407a83c19aa0fa48e367331"
+      "path": "docs/assets/pi-h3-star-ring.gif",
+      "bytes": 9873108,
+      "sha256": "42c3c13d73cce0ed2184350f83258a7c71f53c72922fdde613e23977eefd06b9"
+    },
+    {
+      "path": "docs/assets/pi-h3-star-ring.mp4",
+      "bytes": 2030560,
+      "sha256": "660e861cd569a5d45cb3f81c2c3dc33ce976bf4db19077c552dd25e1f5234ba6"
+    },
+    {
+      "path": "docs/assets/prd4/compare-detail-restored.webp",
+      "bytes": 904774,
+      "sha256": "40b5a30641a72062f775d29542462bb704cd90ab6abfffaba2ead8b3523bf8cd"
     },
     {
       "path": "docs/assets/prd4/compare-original-detail.webp",
@@ -296,9 +307,9 @@
       "sha256": "a17cd4e7782b3ddc76760e1b78fbfbf3b7e5e223b41cb4d414cfb5dc9f6fbb64"
     },
     {
-      "path": "docs/assets/prd4/compare-detail-restored.webp",
-      "bytes": 904774,
-      "sha256": "40b5a30641a72062f775d29542462bb704cd90ab6abfffaba2ead8b3523bf8cd"
+      "path": "docs/assets/prd4/dance-result.jpg",
+      "bytes": 14510,
+      "sha256": "4a9c3fff49c9b4425a991bda40b3b0dba02bd4ad9407a83c19aa0fa48e367331"
     },
     {
       "path": "docs/assets/prd4/dance-result.mp4",
@@ -426,16 +437,6 @@
       "sha256": "7382d7f6a12907cd2290a0f787d14c9490b270f1a4903bbb1fbd7f78fad0d7b7"
     },
     {
-      "path": "docs/assets/prd4/h3-image-detail.png",
-      "bytes": 2816136,
-      "sha256": "875fbd8780e921edf98775518e367ef06d0c23ab89c9365db921dbd3079574a2"
-    },
-    {
-      "path": "docs/assets/prd4/parameters.json",
-      "bytes": 24453,
-      "sha256": "0e518f8d1a0f063470eb9ae9634f0122d81cb422f7844f775d40de125d34253d"
-    },
-    {
       "path": "docs/assets/prd4/dog-original-thumb.webp",
       "bytes": 19902,
       "sha256": "98c5f27b820d6a5917486db247d7929228f48ea326c74420c03aba2ee624217e"
@@ -446,14 +447,24 @@
       "sha256": "612963114ee948f60b382460553c9399e432563a92359a94c54b43ff3c5905e5"
     },
     {
+      "path": "docs/assets/prd4/dog-vosr2-8192.jpg",
+      "bytes": 8497268,
+      "sha256": "dca9ed038c047e7e0e47c1895cf229bfdab4994b4769110e6e9824e9506bca6b"
+    },
+    {
       "path": "docs/assets/prd4/dog-vosr2-thumb.webp",
       "bytes": 39492,
       "sha256": "e4ddd79ee6a4fab20702625b8e2c086bb2c16f6348f2b433b4aa8de13bfcc80c"
     },
     {
-      "path": "docs/assets/prd4/dog-vosr2-8192.jpg",
-      "bytes": 8497268,
-      "sha256": "dca9ed038c047e7e0e47c1895cf229bfdab4994b4769110e6e9824e9506bca6b"
+      "path": "docs/assets/prd4/h3-image-detail.png",
+      "bytes": 2816136,
+      "sha256": "875fbd8780e921edf98775518e367ef06d0c23ab89c9365db921dbd3079574a2"
+    },
+    {
+      "path": "docs/assets/prd4/parameters.json",
+      "bytes": 24453,
+      "sha256": "0e518f8d1a0f063470eb9ae9634f0122d81cb422f7844f775d40de125d34253d"
     },
     {
       "path": "docs/assets/prd4/photo-detail.png",
@@ -496,9 +507,14 @@
       "sha256": "a4a34a3d52b5c300785ace3135317ec92f724502537041eef761cb43985fc566"
     },
     {
+      "path": "docs/assets/voice-cloning-canvas.png",
+      "bytes": 1911015,
+      "sha256": "c0a39f5961ce8c62e64aaa8a895a500ef3d2bc6539884a5975e2093c87279657"
+    },
+    {
       "path": "docs/BBTV-MCP操作说明.md",
-      "bytes": 16195,
-      "sha256": "734542bf6ac3da955de6b0e789f06d355a39bd8e6a6c0aac586a64e382842e99"
+      "bytes": 17125,
+      "sha256": "bb9ba849bf54dc7e4b1c2397fd5f2618bef179ebdd4e0aaf48b4d048ea6c1b63"
     },
     {
       "path": "docs/BBTV剪辑-开源来源与源码.md",
@@ -507,8 +523,8 @@
     },
     {
       "path": "docs/distribution-resources.json",
-      "bytes": 41344,
-      "sha256": "7af47a6de8147f3cc885aa4085902e0e6bfe6b0426cd4d6dc1c253f829c77458"
+      "bytes": 41278,
+      "sha256": "ce84a4d25b04e7014e6898b3abf11465dd9dfffabff61d95fb321dbe3d83cbad"
     },
     {
       "path": "docs/H3图片与视频示例.md",
@@ -652,8 +668,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 39266,
-      "sha256": "b98a4964c52d36ae7506f87a04b2d1dd6d296a380ab6531a9ca8ce008ec0021e"
+      "bytes": 39265,
+      "sha256": "ae8d5feaa56ddd025753996410adaad2871a7626ec5d5d8ef0a53ba1a73942fe"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -827,23 +843,13 @@
     },
     {
       "path": "release-notes/0.2.3.md",
-      "bytes": 2687,
-      "sha256": "6b0bec63cca21f42a794d02d4e302b2b6f6d39952e071a9f2b24d7d19520e11b"
+      "bytes": 3357,
+      "sha256": "2a86f481b6d29d282ad50e850014d9a28d17f440275959095a9fd137e811286f"
     },
     {
-      "path": "docs/assets/pi-h3-star-ring.gif",
-      "bytes": 9873108,
-      "sha256": "42c3c13d73cce0ed2184350f83258a7c71f53c72922fdde613e23977eefd06b9"
-    },
-    {
-      "path": "docs/assets/pi-h3-star-ring.mp4",
-      "bytes": 2030560,
-      "sha256": "660e861cd569a5d45cb3f81c2c3dc33ce976bf4db19077c552dd25e1f5234ba6"
-    },
-    {
-      "path": "docs/assets/voice-cloning-canvas.png",
-      "bytes": 1911015,
-      "sha256": "c0a39f5961ce8c62e64aaa8a895a500ef3d2bc6539884a5975e2093c87279657"
+      "path": "release-notes/0.2.4.md",
+      "bytes": 6191,
+      "sha256": "fcff50d9620b158f65105669a056ea1f72a107a36913091d22aa1c38a57d8019"
     }
   ],
   "auditResult": {

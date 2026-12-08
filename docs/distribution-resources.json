@@ -11,21 +11,19 @@
     "description": "本地创作的运行环境，与桌面程序和模型权重分开准备。",
     "downloadUrl": "https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx#list/path=%2FBBTV%E6%9B%B4%E6%96%B0%E8%B5%84%E6%BA%90%E5%BA%93%2FBBTV%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%2B%E5%85%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%2F02-%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E&vmode=list",
     "extractionCode": "rpmx",
-    "archiveName": "BBTV-Engine-0.2.1-Windows-x64.bbtvengine",
-    "fileIndexSha256": "060255c179b911cc3c2027097e6b89ffb42ccd188056e5bdd46c53d8f26d9e96",
-    "bytes": 4927467415,
-    "sha256": "5d9bfb68ce0144a8e28b1eaaf15419f60d1628aa216c35ad6e17136ec1218c95",
+    "archiveName": "BBTV-Engine-0.2.0-Windows-x64.zip",
+    "fileIndexSha256": "dd522592f5f4d42e738e030db160d1b0f670bcac8c38505f796e624797a6830a",
+    "bytes": 4924840946,
+    "sha256": "3f1e595a11402cbe6afb8c2927665464a99abaadc6078565ae7c89dec369397c",
     "onlineSources": [
       {
         "id": "modelscope",
         "label": "魔搭社区",
-        "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-engine",
-        "url": "https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/3eb33551df1c521cfc1b0c4e3b894467bcb79b25/BBTV-Engine-0.2.1-Windows-x64.bbtvengine"
+        "url": "https://modelscope.cn/models/BBAIGC/bbtv-engine/resolve/24da27440524bb695d4540c8044feb19ab45cf92/BBTV-Engine-0.2.0-Windows-x64.zip",
+        "pageUrl": "https://modelscope.cn/models/BBAIGC/bbtv-engine"
       }
     ],
-    "directory": "02-推理引擎",
-    "version": "0.2.1",
-    "format": "bbtvengine"
+    "directory": "02-推理引擎"
   },
   "models": {
     "label": "模型资源",

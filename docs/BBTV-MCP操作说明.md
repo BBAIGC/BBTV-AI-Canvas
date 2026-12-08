@@ -42,6 +42,7 @@ node scripts/bbtv-canvas-mcp.cjs --base-url http://127.0.0.1:<设置中的实际
 | --- | --- |
 | `bbtv_live_control` | 完整任务开始时 `begin` 并声明真实 `agentName`，全部工作完成后 `end`；思考、等待生成期间保持控制 |
 | `bbtv_live_status` | 查看已连接、可见窗口及正在执行的命令 |
+| `bbtv_skill_update_status` | 核对客户端已安装 Skill 版本、官网发布版本、兼容范围与新版校验值 |
 | `bbtv_live_read` | 读取真实画布摘要；指定 `nodeIds` 返回对应节点完整数据 |
 | `bbtv_live_actions` | 发现图片/视频工具栏、右键、设置与历史入口、参数和当前可用状态 |
 | `bbtv_live_invoke` | 使用目录中的 `actionId` 调用原界面功能；区分打开面板与加入队列 |
@@ -79,6 +80,12 @@ node scripts/bbtv-canvas-mcp.cjs --base-url http://127.0.0.1:<设置中的实际
 模板同步与获取沿用软件原服务、锁和缓存。模型或 LoRA 缺失时如实返回缺项，不默认代替用户下载。打开模板库面板用 `template.open`；弹窗后续操作遵守可见控件快照。
 
 本地测试 Skill ZIP 与安装包内 `skill/` 的文件指纹应一致；公开下载入口只有发布后才会更新，已下载的旧 Skill 需要重新导入新版。
+
+### 检查 Skill 更新
+
+支持版本检查的客户端可在 `initialize.params._meta` 写入 `"bbtv/skillVersion"`，从 `result._meta["bbtv/skill"]` 获取结果。不提供该元数据时，可以发现并调用 `bbtv_skill_update_status`，参数 `installedVersion` 取 Skill 包内的实际版本。软件连接无需网络，只有已知本机 Skill 版本的检查会访问官网。
+
+服务从固定官网发行清单取得 ZIP 的字节数和 SHA-256，并比对实包及包内版本、适用软件版本、功能版本和文件指纹。只有返回 `update-available` 才提供下载地址、大小和 SHA-256。客户端下载后再次核验，并按其授权的技能安装流程导入。查询不读取客户端技能目录，也不会修改本机技能、运行时或连接配置。
 
 ### 替换模板输入素材
 
