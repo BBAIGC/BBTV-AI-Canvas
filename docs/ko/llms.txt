@@ -1,6 +1,6 @@
 # BBTV 개발자 문서
 
-- [Windows용 BBTV 정식 버전 설치](https://bbtv.ainivox.cn/ko/docs/install-windows/) BBTV 0.2.2를 다운로드해 첫 캔버스를 여는 과정을 안내합니다. 처음 실행할 때 클라우드 API를 선택하거나 설정 마법사에 따라 로컬 추론 엔진과 모델을 준비할 수 있습니다.
+- [Windows용 BBTV 정식 버전 설치](https://bbtv.ainivox.cn/ko/docs/install-windows/) BBTV 0.2.5를 다운로드해 첫 캔버스를 여는 과정을 안내합니다. 처음 실행할 때 클라우드 API를 선택하거나 설정 마법사에 따라 로컬 추론 엔진과 모델을 준비할 수 있습니다.
 - [첫 로컬 모델 설정](https://bbtv.ainivox.cn/ko/docs/prepare-local-model/) BBTV 0.2.2와 함께 제공되는 구성 가이드를 사용하여 로컬 추론 엔진을 준비한 다음 모델 목록에 따라 텍스트 세트를 이미지 파일로 완성합니다.
 - [기존 ComfyUI 모델 함께 사용하기](https://bbtv.ainivox.cn/ko/docs/share-comfyui/) 이미 ComfyUI 모델 세트가 있는 경우 BBTV가 이러한 파일을 직접 읽도록 할 수 있습니다. 이미 시작된 ComfyUI 서비스에 생성 작업을 오프로드할 수도 있습니다.
 - [정식 버전, 엔진 및 모델 다운로드](https://bbtv.ainivox.cn/ko/docs/downloads/) 처음 설치할 때는 먼저 Windows 데스크톱 앱을 받으세요. 클라우드 생성은 이어서 API 연결을 추가하면 됩니다. 내 GPU로 생성하려면 추론 엔진과 첫 작업에 필요한 모델도 받으세요.

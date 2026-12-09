@@ -1,6 +1,6 @@
 # BBTV Developer Docs
 
-- [Install the stable release of BBTV for Windows](https://bbtv.ainivox.cn/en/docs/install-windows/) Install BBTV 0.2.3 and open your first canvas. On first launch, choose a cloud API or follow the wizard to set up a local inference engine and models.
+- [Install the stable release of BBTV for Windows](https://bbtv.ainivox.cn/en/docs/install-windows/) Install BBTV 0.2.5 and open your first canvas. On first launch, choose a cloud API or follow the wizard to set up a local inference engine and models.
 - [Set up your first local model](https://bbtv.ainivox.cn/en/docs/prepare-local-model/) Use the configuration guide that comes with BBTV 0.2.2 to prepare the local inference engine, and then complete a set of text to image files according to the model list.
 - [Reuse your existing ComfyUI models](https://bbtv.ainivox.cn/en/docs/share-comfyui/) When you already have a set of ComfyUI models, you can let BBTV read these files directly. You can also offload the generation task to an already started ComfyUI service.
 - [Download the stable release, engine and models](https://bbtv.ainivox.cn/en/docs/downloads/) For a first installation, download the Windows desktop app. For cloud generation, add your API connection next. To use your own GPU, also download the inference engine and the models required for your first task.

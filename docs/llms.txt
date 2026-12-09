@@ -1,6 +1,6 @@
 # BBTV 开发者文档
 
-- [安装 Windows 正式版](https://bbtv.ainivox.cn/docs/install-windows/) 从下载 BBTV 0.2.3 到打开第一张画布。第一次启动时可以选云端 API，也可以按引导准备本地引擎和模型。
+- [安装 Windows 正式版](https://bbtv.ainivox.cn/docs/install-windows/) 从下载 BBTV 0.2.5 到打开第一张画布。第一次启动时可以选云端 API，也可以按引导准备本地引擎和模型。
 - [准备第一个本地模型](https://bbtv.ainivox.cn/docs/prepare-local-model/) 用 BBTV 0.2.2 自带的配置引导准备本地推理引擎，再按模型清单补齐一套文生图文件。
 - [共用已有 ComfyUI 模型](https://bbtv.ainivox.cn/docs/share-comfyui/) 已经拥有一套 ComfyUI 模型时，可让 BBTV 直接读取这些文件。也可以把生成任务交给一个已经启动的 ComfyUI 服务。
 - [下载正式版、引擎与模型](https://bbtv.ainivox.cn/docs/downloads/) 第一次安装，先下载 Windows 桌面程序。准备用云端 API 创作，可以直接去添加接口；准备用本机显卡，再下载推理引擎和第一项创作任务需要的模型。

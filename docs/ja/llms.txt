@@ -1,6 +1,6 @@
 # BBTV 開発者ドキュメント
 
-- [Windows 版 BBTV の正式版をインストールする](https://bbtv.ainivox.cn/ja/docs/install-windows/) BBTV 0.2.2 をダウンロードし、最初のキャンバスを開くまでの手順です。初回起動時にクラウド API を選ぶか、セットアップに沿ってローカルの推論エンジンとモデルを準備します。
+- [Windows 版 BBTV の正式版をインストールする](https://bbtv.ainivox.cn/ja/docs/install-windows/) BBTV 0.2.5 をダウンロードし、最初のキャンバスを開くまでの手順です。初回起動時にクラウド API を選ぶか、セットアップに沿ってローカルの推論エンジンとモデルを準備します。
 - [最初のローカルモデルを準備する](https://bbtv.ainivox.cn/ja/docs/prepare-local-model/) BBTV 0.2.2 に付属する構成ガイドを使用してローカル推論エンジンを準備し、モデル リストに従ってテキストから画像ファイルへのセットを完成させます。
 - [既存の ComfyUI モデルを共用する](https://bbtv.ainivox.cn/ja/docs/share-comfyui/) ComfyUI モデルのセットがすでにある場合は、BBTV にこれらのファイルを直接読み取らせることができます。すでに開始されている ComfyUI サービスに生成タスクをオフロードすることもできます。
 - [正式版、エンジン、モデルをダウンロードする](https://bbtv.ainivox.cn/ja/docs/downloads/) 初めてインストールする場合は、まず Windows デスクトップアプリをダウンロードします。クラウドで生成する場合は API 接続を追加してください。自分の GPU を使う場合は、推論エンジンと最初のタスクに必要なモデルもダウンロードします。
