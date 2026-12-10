@@ -217,7 +217,8 @@
     "docs/assets/pi-h3-star-ring.gif",
     "docs/assets/pi-h3-star-ring.mp4",
     "docs/assets/voice-cloning-canvas.png",
-    "release-notes/0.2.4.md"
+    "release-notes/0.2.4.md",
+    "release-notes/0.2.5.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -234,7 +235,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.4",
+  "generatedFromVersion": "0.2.5",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -669,7 +670,7 @@
     {
       "path": "README.md",
       "bytes": 39265,
-      "sha256": "ae8d5feaa56ddd025753996410adaad2871a7626ec5d5d8ef0a53ba1a73942fe"
+      "sha256": "25d184d150527faa30ede8c174c31f4a0c961e971f06beaf603e9128bbdcaa3f"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -848,8 +849,13 @@
     },
     {
       "path": "release-notes/0.2.4.md",
-      "bytes": 6191,
-      "sha256": "fcff50d9620b158f65105669a056ea1f72a107a36913091d22aa1c38a57d8019"
+      "bytes": 6310,
+      "sha256": "5e21a24e04e0814fa8267f733a5e341f2dc2bc0e2ae3b359195aee15d988068e"
+    },
+    {
+      "path": "release-notes/0.2.5.md",
+      "bytes": 1950,
+      "sha256": "413ac6d845b557317fa39624adff72c5c40ca732ae4ef1aef1a3107ce3902353"
     }
   ],
   "auditResult": {
