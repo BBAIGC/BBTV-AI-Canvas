@@ -17,7 +17,7 @@
 - [配置文本与视觉理解模型](https://bbtv.ainivox.cn/docs/bbapi-language-models/) 用文本模型写分镜、润色提示词。要让助手描述素材内容，模型还需要支持图像输入。
 - [在画布助手选模型并发送](https://bbtv.ainivox.cn/docs/bbapi-assistant/) 助手输入框可以写创作要求，也可以通过 @ 引用画布素材。本页从选择云端模型讲到核对回复。
 - [在图片节点选择云端生图和改图模型](https://bbtv.ainivox.cn/docs/bbapi-cloud-image/) 在图像节点下方选择模型。文生图只需提示词，编辑已有图像时还要把原图送进参考区。
-- [视频节点切换本地与云端模型](https://bbtv.ainivox.cn/docs/cloud-video-models/) 在 BBTV 0.2.2 用本机 H3 或自己的云端视频接口制作镜头。模型来源决定可选的时长、参考素材种类，以及任务在哪里执行。
+- [视频节点切换本地与云端模型](https://bbtv.ainivox.cn/docs/cloud-video-models/) 在 BBTV 0.2.6 中，选择本地或云端模型，按镜头需要设置时长、画幅和参考素材。
 - [画布、画板与节点](https://bbtv.ainivox.cn/docs/canvas/) BBTV 0.2.2 把一块作业画板保存为一个画布项目。图像、视频、文本可以分别占一个节点，连线把输入送往下一步。
 - [创建项目、保存与建立副本](https://bbtv.ainivox.cn/docs/canvas-project-management/) 为一个设计任务建立独立画布，把初稿和改稿分别保存在两个项目中。以下入口适用于 0.2.2 正式版。
 - [给生成节点连接一张或多张参考](https://bbtv.ainivox.cn/docs/canvas-connect-references/) 参考图的身份由连线和输入区确定。以建筑渲染和双图姿势迁移为例，先确认接的是哪张图，再运行。
@@ -45,7 +45,7 @@
 - [修复人脸细节](https://bbtv.ainivox.cn/docs/image-face-restore/) 用已安装的人脸检测与修复模型处理原图里的人脸。先选择有人脸的图片，再调整修复力度。
 - [移除图片中的叠加水印](https://bbtv.ainivox.cn/docs/image-remove-watermark/) 对自己的素材选择需要清理的水印类别，再用支持图片编辑的模型填补遮挡区域。
 - [将宫格图切为单张图片](https://bbtv.ainivox.cn/docs/image-grid-split/) 在一张拼图上设定行列与分割线，取出需要的格子。BBTV 会把选中的格子放到画布上。
-- [按框选区域分离图层](https://bbtv.ainivox.cn/docs/image-layer-separation/) 在原图上标出要单独取出的对象，再对相应选区执行拆分。
+- [图层分离：本地与云端](https://bbtv.ainivox.cn/docs/image-layer-separation/) 选中图片，打开「图层分离」。本地模式按选区提取对象，云端模式用 Nano Banana 3 拆分整张图。
 - [旋转与镜像图片](https://bbtv.ainivox.cn/docs/image-rotate/) 点击图片工具栏右端的旋转按钮，预览角度和镜像效果后再保存。
 - [下载节点里的图片](https://bbtv.ainivox.cn/docs/image-download/) 选中需要交付的成图，通过图片工具栏右端的下载按钮保存文件。
 - [预览大图与检查细节](https://bbtv.ainivox.cn/docs/image-preview/) 在独立的大图预览中核对当前节点的画面和分辨率，再决定是否导出。

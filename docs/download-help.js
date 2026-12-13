@@ -312,13 +312,19 @@
   }
   async function showCurrentEngine(article, picker) {
     const detail = article.querySelector('.engine-resource-meta');
-    if (detail) detail.textContent = detail.textContent.replace(/^[\d.,]+\s+[MG]B\s*·\s*/, '');
+    const heading = article.querySelector('h3');
+    const label = heading.textContent;
+    const description = detail?.textContent.replace(/^[\d.,]+\s+[MG]B\s*·\s*/, '') || '';
+    function showVersion(version, bytes) {
+      if (!/^\d+\.\d+\.\d+$/.test(version) || !Number.isSafeInteger(bytes) || bytes <= 0) return;
+      heading.textContent = label + ' V' + version;
+      const size = bytes >= 1e9 ? (bytes / 1e9).toFixed(2) + ' GB' : Math.round(bytes / 1e6) + ' MB';
+      if (detail) detail.textContent = size + ' · ' + description;
+    }
+    showVersion(resources.dataset.engineVersion, Number(resources.dataset.engineBytes));
     const release = await currentEngine;
     if (!release) return;
-    article.querySelector('h3').append(' V' + release.version);
-    const bytes = release.bytes;
-    const size = bytes >= 1e9 ? (bytes / 1e9).toFixed(2) + ' GB' : Math.round(bytes / 1e6) + ' MB';
-    detail?.prepend(size + ' · ');
+    showVersion(release.version, release.bytes);
     const baidu = downloadUrl(release.downloadUrl, ['pan.baidu.com', 'yun.baidu.com']);
     const sources = Array.isArray(release.onlineSources) ? release.onlineSources : [];
     const source = sources.find(item => item.id === 'modelscope') || sources.find(item => item.id === 'huggingface');
