@@ -855,8 +855,8 @@
     },
     {
       "path": "release-notes/0.2.5.md",
-      "bytes": 1950,
-      "sha256": "413ac6d845b557317fa39624adff72c5c40ca732ae4ef1aef1a3107ce3902353"
+      "bytes": 4348,
+      "sha256": "ac6eedd22375d63655ebc200e7c4694acd409dfe266af083a34b30a57488387b"
     },
     {
       "path": "release-notes/0.2.6.md",
