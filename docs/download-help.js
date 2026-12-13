@@ -378,21 +378,48 @@
   let selectingDownload = false;
 
   function showMirrors(online, choose) {
+    if (document.querySelector('.windows-download-mirrors[open]')) return;
     const dialog = document.createElement('dialog');
     dialog.className = 'windows-download-mirrors';
     dialog.setAttribute('aria-label', mirrorLabel);
     const heading = document.createElement('h2');
     heading.textContent = mirrorLabel;
+    const top = document.createElement('div');
+    top.className = 'mirror-heading';
+    const meta = document.querySelector('[data-installer-meta]')?.textContent.trim();
     const sources = document.createElement('ul');
     const close = document.createElement('button');
     close.type = 'button';
-    close.textContent = closeLabel;
-    close.addEventListener('click', () => dialog.close());
+    close.setAttribute('aria-label', closeLabel);
+    close.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+    function dismiss() {
+      if (!dialog.open || dialog.classList.contains('is-closing')) return;
+      dialog.classList.add('is-closing');
+      const finish = () => { if (dialog.open) dialog.close(); };
+      const exit = dialog.getAnimations().find(a => a.animationName === 'mirror-out');
+      if (exit) exit.finished.then(finish, finish);
+      else finish();
+    }
+    close.addEventListener('click', dismiss);
+    dialog.addEventListener('cancel', e => { e.preventDefault(); dismiss(); });
+    dialog.addEventListener('click', e => {
+      if (e.target !== dialog) return;
+      const box = dialog.getBoundingClientRect();
+      if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) dismiss();
+    });
     dialog.addEventListener('close', () => {
       dialog.remove();
-      if (!choose.closest('.windows-download-options').inert) choose.focus();
+      const group = choose.closest('.windows-download-picker');
+      const target = group?.classList.contains('is-open') ? choose : group?.querySelector('.windows-download-trigger');
+      target?.focus({preventScroll:true});
     }, {once:true});
-    dialog.append(heading, sources, close);
+    top.append(heading, close);
+    if (meta) {
+      const info = document.createElement('span');
+      info.textContent = meta;
+      top.append(info);
+    }
+    dialog.append(top, sources);
     document.body.append(dialog);
     const render = mirrors => {
       const names = {official:officialLabel, modelscope:modelScopeLabel, github:'GitHub'};
@@ -405,14 +432,29 @@
         link.href = url;
         link.download = new URL(url).pathname.split('/').pop();
         link.dataset.installerMirror = id;
-        link.textContent = names[id];
-        link.addEventListener('click', () => dialog.close());
+        const icon = document.createElement('span');
+        icon.className = 'mirror-brand';
+        icon.setAttribute('aria-hidden', 'true');
+        if (id === 'github') {
+          icon.innerHTML = '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.2c-3.26.71-3.94-1.38-3.94-1.38-.54-1.36-1.31-1.72-1.31-1.72-1.07-.73.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.05 1.79 2.74 1.28 3.41.98.1-.76.41-1.28.74-1.57-2.6-.3-5.34-1.3-5.34-5.79 0-1.28.46-2.33 1.21-3.15-.12-.3-.52-1.49.12-3.1 0 0 .98-.32 3.22 1.2a11.1 11.1 0 0 1 5.84 0c2.23-1.52 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.76.82 1.21 1.87 1.21 3.15 0 4.5-2.74 5.48-5.35 5.77.42.37.8 1.08.8 2.18v3.23c0 .31.21.67.81.55A11.7 11.7 0 0 0 12 .6Z"/></svg>';
+        } else {
+          const img = document.createElement('img');
+          img.alt = '';
+          img.src = id === 'official' ? '/assets/bbtv.svg' : '/assets/modelscope.png';
+          icon.append(img);
+        }
+        const arrow = document.createElement('span');
+        arrow.className = 'mirror-arrow';
+        arrow.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>';
+        link.append(icon, names[id], arrow);
+        link.addEventListener('click', dismiss);
         row.append(link);
         sources.append(row);
       }
     };
     render([{id:'official', url:online.href}]);
     dialog.showModal();
+    sources.querySelector('a')?.focus({preventScroll:true});
     window.bbtvInstallerRouting?.mirrors({fallbackUrl:online.href}).then(render, () => {});
   }
 
