@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedDate": "2026-11-25",
+  "generatedDate": "2026-12-10",
   "totals": {
     "engine": {
       "files": 2,
@@ -11,12 +11,12 @@
       "bytes": 76298016302
     },
     "optional": {
-      "files": 147,
-      "bytes": 297673377382
+      "files": 149,
+      "bytes": 297673391533
     }
   },
-  "totalFiles": 171,
-  "totalBytes": 379303283362,
+  "totalFiles": 173,
+  "totalBytes": 379303297513,
   "activeModelDependencies": {
     "studio:qwen-2.1": {
       "fileIds": [
@@ -210,9 +210,13 @@
         "file-026",
         "file-027",
         "file-141",
-        "file-136"
+        "file-136",
+        "file-142",
+        "file-143",
+        "file-171",
+        "file-172"
       ],
-      "bytes": 42030032067
+      "bytes": 42030064219
     },
     "studio:krea-2-style": {
       "fileIds": [
@@ -350,9 +354,11 @@
         "h3-pika-ref2va",
         "file-136",
         "file-142",
-        "file-143"
+        "file-143",
+        "file-171",
+        "file-172"
       ],
-      "bytes": 42030050068
+      "bytes": 42030064219
     },
     "bbtv-3d-extension": {
       "fileIds": [
@@ -3813,6 +3819,52 @@
           "url": "https://huggingface.co/supermansundies/Minimax-H3-Image-Pose-Transfer-Lora/resolve/47745121a0c8d51188f9899382d0781fa329774f/minimax-h3-image_pose-transfer_v2.safetensors"
         }
       ]
+    },
+    {
+      "id": "file-171",
+      "targetRelativePath": "04-可选扩展/02-视频生成/00-共享配套/licenses/Qwen3-VL-LICENSE.txt",
+      "installRelativePath": "licenses/Qwen3-VL-LICENSE.txt",
+      "installRoot": "ComfyModels",
+      "downloadTier": "optional",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "models": [
+        "MiniMax H3 · Pika6"
+      ],
+      "group": "02-视频生成",
+      "license": "Apache License 2.0 · Qwen3-VL encoder",
+      "remoteOnly": false,
+      "shareVerified": true,
+      "sources": [
+        {
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "cd09d2f3d0bc53dffa951e301d0a18f267025982",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/cd09d2f3d0bc53dffa951e301d0a18f267025982/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/Qwen3-VL-LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "id": "file-172",
+      "targetRelativePath": "04-可选扩展/02-视频生成/00-共享配套/licenses/Pika-THIRD-PARTY-NOTICES.md",
+      "installRelativePath": "licenses/Pika-THIRD-PARTY-NOTICES.md",
+      "installRoot": "ComfyModels",
+      "downloadTier": "optional",
+      "bytes": 2794,
+      "sha256": "185931ba0a0910ba679bb1c76ab551af4ed5810927ce89b5b1abf9af4ba102c0",
+      "models": [
+        "MiniMax H3 · Pika6"
+      ],
+      "group": "02-视频生成",
+      "license": "Pika H3 Flex and MiniMax H3 component provenance",
+      "remoteOnly": false,
+      "shareVerified": true,
+      "sources": [
+        {
+          "repository": "BBAIGC/bbtv-model-library",
+          "revision": "cd09d2f3d0bc53dffa951e301d0a18f267025982",
+          "url": "https://modelscope.cn/models/BBAIGC/bbtv-model-library/resolve/cd09d2f3d0bc53dffa951e301d0a18f267025982/04-%E5%8F%AF%E9%80%89%E6%89%A9%E5%B1%95/02-%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90/00-%E5%85%B1%E4%BA%AB%E9%85%8D%E5%A5%97/licenses/Pika-THIRD-PARTY-NOTICES.md"
+        }
+      ]
     }
   ],
   "modelBundles": [
@@ -4510,9 +4562,13 @@
         "file-026",
         "file-027",
         "file-141",
-        "file-136"
+        "file-136",
+        "file-142",
+        "file-143",
+        "file-171",
+        "file-172"
       ],
-      "requiredBytes": 42030032067,
+      "requiredBytes": 42030064219,
       "downloadTier": "optional",
       "dependencies": [
         "diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
@@ -4520,7 +4576,11 @@
         "vae/minimax_h3_audio_vae_fp32.safetensors",
         "vae/minimax_h3_video_vae_int8_convrot.safetensors",
         "loras/pika_h3_flex_fl2va_v1_bf16.safetensors",
-        "licenses/MiniMax-H3-Community-LICENSE.txt"
+        "licenses/MiniMax-H3-Community-LICENSE.txt",
+        "licenses/pika-license-fixed.txt",
+        "licenses/pika-notice-fixed.txt",
+        "licenses/Qwen3-VL-LICENSE.txt",
+        "licenses/Pika-THIRD-PARTY-NOTICES.md"
       ]
     },
     {
@@ -4753,9 +4813,11 @@
         "h3-pika-ref2va",
         "file-136",
         "file-142",
-        "file-143"
+        "file-143",
+        "file-171",
+        "file-172"
       ],
-      "requiredBytes": 42030050068,
+      "requiredBytes": 42030064219,
       "downloadTier": "optional",
       "dependencies": [
         "diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
@@ -4765,7 +4827,9 @@
         "loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
         "licenses/MiniMax-H3-Community-LICENSE.txt",
         "licenses/pika-license-fixed.txt",
-        "licenses/pika-notice-fixed.txt"
+        "licenses/pika-notice-fixed.txt",
+        "licenses/Qwen3-VL-LICENSE.txt",
+        "licenses/Pika-THIRD-PARTY-NOTICES.md"
       ]
     },
     {
