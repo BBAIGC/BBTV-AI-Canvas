@@ -91,7 +91,12 @@
     "public/branding/bbtv-startup.svg",
     "output/public-repo-assets/pi-h3-star-ring.gif",
     "output/public-repo-assets/pi-h3-star-ring.mp4",
-    "output/public-repo-assets/voice-cloning-canvas.png"
+    "output/public-repo-assets/voice-cloning-canvas.png",
+    "skills/bbtv-canvas-mcp/SKILL.md",
+    "skills/bbtv-canvas-mcp/references/mcp-operations.md",
+    "skills/bbtv-canvas-mcp/references/image.md",
+    "skills/bbtv-canvas-mcp/references/video.md",
+    "skills/bbtv-canvas-mcp/references/models.md"
   ],
   "outputAllowlist": [
     "README.md",
@@ -219,7 +224,13 @@
     "docs/assets/voice-cloning-canvas.png",
     "release-notes/0.2.4.md",
     "release-notes/0.2.5.md",
-    "release-notes/0.2.6.md"
+    "release-notes/0.2.6.md",
+    "release-notes/0.2.7.md",
+    "skills/bbtv-canvas-mcp/SKILL.md",
+    "skills/bbtv-canvas-mcp/references/mcp-operations.md",
+    "skills/bbtv-canvas-mcp/references/image.md",
+    "skills/bbtv-canvas-mcp/references/video.md",
+    "skills/bbtv-canvas-mcp/references/models.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -236,7 +247,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.6",
+  "generatedFromVersion": "0.2.7",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -515,8 +526,8 @@
     },
     {
       "path": "docs/BBTV-MCP操作说明.md",
-      "bytes": 17125,
-      "sha256": "bb9ba849bf54dc7e4b1c2397fd5f2618bef179ebdd4e0aaf48b4d048ea6c1b63"
+      "bytes": 20381,
+      "sha256": "6b8e5e8c7f8d2b6fc1de804c8905a01aa1a624086dc7f47e8076aac07b85d6e1"
     },
     {
       "path": "docs/BBTV剪辑-开源来源与源码.md",
@@ -671,7 +682,7 @@
     {
       "path": "README.md",
       "bytes": 39265,
-      "sha256": "aa811d1181d07ffe5cd3ec98da7f81e3a1938eead6b7520147df760994bd3265"
+      "sha256": "63dd70815e86c931c483e4f1a7b31aba76f9fdfcd5f30a36846121fa7c9b0dc4"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -860,8 +871,38 @@
     },
     {
       "path": "release-notes/0.2.6.md",
-      "bytes": 3979,
-      "sha256": "8826dbd1191e8ec0ad4a12e3bc765803e0f234585ec1c01cd622b57124c90cae"
+      "bytes": 4533,
+      "sha256": "3acc1bfb6e5b236f449a4e1ca0d9555ad89634024a54df73cb6fa3c908b67b03"
+    },
+    {
+      "path": "release-notes/0.2.7.md",
+      "bytes": 3227,
+      "sha256": "9b6fef238aa1da4ba3895bce8d06663ebe07ed2798065982898f68eb4680d21c"
+    },
+    {
+      "path": "skills/bbtv-canvas-mcp/references/image.md",
+      "bytes": 18955,
+      "sha256": "c5de7dae4bf358e39b7f40ec0ee390bad18645ea466511f44dfd0b62de1310b7"
+    },
+    {
+      "path": "skills/bbtv-canvas-mcp/references/mcp-operations.md",
+      "bytes": 29081,
+      "sha256": "e61ea165728285da3df8151e941ef8101c8501c038551a0ac0e734a9391b1549"
+    },
+    {
+      "path": "skills/bbtv-canvas-mcp/references/models.md",
+      "bytes": 6649,
+      "sha256": "e3df4cf23900e41684a832a8e09f0021ce861181e458884755b38c23834fa7b9"
+    },
+    {
+      "path": "skills/bbtv-canvas-mcp/references/video.md",
+      "bytes": 26240,
+      "sha256": "328160b6fc5e4634a2be66d41de038f6a962c1ed6180e0351095e54a31c95735"
+    },
+    {
+      "path": "skills/bbtv-canvas-mcp/SKILL.md",
+      "bytes": 9594,
+      "sha256": "416a8d13e959168acced17764b1ed5969bfaf5198dd04746c021177d1254ce6d"
     }
   ],
   "auditResult": {

@@ -81,6 +81,41 @@ node scripts/bbtv-canvas-mcp.cjs --base-url http://127.0.0.1:<设置中的实际
 
 本地测试 Skill ZIP 与安装包内 `skill/` 的文件指纹应一致；公开下载入口只有发布后才会更新，已下载的旧 Skill 需要重新导入新版。
 
+### Skill 0.0.5 开发版的任务手册
+
+本节面向尚未公开发布的开发版。先按 `tools/list` 和 `bbtv_live_actions` 回执判断当前客户端的能力。技能包提供操作指引，新增动作需要支持它们的 BBTV。旧客户端缺少动作时在可见的「模型与引擎」中检查资源。
+
+| 要完成的任务 | 随包手册 | 关键回读 |
+| --- | --- | --- |
+| 生图、参考图编辑、多角度、全景、图层与放大 | [图片操作](../skills/bbtv-canvas-mcp/references/image.md) | 核对原图、入边顺序、机位与成图尺寸。打开面板或生成草稿后先查队列 |
+| H3、Tela、视频参考与视频工具 | [视频操作](../skills/bbtv-canvas-mcp/references/video.md) | 复核实际模型与配方、参考素材、时长、音轨及结果节点 |
+| 查缺项、选择来源、下载与跟踪 | [模型操作](../skills/bbtv-canvas-mcp/references/models.md) | 核对资源包编号、所需字节、下载状态与引擎实际能力 |
+
+### 检查与下载本地资源
+
+在可见窗口开始控制后，先调用 `bbtv_live_actions`，确认 `canvas` 中的三个动作可用。以下代码块使用 `tools/call` 的参数格式。每次替换真实窗口和资源包编号。示例仅搜索、检查与预览。
+
+1. 用 `model.list` 搜索已上架的资源。可按 `query`、`group` 和从 1 开始的整数 `page` 筛选。每页最多 12 项，按 `hasMore` 继续。保留结果中的 `bundleId`，生成时另从 `models` 读取真实模型 ID。
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"clientId":"window-id","requestId":"lookup-01","actionId":"model.list","params":{"query":"Z-Image","group":"image","page":1}}}
+```
+
+2. 用 `model.status` 查看缺项 `missing`、未知项 `unknown`、预计下载量 `pendingBytes`、可选来源 `sources` 和已有任务 `job`。有任务在排队、运行或暂停时优先跟踪原任务。
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"clientId":"window-id","requestId":"check-02","actionId":"model.status","params":{"bundleId":"bundle-id"}}}
+```
+
+3. 用 `model.download` 先预览。来源按本次可用值选择 `auto`、`modelscope` 或 `huggingface`。遇到 `requiresReview`，请用户在模型设置查看许可。若 `started:false`，检查 `reason` 或 `needsConfirmation`，不要报告已下载。
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"clientId":"window-id","requestId":"preview-03","actionId":"model.download","params":{"bundleId":"bundle-id","sourcePreference":"auto","confirm":false}}}
+```
+
+4. 用户已明确要求下载对应资源包时，用新的 `requestId` 和 `confirm:true` 提交。仅在该包为 Tela 配方且用户同时要求安装并启用时传 `prepareTela:true`。不可传自定义地址、安装路径、许可或覆盖选项。
+5. 返回 `started:true` 后取 `job.jobId`。再次调用 `model.status`，在 `params` 里同时提供原 `bundleId` 和实际 `jobId`。超时或回执不明确时先仅按包查状态，避免重复提交。任务报错时先核对下载任务详情。文件大小匹配后通过 `bbtv_live_batch` 的 `models` 检查引擎、可用模型与任务模式。已要求启用 Tela 的任务还需检查 `telaReady`。
+
 ### 检查 Skill 更新
 
 支持版本检查的客户端可在 `initialize.params._meta` 写入 `"bbtv/skillVersion"`，从 `result._meta["bbtv/skill"]` 获取结果。不提供该元数据时，可以发现并调用 `bbtv_skill_update_status`，参数 `installedVersion` 取 Skill 包内的实际版本。软件连接无需网络，只有已知本机 Skill 版本的检查会访问官网。
