@@ -64,6 +64,20 @@ node scripts/bbtv-canvas-mcp.cjs --base-url http://127.0.0.1:<设置中的实际
 - `save`、`read`、`ui_snapshot`、`ui`：保存、检查画布或操作其他可见功能。
 - `discover_actions`、`invoke_action`：在批次中发现和调用界面能力，参数与上述两个专用工具一致。
 
+### 建模软件、相机与渲染
+
+在 0.2.8 本地验证版，BBTV DCC 0.1.1 为桌面画布提供三维建模能力。先 `bbtv_live_control` 开始控制，再通过 `bbtv_live_actions` 检查动作目录。以下动作由 `bbtv_live_invoke` 单次发送，必须有新的 `requestId`，不允许批量执行。
+
+| actionId | 参数和回执 |
+| --- | --- |
+| `dcc.status` | 空对象。检查 `bridgeVersion`、各软件版本和插件状态、在线实例、场景名和能力。 |
+| `dcc.connect` | `host` 可为 `auto`、`max`、`blender`、`maya`、`rhino` 或 `autocad`。优先用户现用实例，多个目标按场景名和 PID 指定 `instanceId`，无运行实例时按常用配置启动。未安装或需重启插件时按本机提示处理。 |
+| `dcc.invoke` | 传 `instanceId`、`tool`、`args`。插件支持的操作以当前 `capabilities` 为准。建模时可加 `exportModel:true` 导出刚创建的选区，收到 `modelNodeId` 和 `previews[].nodeId` 后分开读取确认。 |
+
+支持 `scene.compose` 的 3ds Max 和 Blender 可以按部件布置材质、纹理、相机和点光源。默认同一视角出材质、白模两张图。纹理只接受同目录用户指定的 PNG 或 JPEG 文件名。只建桌子或椅子时，创建或选择对应部件。用 `scene.save` 保存可编辑的 .max 或 .blend 副本，用 `model.export` 导出模型。两项都要传 `args.selected`，值为 true 表示仅处理选区。用户明确要求整场景时才传 false。单张照片无法确定的背面和实物尺寸需要补图或测量。详细参数与调用示例见技能包 `references/mcp-operations.md` 的「建模与渲染」。
+
+外部连接使用与桌面相同的建模权益检查和本机授权，不继承助手会话临时权限。执行中断后先核实已建部件，避免重复创建或导出。完成后用 `bbtv_live_control` 结束控制。
+
 ### 0.2 模板与任务操作
 
 先读取 `tools/list`、`bbtv_live_status` 与 `bbtv_live_actions`。0.2 返回实际软件版本和功能版本 2；旧版缺少模板动作时停止该调用，或使用其已发现的原界面入口。只更新 Skill 不会升级旧软件。

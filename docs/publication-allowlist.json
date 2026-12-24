@@ -230,7 +230,8 @@
     "skills/bbtv-canvas-mcp/references/mcp-operations.md",
     "skills/bbtv-canvas-mcp/references/image.md",
     "skills/bbtv-canvas-mcp/references/video.md",
-    "skills/bbtv-canvas-mcp/references/models.md"
+    "skills/bbtv-canvas-mcp/references/models.md",
+    "release-notes/0.2.8.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -247,7 +248,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.7",
+  "generatedFromVersion": "0.2.8",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -526,8 +527,8 @@
     },
     {
       "path": "docs/BBTV-MCP操作说明.md",
-      "bytes": 20381,
-      "sha256": "6b8e5e8c7f8d2b6fc1de804c8905a01aa1a624086dc7f47e8076aac07b85d6e1"
+      "bytes": 22287,
+      "sha256": "d88587e012daaf3cb3bada0153ee1c2b05456323321d7bb4f194bddb3d85b57b"
     },
     {
       "path": "docs/BBTV剪辑-开源来源与源码.md",
@@ -682,7 +683,7 @@
     {
       "path": "README.md",
       "bytes": 39265,
-      "sha256": "63dd70815e86c931c483e4f1a7b31aba76f9fdfcd5f30a36846121fa7c9b0dc4"
+      "sha256": "81d10d1b0a140d98b78d8493512810863382bce099f65fbc8a2dc1b002c19814"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -880,14 +881,19 @@
       "sha256": "9b6fef238aa1da4ba3895bce8d06663ebe07ed2798065982898f68eb4680d21c"
     },
     {
+      "path": "release-notes/0.2.8.md",
+      "bytes": 454,
+      "sha256": "99ecbaada155732eca9da0196f42d1ddad23520791d88bdb038c25e9d285f1a2"
+    },
+    {
       "path": "skills/bbtv-canvas-mcp/references/image.md",
       "bytes": 18955,
       "sha256": "c5de7dae4bf358e39b7f40ec0ee390bad18645ea466511f44dfd0b62de1310b7"
     },
     {
       "path": "skills/bbtv-canvas-mcp/references/mcp-operations.md",
-      "bytes": 29081,
-      "sha256": "e61ea165728285da3df8151e941ef8101c8501c038551a0ac0e734a9391b1549"
+      "bytes": 34118,
+      "sha256": "a264b4f1a82aadd0bf2dc1713a0d3328ab85ef782827003f1381e5a7a4301736"
     },
     {
       "path": "skills/bbtv-canvas-mcp/references/models.md",
@@ -901,8 +907,8 @@
     },
     {
       "path": "skills/bbtv-canvas-mcp/SKILL.md",
-      "bytes": 9594,
-      "sha256": "416a8d13e959168acced17764b1ed5969bfaf5198dd04746c021177d1254ce6d"
+      "bytes": 9915,
+      "sha256": "db147748593c046ed7fbea20ea67cc3b06fd6688121dbaf93cc39b65c027f70d"
     }
   ],
   "auditResult": {

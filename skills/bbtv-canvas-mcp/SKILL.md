@@ -1,6 +1,6 @@
 ---
 name: bbtv-canvas-mcp
-description: 通过 MCP 操作 BBTV 画布。用户需要在 BBTV 创建或调整节点、处理图片、多角度、全景、图层、生成视频、设置 H3 或 Tela、配音、下载模型及 LoRA、操作模板或追踪队列时使用。适用于连接真实窗口、编辑素材及复用画布流程。
+description: 通过 MCP 操作 BBTV 画布。用户需要在 BBTV 创建或调整节点、处理图片、多角度、全景、图层、连接 3ds Max 或 Blender 等软件建模、创建相机和灯光、渲染材质和白模、生成视频、设置 H3 或 Tela、配音、下载模型及 LoRA、操作模板或追踪队列时使用。适用于连接真实窗口、编辑素材及复用画布流程。
 ---
 
 # BBTV MCP 创作
@@ -17,6 +17,7 @@ Skill 版本为 `0.0.5`。先用 `tools/list` 和 `bbtv_live_actions` 识别当�
 | 首尾帧、多参考、动作、音色、重拍或接续 | [视频指南](references/video.md) | 区分输入素材与用户想保留的内容，再选模型和参考顺序 |
 | 用 Tela、改时长和帧数、处理已有视频 | [Tela 和视频小控件](references/video.md#4-minimax-h3--tela) | 核对配方、模型和运行环境，再按该模型计算时长 |
 | 找模型、缺权重、下载或查询进度 | [模型准备](references/models.md) | 先查 `model.list`、`model.status`，按用户要求下载所选项 |
+| 按图建模、贴图、灯光、相机、材质图和白模图 | [建模与渲染](references/mcp-operations.md#建模与渲染) | 查看参考图和现用场景，按用户指定实例或自动连接，核对宿主能力 |
 | 导入素材、模板、队列、取消、保存与定位 | [操作参考](references/mcp-operations.md) | 先查状态，按需复用已完成步骤 |
 
 示例中的 `name` 是工具名，`arguments` 是传给该工具的参数。若客户端已经选好工具，只提交 `arguments` 内的对象。每个示例中的窗口、节点、连接、文件和请求编号都要替换成当前值。没有返回所需字段时先查状态，避免把示例当成实际结果。

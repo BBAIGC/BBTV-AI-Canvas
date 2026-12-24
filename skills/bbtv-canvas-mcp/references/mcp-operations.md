@@ -275,3 +275,29 @@ Krea2风格与双采用实际目录中的模型。`loras` 控制首轮，`image_
 人物连续素材检查同一五官、年龄、发型、服装及未要求修改的内容。视频需核对原片、身份、动作、对白与音轨引用；重编码不是新生成，未观察或审听的嘴型和音轨一致性不能标通过。用户要求录屏时可使用软件的演示速度，保留真实控制者名称，不通过额外快捷键隐藏控制。
 
 任何外部发布、分享上传、群消息或删除其他项目仍需对应用户授权；连接、安装技能和普通创作均不自动授予这些权限。
+## 建模与渲染
+
+BBTV 0.2.8 本地验证工作树增加了桌面建模动作，BBTV DCC 桥接版本 0.1.1。用 dcc.status 回读 bridgeVersion，并核对在线实例的同名字段。旧版插件可能不提供版本号。先从 `bbtv_live_actions` 检查 `dcc.status`、`dcc.connect`、`dcc.invoke` 是否可用。需要建模权益、与当前设备兼容的插件，以及用户授予的本机操作权限。外部 MCP 不继承其他会话的完全权限。先用用户指定的画布窗口开始控制。建模每一步单独使用 `bbtv_live_invoke`，每次换一个新的 `requestId`。
+
+1. 用户只让检查时只调用 `dcc.status`。按图建模先用 `bbtv_live_image` 看清参考图，核对部件连接、比例和透视。把单张图无法确定的背面和尺寸标为估算，不承诺像素级一致。
+2. 指定宿主时只连接该宿主。优先复用用户正在工作的场景，只有一个匹配实例时传它的 `instanceId`。出现多个实例时按场景名和 PID 请用户指定。未指定软件时 `host` 用 `auto`。没有在线场景时交给 BBTV 识别已装插件、已运行进程及常用桌面快捷方式。保留正常用户配置，不创建隔离版或强选最高版本。若提示插件升级需重启，请用户先保存，不能擅自关闭。
+3. 核对 `dcc.connect` 返回的 `instance.capabilities`。需要看场景才用 `scene.info`、`scene.objects`、`selection.get`，参数 `{}`。可用 `selection.set` 的 `ids` 选定已读回对象，或 `view.frame` 的 `selected:true` 定位选区。
+4. 优先用 `scene.compose` 创建相机、灯光、各部件和材质。根据图片选择水平视角、机位、明暗和构图。用户要求导回或完成模型时传 `exportModel:true`，只导出刚创建的部件。若只需建模不导回，省略此字段。只对既有场景做导出则用 `model.export`，必须指明 `args.selected`，仅用户明确要求导出整个原场景时可用 `false`。
+5. 需要可编辑工程时，对已确认的选区单独调用 scene.save，传 args.selected 为 true。仅用户明确要求整个原场景时设为 false。3ds Max 返回 .max，Blender 返回 .blend。保存副本和导出互相独立。只需桌或椅时创建该对象的部件，或从 scene.objects 回执选择该对象的真实 ID 后另存，不能把整个场景当成单件。
+6. 回执的 `modelNodeId` 用 `bbtv_live_read` 核实模型。分别用 `bbtv_live_image` 查看 `previews[].nodeId` 并与原图对照。检查 `warnings`、材质图、白模图、建模软件、实际输出和仍需调整的地方。预览失败或中途取消时检查现有场景和画布，避免重复建模。
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"requestId":"status-1","actionId":"dcc.status","params":{}}}
+```
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"requestId":"connect-1","actionId":"dcc.connect","params":{"host":"auto"}}}
+```
+
+```json
+{"name":"bbtv_live_invoke","arguments":{"requestId":"scene-1","actionId":"dcc.invoke","params":{"instanceId":"替换为返回的实例ID","tool":"scene.compose","exportModel":true,"args":{"name":"圆桌","parts":[{"kind":"cylinder","name":"桌面","position":[0,0,73],"size":[90,90,4],"color":"#C58E56","material":"wood","roughness":0.4},{"kind":"cylinder","name":"立柱","position":[0,0,37],"size":[10,10,68],"material":"metal","metallic":0.9},{"kind":"cylinder","name":"底座","position":[0,0,1.5],"size":[50,50,3],"material":"metal"}],"camera":{"position":[150,-220,155],"target":[0,0,42],"fov":38},"lights":[{"position":[-110,-140,210],"color":"#FFEBCC","intensity":1.25}],"preview":"both","width":960,"height":720}}}}
+```
+
+- `scene.build` 支持 `name` 和 `parts`，各部件包含唯一名称、`kind`、中心位置 `position` 和正尺寸 `size`。可选 `rotation` 为 XYZ 角度，`color` 为 #RRGGBB，`material` 为 wood、metal、fabric、plastic、glass 或 stone。基础形状为 box、sphere、cylinder，球和柱的 X 为直径，柱的 Z 为高。仅发布该基础能力的实例不传相机和贴图。
+- 支持 `scene.compose` 的 3ds Max 与 Blender 还可用 cone、plane、torus、mesh。圆环的 Z 管径须小于 X 外径的一半。mesh 传 3 至 512 个局部 XYZ 顶点 `vertices` 和 1 至 1024 个零基三角面 `faces`，各顶点都需使用，三角面不可重复或退化。box 可带 bevel 倒角半径，上限为最短边一半。mesh 可用 smooth 布尔值控制平滑。Z 轴向上，预览宽高 256 至 1920，水平视角 10 至 120 度。可选最多 8 个点光源，强度 0.01 至 20。默认 `both` 同时渲染 `material` 和 `clay`。
+- `metallic`、`roughness` 的范围为 0 至 1。`texture` 仅使用用户明确提供的、已保存场景同一目录的普通 PNG 或 JPEG 文件名，例如 `oak.png`。不能把参考照片或颜色冒充贴图，不传路径和 URL。每批最多 100 个部件、12 张贴图，完整场景参数不超过 60000 个 UTF-8 字节。别发脚本、凭据或会话编号。
