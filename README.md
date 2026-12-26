@@ -5,7 +5,7 @@
 
 # BBTV 无限画布 · Windows 本地 AI 图片、视频与声音创作
 
-<a href="https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest"><img height="32" alt="版本 v0.2.8" src="https://img.shields.io/badge/版本-v0.2.8-2563eb?style=for-the-badge"></a>
+<a href="https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest"><img height="32" alt="版本 v0.2.9" src="https://img.shields.io/badge/版本-v0.2.9-2563eb?style=for-the-badge"></a>
 <a href="https://bbtv.ainivox.cn"><img height="32" alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4?style=for-the-badge"></a>
 <a href="#开始使用下载与安装"><img height="32" alt="本地永久免费" src="https://img.shields.io/badge/本地功能-永久免费-16a34a?style=for-the-badge"></a>
 <a href="#开始使用下载与安装"><img height="32" alt="无需购买 API" src="https://img.shields.io/badge/API-无需购买-0891b2?style=for-the-badge"></a>
@@ -23,12 +23,12 @@
 <a href="https://huggingface.co/numz/SeedVR2_comfyUI"><img height="32" alt="SeedVR2" src="https://img.shields.io/badge/SeedVR2-放大-278a6a?style=for-the-badge"></a>
 <a href="https://huggingface.co/Qwen"><img height="32" alt="Qwen 视觉" src="https://img.shields.io/badge/Qwen-视觉反推-615ced?style=for-the-badge"></a>
 
-[使用说明](#从参考素材到完整创作) · [下载安装](#开始使用下载与安装) · [模型下载](MODELS.md) · [智能体部署](#让智能体协助部署) · [版本清单](release-notes/0.2.8.md) · [Agent 控制](#agent-control)
+[使用说明](#从参考素材到完整创作) · [下载安装](#开始使用下载与安装) · [模型下载](MODELS.md) · [智能体部署](#让智能体协助部署) · [版本清单](release-notes/0.2.9.md) · [Agent 控制](#agent-control)
 
 </div>
 
 <!-- BBTV_MCP_ANNOUNCEMENT_START -->
-**v0.2.8 · 2026年12月25日发布**，已接入 MCP，可让智能体直接操作画布。[查看 Agent 控制与接入方式](#agent-control)。
+**v0.2.9 · 2026年12月26日发布**，已接入 MCP，可让智能体直接操作画布。[查看 Agent 控制与接入方式](#agent-control)。
 <!-- BBTV_MCP_ANNOUNCEMENT_END -->
 
 <!-- BBTV_BRAND_START -->
@@ -48,11 +48,9 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 [打开同步 MP4 播放](docs/assets/tela-swap-pair.mp4) · 模板作者 [@池鱼](https://bbtv.ainivox.cn/community/chiyu.html) · [模板作者与开发文档](https://bbtv.ainivox.cn/docs/templates/#template-contact)
 
 模板库搜索「动作迁移 · TELA 版」，点击「使用模板」，替换动作视频与角色参考图。模板使用 Tela H3 的动作和镜头迁移流程，支持保留原视频的动作节奏、角色参考图的外观、人物替换、原声选项、潜空间放大和连续二采。输出会保留原视频比例，清晰度可按 480p、720p 或 1080p 选择。示例素材不会写入新结果节点。
-
 ## 个人中心 · 查看创作记录
 
-
-打开「设置 → 个人中心」，在「全部」「本地」「云端」之间切换，查看每天的创作热力图、常用模型和请求记录。下图是「全部」视图，使用模拟数据演示，截图来自 0.2.9 预览版。
+打开「设置 → 个人中心」，在「全部」「本地」「云端」之间切换，查看每天的创作热力图、常用模型和请求记录。下图是「全部」视图，使用模拟数据演示。
 
 [![个人中心的全部视图，展示创作热力图、模型使用和请求记录，数据为模拟示例](docs/assets/profile-029.webp)](docs/assets/profile-029.webp?raw=true)
 
@@ -94,7 +92,7 @@ BBTV 0.2.4 内测版 3 实机截图 · [声音克隆与音色库使用说明](ht
 3. **连接本地引擎。** 在设置中选择引擎目录，并参考 [MODELS.md](MODELS.md) 核对所选模型的编码器、VAE 和其他依赖。
 4. **开始第一次创作。** 新建项目，导入参考图片，选择模型，输入要求并生成。
 
-[v0.2.8 更新内容](release-notes/0.2.8.md)
+[v0.2.9 更新内容](release-notes/0.2.9.md)
 
 
 
@@ -459,4 +457,5 @@ GitHub 从 **0.1.53** 起保留最近 **8 个稳定版本**的安装包及其校
 BBTV剪辑向所有用户免费开放，永不收费。我们会在原作基础上持续优化、更新功能，后续版本同样免费。
 
 BBTV剪辑 0.2.6 基于 [Concat](https://github.com/jub0t/Concat) 完整原生源码开发，原作者为 Jareer Abdullah 与 Concat 贡献者，遵循 AGPL-3.0-or-later。[下载本版完整对应源码 ZIP](https://bbtv.ainivox.cn/editor/source/BBTV-Editor-0.2.6-source.zip?build=20261121-final)，或查看[来源、许可与构建材料说明](docs/BBTV剪辑-开源来源与源码.md)。保留原版权与第三方归属，其他独立组件遵循各自许可。
+
 

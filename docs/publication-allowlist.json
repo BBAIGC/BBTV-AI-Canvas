@@ -101,7 +101,10 @@
     "docs/assets/tela-swap-motion.webp",
     "docs/assets/tela-swap-motion.mp4",
     "docs/assets/tela-swap-result.webp",
-    "docs/assets/tela-swap-result.mp4"
+    "docs/assets/tela-swap-result.mp4",
+    "docs/assets/tela-swap-pair.mp4",
+    "docs/assets/tela-swap-sync.webp",
+    "release-notes/0.2.9.md"
   ],
   "outputAllowlist": [
     "README.md",
@@ -241,7 +244,10 @@
     "docs/assets/tela-swap-motion.webp",
     "docs/assets/tela-swap-motion.mp4",
     "docs/assets/tela-swap-result.webp",
-    "docs/assets/tela-swap-result.mp4"
+    "docs/assets/tela-swap-result.mp4",
+    "docs/assets/tela-swap-pair.mp4",
+    "docs/assets/tela-swap-sync.webp",
+    "release-notes/0.2.9.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -250,7 +256,7 @@
     "unapproved user project media",
     "internal task logs"
   ],
-  "screenshotPolicy": "The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures. Motion transfer uses two silent example videos. The personal statistics screenshot is labeled as simulated data from a preview build.",
+  "screenshotPolicy": "The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures. Motion transfer uses two silent example videos. The personal statistics screenshot is labeled as simulated data from a preview build. BBTV 0.2.9 adds a synchronized motion-transfer MP4, its poster and a real settings capture with labeled demonstration data.",
   "sanitizedInventoryFields": [
     "relative model paths",
     "sizes",
@@ -258,7 +264,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.8",
+  "generatedFromVersion": "0.2.9",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -282,8 +288,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 41070,
-      "sha256": "3b572a69c319fa3626291d1a813c0e9bae54b28a7914ae6b43c7941dae5f86d7"
+      "bytes": 41142,
+      "sha256": "b7d8b217c0513654c85f964e69d3948cf52390249beb163cc82fa96edb0e94a4"
     },
     {
       "path": "docs/BBTV-MCP操作说明.md",
@@ -552,8 +558,8 @@
     },
     {
       "path": "docs/assets/profile-029.webp",
-      "bytes": 72288,
-      "sha256": "efb1be619a4563ec71663c425ef681da36f5e69740ae7d318cbf06b6d1c40c4f"
+      "bytes": 83898,
+      "sha256": "299d2e587b3c5863b38b4660050ead576ec6148e6e585434f04e21525cac98a6"
     },
     {
       "path": "docs/assets/prompt-upscale-compare.png",
@@ -576,6 +582,11 @@
       "sha256": "cb9e0efc01088205db1d0a03c03029cd0beeab591172c1a98b40074fb22af901"
     },
     {
+      "path": "docs/assets/tela-swap-pair.mp4",
+      "bytes": 6216765,
+      "sha256": "f498d01dd0aa1ac7443590ee6a93569802a85f77d9cdac9f35f8ec5641a5ec44"
+    },
+    {
       "path": "docs/assets/tela-swap-result.mp4",
       "bytes": 2026461,
       "sha256": "3cd026341bafd12e47dd6fe8c3b8d3fec5f3c3f48de621a708b32e878c587c0c"
@@ -584,6 +595,11 @@
       "path": "docs/assets/tela-swap-result.webp",
       "bytes": 80994,
       "sha256": "1550106360255cb666920008ec82e97ccf703e2c193dad4fc25804acdef5e0c1"
+    },
+    {
+      "path": "docs/assets/tela-swap-sync.webp",
+      "bytes": 35204,
+      "sha256": "c9696d24688d602b1d4126fad6eece017154a1316b057e256dad54eb94341545"
     },
     {
       "path": "docs/assets/video-generation-speed.png",
@@ -919,6 +935,11 @@
       "path": "release-notes/0.2.8.md",
       "bytes": 454,
       "sha256": "99ecbaada155732eca9da0196f42d1ddad23520791d88bdb038c25e9d285f1a2"
+    },
+    {
+      "path": "release-notes/0.2.9.md",
+      "bytes": 1630,
+      "sha256": "ee20c79451cbd750ae3d9f90e4e1741d824d0ee43915bfc438668bc6a6cca5c6"
     },
     {
       "path": "skills/bbtv-canvas-mcp/SKILL.md",
