@@ -41,18 +41,18 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 
 ## 从白模到成片 · 动作迁移
 
-白模侧身站定，转向镜头，画面随之切到仰视。换上角色参考图后，红衣角色在木构厅堂里演绎同一段动作。点图播放两段静音视频，对照转身节奏和镜头变化。
+白模动作与 Tela H3 成片在页面内直接播放，两个视频保持同一组对照比例。可分别点击播放，也可同时开始播放对照转身节奏和镜头变化。
 
 <table align="center">
 <tr><th>白模动作</th><th>Tela H3 成片</th></tr>
 <tr>
-<td align="center"><a href="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-motion.mp4"><img src="docs/assets/tela-swap-motion.webp" width="314" alt="播放白模动作视频"></a></td>
-<td align="center"><a href="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-result.mp4"><img src="docs/assets/tela-swap-result.webp" width="300" alt="播放红衣角色动作迁移成片"></a></td>
+<td width="50%" align="center"><video controls muted playsinline preload="metadata" poster="docs/assets/tela-swap-motion.webp" width="100%"><source src="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-motion.mp4" type="video/mp4"></video></td>
+<td width="50%" align="center"><video controls muted playsinline preload="metadata" poster="docs/assets/tela-swap-result.webp" width="100%"><source src="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-result.mp4" type="video/mp4"></video></td>
 </tr>
-<tr><td align="center"><a href="docs/assets/tela-swap-motion.mp4">白模原片</a> · 720 × 1252</td><td align="center"><a href="docs/assets/tela-swap-result.mp4">迁移成片</a> · 704 × 1280</td></tr>
+<tr><td align="center">白模原片 · 720 × 1252</td><td align="center">迁移成片 · 704 × 1280</td></tr>
 </table>
 
-模板由 [@池鱼](https://bbtv.ainivox.cn/docs/templates/#template-contact) 提供。在「模板库」搜索「动作迁移 · TELA 版」，点「使用模板」，换入自己的动作视频和角色参考图即可试做。[查看动作迁移参数](https://bbtv.ainivox.cn/docs/video-replacement/#tela-swap-028)
+模板由 [@池鱼](https://bbtv.ainivox.cn/docs/templates/#template-contact) 提供。未来更新模板库时，作者说明和模板参数入口沿用该链接，方便从展示页跳转到作者说明与开发文档。动作迁移使用步骤见[动作迁移参数](https://bbtv.ainivox.cn/docs/video-replacement/#tela-swap-028)。
 
 ## 个人中心 · 查看创作记录
 
