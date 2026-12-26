@@ -41,20 +41,16 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 
 ## 从白模到成片 · 动作迁移
 
-白模动作与 Tela H3 成片在页面内直接播放，两个视频保持同一组对照比例。可分别点击播放，也可同时开始播放对照转身节奏和镜头变化。
+页面直接播放同步并排视频，两侧保持相同高度和比例，共用一个播放进度条。白模动作与 Tela H3 成片对照转身节奏、镜头变化和角色替换结果。
 
-<table align="center">
-<tr><th>白模动作</th><th>Tela H3 成片</th></tr>
-<tr>
-<td width="50%" align="center"><video controls muted playsinline preload="metadata" poster="docs/assets/tela-swap-motion.webp" width="100%"><source src="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-motion.mp4" type="video/mp4"></video></td>
-<td width="50%" align="center"><video controls muted playsinline preload="metadata" poster="docs/assets/tela-swap-result.webp" width="100%"><source src="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-result.mp4" type="video/mp4"></video></td>
-</tr>
-<tr><td align="center">白模原片 · 720 × 1252</td><td align="center">迁移成片 · 704 × 1280</td></tr>
-</table>
+[![白模动作与 Tela H3 成片同步对照](docs/assets/tela-swap-sync.webp)](docs/assets/tela-swap-pair.mp4)
 
-模板由 [@池鱼](https://bbtv.ainivox.cn/docs/templates/#template-contact) 提供。未来更新模板库时，作者说明和模板参数入口沿用该链接，方便从展示页跳转到作者说明与开发文档。动作迁移使用步骤见[动作迁移参数](https://bbtv.ainivox.cn/docs/video-replacement/#tela-swap-028)。
+[打开同步 MP4 播放](docs/assets/tela-swap-pair.mp4) · 模板作者 [@池鱼](https://bbtv.ainivox.cn/community/chiyu.html) · [模板作者与开发文档](https://bbtv.ainivox.cn/docs/templates/#template-contact)
+
+模板库搜索「动作迁移 · TELA 版」，点击「使用模板」，替换动作视频与角色参考图。模板使用 Tela H3 的动作和镜头迁移流程，支持保留原视频的动作节奏、角色参考图的外观、人物替换、原声选项、潜空间放大和连续二采。输出会保留原视频比例，清晰度可按 480p、720p 或 1080p 选择。示例素材不会写入新结果节点。
 
 ## 个人中心 · 查看创作记录
+
 
 打开「设置 → 个人中心」，在「全部」「本地」「云端」之间切换，查看每天的创作热力图、常用模型和请求记录。下图是「全部」视图，使用模拟数据演示，截图来自 0.2.9 预览版。
 
@@ -463,3 +459,4 @@ GitHub 从 **0.1.53** 起保留最近 **8 个稳定版本**的安装包及其校
 BBTV剪辑向所有用户免费开放，永不收费。我们会在原作基础上持续优化、更新功能，后续版本同样免费。
 
 BBTV剪辑 0.2.6 基于 [Concat](https://github.com/jub0t/Concat) 完整原生源码开发，原作者为 Jareer Abdullah 与 Concat 贡献者，遵循 AGPL-3.0-or-later。[下载本版完整对应源码 ZIP](https://bbtv.ainivox.cn/editor/source/BBTV-Editor-0.2.6-source.zip?build=20261121-final)，或查看[来源、许可与构建材料说明](docs/BBTV剪辑-开源来源与源码.md)。保留原版权与第三方归属，其他独立组件遵循各自许可。
+
