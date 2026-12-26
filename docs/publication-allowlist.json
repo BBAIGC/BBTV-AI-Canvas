@@ -96,7 +96,12 @@
     "skills/bbtv-canvas-mcp/references/mcp-operations.md",
     "skills/bbtv-canvas-mcp/references/image.md",
     "skills/bbtv-canvas-mcp/references/video.md",
-    "skills/bbtv-canvas-mcp/references/models.md"
+    "skills/bbtv-canvas-mcp/references/models.md",
+    "docs/assets/profile-029.webp",
+    "docs/assets/tela-swap-motion.webp",
+    "docs/assets/tela-swap-motion.mp4",
+    "docs/assets/tela-swap-result.webp",
+    "docs/assets/tela-swap-result.mp4"
   ],
   "outputAllowlist": [
     "README.md",
@@ -231,7 +236,12 @@
     "skills/bbtv-canvas-mcp/references/image.md",
     "skills/bbtv-canvas-mcp/references/video.md",
     "skills/bbtv-canvas-mcp/references/models.md",
-    "release-notes/0.2.8.md"
+    "release-notes/0.2.8.md",
+    "docs/assets/profile-029.webp",
+    "docs/assets/tela-swap-motion.webp",
+    "docs/assets/tela-swap-motion.mp4",
+    "docs/assets/tela-swap-result.webp",
+    "docs/assets/tela-swap-result.mp4"
   ],
   "prohibitedContent": [
     "program source",
@@ -240,7 +250,7 @@
     "unapproved user project media",
     "internal task logs"
   ],
-  "screenshotPolicy": "The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures.",
+  "screenshotPolicy": "The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures. Motion transfer uses two silent example videos. The personal statistics screenshot is labeled as simulated data from a preview build.",
   "sanitizedInventoryFields": [
     "relative model paths",
     "sizes",
@@ -256,9 +266,44 @@
       "sha256": "97c682b76719a5dc90a6fffad51059c05c36359a67cd61319e0dc5a8048ab316"
     },
     {
-      "path": "docs/模型安装说明.txt",
-      "bytes": 3203,
-      "sha256": "b274c83afb33784556e409a8c2feed6bd32af001544cb030800569dbf14fb4e4"
+      "path": "LICENSES/open-canvas-MIT.txt",
+      "bytes": 1084,
+      "sha256": "fcf1e5d82614b635703aa199d76fc3ec8d30eddc28f13e6eb4ff6fcf83c2f01f"
+    },
+    {
+      "path": "MODELS.md",
+      "bytes": 15192,
+      "sha256": "0050e96132b50ef57dd6bb848cba8f68e6ac56972e0c3bc6565083ee6ed4d2e6"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1084,
+      "sha256": "2616b4ae64b8edc937cc235c9797b373219e2adf65db49da04e55ae8e0478f00"
+    },
+    {
+      "path": "README.md",
+      "bytes": 41070,
+      "sha256": "3b572a69c319fa3626291d1a813c0e9bae54b28a7914ae6b43c7941dae5f86d7"
+    },
+    {
+      "path": "docs/BBTV-MCP操作说明.md",
+      "bytes": 22287,
+      "sha256": "d88587e012daaf3cb3bada0153ee1c2b05456323321d7bb4f194bddb3d85b57b"
+    },
+    {
+      "path": "docs/BBTV剪辑-开源来源与源码.md",
+      "bytes": 2559,
+      "sha256": "90ff890b7cbe748c55413740ad3adb40844b088ebb9b3c459e4f47f9f62fe1e0"
+    },
+    {
+      "path": "docs/H3图片与视频示例.md",
+      "bytes": 4798,
+      "sha256": "a24b5c4fde9439d55a0a6a68ad7e3672aab4f926a9ff998466129c267d8045c1"
+    },
+    {
+      "path": "docs/Krea2采样与风格对照.md",
+      "bytes": 7035,
+      "sha256": "b10ca152bd8bf40a30ec736e643333661a0656119ca7aeb90103514cc7640a06"
     },
     {
       "path": "docs/assets/about-updates.png",
@@ -506,6 +551,11 @@
       "sha256": "fadee2311305700e0fe1fdac13b0ff9a053db79438c197d679a4eceb671ebae3"
     },
     {
+      "path": "docs/assets/profile-029.webp",
+      "bytes": 72288,
+      "sha256": "efb1be619a4563ec71663c425ef681da36f5e69740ae7d318cbf06b6d1c40c4f"
+    },
+    {
       "path": "docs/assets/prompt-upscale-compare.png",
       "bytes": 1348362,
       "sha256": "8f2f3dac15d52d13233b90592236c8267c28ac5e19032b8736f51fc3434a4679"
@@ -514,6 +564,26 @@
       "path": "docs/assets/story-to-video.png",
       "bytes": 1147813,
       "sha256": "2da8dacd495fef597893a9aab93217f7b0a0c09de8187b93c56b8a366ac26176"
+    },
+    {
+      "path": "docs/assets/tela-swap-motion.mp4",
+      "bytes": 965266,
+      "sha256": "154dd68b65e471f36206848f3f362e62e365ea10e2da5742187ff67db3c1c400"
+    },
+    {
+      "path": "docs/assets/tela-swap-motion.webp",
+      "bytes": 31094,
+      "sha256": "cb9e0efc01088205db1d0a03c03029cd0beeab591172c1a98b40074fb22af901"
+    },
+    {
+      "path": "docs/assets/tela-swap-result.mp4",
+      "bytes": 2026461,
+      "sha256": "3cd026341bafd12e47dd6fe8c3b8d3fec5f3c3f48de621a708b32e878c587c0c"
+    },
+    {
+      "path": "docs/assets/tela-swap-result.webp",
+      "bytes": 80994,
+      "sha256": "1550106360255cb666920008ec82e97ccf703e2c193dad4fc25804acdef5e0c1"
     },
     {
       "path": "docs/assets/video-generation-speed.png",
@@ -526,24 +596,9 @@
       "sha256": "c0a39f5961ce8c62e64aaa8a895a500ef3d2bc6539884a5975e2093c87279657"
     },
     {
-      "path": "docs/BBTV-MCP操作说明.md",
-      "bytes": 22287,
-      "sha256": "d88587e012daaf3cb3bada0153ee1c2b05456323321d7bb4f194bddb3d85b57b"
-    },
-    {
-      "path": "docs/BBTV剪辑-开源来源与源码.md",
-      "bytes": 2559,
-      "sha256": "90ff890b7cbe748c55413740ad3adb40844b088ebb9b3c459e4f47f9f62fe1e0"
-    },
-    {
       "path": "docs/distribution-resources.json",
       "bytes": 41278,
       "sha256": "ce84a4d25b04e7014e6898b3abf11465dd9dfffabff61d95fb321dbe3d83cbad"
-    },
-    {
-      "path": "docs/H3图片与视频示例.md",
-      "bytes": 4798,
-      "sha256": "a24b5c4fde9439d55a0a6a68ad7e3672aab4f926a9ff998466129c267d8045c1"
     },
     {
       "path": "docs/images/krea2/silver-dual-4k-preview.jpg",
@@ -576,11 +631,6 @@
       "sha256": "ebe1337e35b890e4ad86545a4672ea4b251a4b72eff04e7acc9a27cca58fa3b7"
     },
     {
-      "path": "docs/Krea2采样与风格对照.md",
-      "bytes": 7035,
-      "sha256": "b10ca152bd8bf40a30ec736e643333661a0656119ca7aeb90103514cc7640a06"
-    },
-    {
       "path": "docs/licenses/Character-Swap-H3-LICENSE.txt",
       "bytes": 17604,
       "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
@@ -606,11 +656,6 @@
       "sha256": "ec5aa54eef312195c4494873a37158b19b0d523e25cec570189e6aa86289cf42"
     },
     {
-      "path": "docs/licenses/facexlib-LICENSE.txt",
-      "bytes": 1068,
-      "sha256": "db131d6ba4392941108e6adea4216475221b30accd1f59c20f69de619fd39fd8"
-    },
-    {
       "path": "docs/licenses/GFPGAN-LICENSE.txt",
       "bytes": 22990,
       "sha256": "b916d19bf894eb43409866adf17c9f71cbb17aefd9cd105117c4a32598ef6a46"
@@ -619,16 +664,6 @@
       "path": "docs/licenses/MiniMax-H3-Community-LICENSE.txt",
       "bytes": 17604,
       "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
-    },
-    {
-      "path": "docs/licenses/pika-license-fixed.txt",
-      "bytes": 17604,
-      "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
-    },
-    {
-      "path": "docs/licenses/pika-notice-fixed.txt",
-      "bytes": 397,
-      "sha256": "8fc52805a4f8d034f853b5ed494574e37f292def5cdd326d22547afa2658527b"
     },
     {
       "path": "docs/licenses/Qwen21-Multiple-Angles-LICENSE.txt",
@@ -651,6 +686,21 @@
       "sha256": "0ec3668d3274bcf29e8a29e9576d5a2cd96fc78d3c5bec4387355a796e5d9088"
     },
     {
+      "path": "docs/licenses/facexlib-LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "db131d6ba4392941108e6adea4216475221b30accd1f59c20f69de619fd39fd8"
+    },
+    {
+      "path": "docs/licenses/pika-license-fixed.txt",
+      "bytes": 17604,
+      "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44"
+    },
+    {
+      "path": "docs/licenses/pika-notice-fixed.txt",
+      "bytes": 397,
+      "sha256": "8fc52805a4f8d034f853b5ed494574e37f292def5cdd326d22547afa2658527b"
+    },
+    {
       "path": "docs/model-distribution-inventory.json",
       "bytes": 183983,
       "sha256": "116854d976f0cba9648a3c762daed7374c72986e11dc8da255864bc509df045e"
@@ -666,24 +716,9 @@
       "sha256": "7baee77b36e0fb5d717ef1cf9c5e6d158f2e939248225546fda03cd6911a5137"
     },
     {
-      "path": "LICENSES/open-canvas-MIT.txt",
-      "bytes": 1084,
-      "sha256": "fcf1e5d82614b635703aa199d76fc3ec8d30eddc28f13e6eb4ff6fcf83c2f01f"
-    },
-    {
-      "path": "MODELS.md",
-      "bytes": 15192,
-      "sha256": "0050e96132b50ef57dd6bb848cba8f68e6ac56972e0c3bc6565083ee6ed4d2e6"
-    },
-    {
-      "path": "NOTICE.md",
-      "bytes": 1084,
-      "sha256": "2616b4ae64b8edc937cc235c9797b373219e2adf65db49da04e55ae8e0478f00"
-    },
-    {
-      "path": "README.md",
-      "bytes": 39265,
-      "sha256": "81d10d1b0a140d98b78d8493512810863382bce099f65fbc8a2dc1b002c19814"
+      "path": "docs/模型安装说明.txt",
+      "bytes": 3203,
+      "sha256": "b274c83afb33784556e409a8c2feed6bd32af001544cb030800569dbf14fb4e4"
     },
     {
       "path": "release-notes/0.1.12.md",
@@ -886,6 +921,11 @@
       "sha256": "99ecbaada155732eca9da0196f42d1ddad23520791d88bdb038c25e9d285f1a2"
     },
     {
+      "path": "skills/bbtv-canvas-mcp/SKILL.md",
+      "bytes": 9915,
+      "sha256": "db147748593c046ed7fbea20ea67cc3b06fd6688121dbaf93cc39b65c027f70d"
+    },
+    {
       "path": "skills/bbtv-canvas-mcp/references/image.md",
       "bytes": 18955,
       "sha256": "c5de7dae4bf358e39b7f40ec0ee390bad18645ea466511f44dfd0b62de1310b7"
@@ -904,11 +944,6 @@
       "path": "skills/bbtv-canvas-mcp/references/video.md",
       "bytes": 26240,
       "sha256": "328160b6fc5e4634a2be66d41de038f6a962c1ed6180e0351095e54a31c95735"
-    },
-    {
-      "path": "skills/bbtv-canvas-mcp/SKILL.md",
-      "bytes": 9915,
-      "sha256": "db147748593c046ed7fbea20ea67cc3b06fd6688121dbaf93cc39b65c027f70d"
     }
   ],
   "auditResult": {

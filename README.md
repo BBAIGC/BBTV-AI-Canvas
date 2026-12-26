@@ -39,6 +39,27 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 
 ![MiniMax H3 视频生成：画布中的生成耗时与实际画面](docs/assets/video-generation-speed.png)
 
+## 从白模到成片 · 动作迁移
+
+白模侧身站定，转向镜头，画面随之切到仰视。换上角色参考图后，红衣角色在木构厅堂里演绎同一段动作。点图播放两段静音视频，对照转身节奏和镜头变化。
+
+<table align="center">
+<tr><th>白模动作</th><th>Tela H3 成片</th></tr>
+<tr>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-motion.mp4"><img src="docs/assets/tela-swap-motion.webp" width="314" alt="播放白模动作视频"></a></td>
+<td align="center"><a href="https://cdn.jsdelivr.net/gh/BBAIGC/BBTV-AI-Canvas@main/docs/assets/tela-swap-result.mp4"><img src="docs/assets/tela-swap-result.webp" width="300" alt="播放红衣角色动作迁移成片"></a></td>
+</tr>
+<tr><td align="center"><a href="docs/assets/tela-swap-motion.mp4">白模原片</a> · 720 × 1252</td><td align="center"><a href="docs/assets/tela-swap-result.mp4">迁移成片</a> · 704 × 1280</td></tr>
+</table>
+
+模板由 [@池鱼](https://bbtv.ainivox.cn/docs/templates/#template-contact) 提供。在「模板库」搜索「动作迁移 · TELA 版」，点「使用模板」，换入自己的动作视频和角色参考图即可试做。[查看动作迁移参数](https://bbtv.ainivox.cn/docs/video-replacement/#tela-swap-028)
+
+## 个人中心 · 查看创作记录
+
+打开「设置 → 个人中心」，在「全部」「本地」「云端」之间切换，查看每天的创作热力图、常用模型和请求记录。下图是「全部」视图，使用模拟数据演示，截图来自 0.2.9 预览版。
+
+[![个人中心的全部视图，展示创作热力图、模型使用和请求记录，数据为模拟示例](docs/assets/profile-029.webp)](docs/assets/profile-029.webp?raw=true)
+
 <!-- BBTV_KREA2_FEATURE_START -->
 ## Krea2 风格与连续双采
 
