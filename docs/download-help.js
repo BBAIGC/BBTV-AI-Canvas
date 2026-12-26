@@ -4,11 +4,15 @@
   const officialOrigin = 'https://bbtv.ainivox.cn';
   const metadataTimeout = 3000;
   const probeTimeout = 2500;
+  const fastSampleMs = 800;
+  const graceMs = 180;
   const sampleSize = 512 * 1024;
   const minimumPartialSample = 64 * 1024;
+  const modelRepository = 'https://modelscope.cn/models/BBAIGC/bbtv-releases/resolve/';
   let cachedRelease;
   let releaseRequest;
   let routeRequest;
+  let country;
 
   function downloadSource(raw, version) {
     if (typeof raw !== 'string' || !raw) return null;
@@ -31,15 +35,44 @@
   }
 
   function readManifest(manifest) {
-    const { version, size, sha256, urls } = manifest || {};
-    if (!/^\d+\.\d+\.\d+$/.test(version) || !Number.isSafeInteger(size) || size <= 0
-      || !/^[a-f0-9]{64}$/i.test(sha256) || !Array.isArray(urls)) return null;
+    const { version, size, sha256, urls, channel = 'release', edition = 'standard' } = manifest || {};
+    if (channel !== 'release' || edition !== 'standard'
+      || typeof version !== 'string' || !/^\d+\.\d+\.\d+$/.test(version) || !Number.isSafeInteger(size) || size <= 0
+      || typeof sha256 !== 'string' || !/^[a-f0-9]{64}$/i.test(sha256) || !Array.isArray(urls)) return null;
     const sources = [];
     for (const raw of urls) {
       const source = downloadSource(raw, version);
       if (source && !sources.some(item => item.id === source.id)) sources.push(source);
     }
-    return sources.some(source => source.id === 'official') ? { size, sources } : null;
+    const official = sources.find(source => source.id === 'official')?.url;
+    return official ? { version, size, sha256: sha256.toLowerCase(), official, sources } : null;
+  }
+
+  function embeddedJson(id) {
+    const script = typeof document !== 'undefined' && document.getElementById(id);
+    if (script?.type !== 'application/json') return null;
+    try { return JSON.parse(script.textContent); } catch { return null; }
+  }
+
+  function pageRelease() {
+    const page = embeddedJson('bbtv-release');
+    const installer = page?.installer;
+    if (!installer) return null;
+    return readManifest({ ...page, size: installer.bytes, sha256: installer.sha256, urls: [installer.url] });
+  }
+
+  function sameBuild(release, page) {
+    return release && page && release.official === page.official && release.version === page.version
+      && release.size === page.size && release.sha256 === page.sha256;
+  }
+
+  async function publishedMirror(page) {
+    const record = await readJson(modelRepository + 'master/latest.json');
+    const filename = 'downloads/BBTV-Setup-' + page.version + '.exe';
+    if (record?.version !== page.version || record.bytes !== page.size || record.sha256 !== page.sha256
+      || record.installer !== filename || typeof record.installerRevision !== 'string'
+      || !/^[a-f0-9]{40}$/.test(record.installerRevision)) return null;
+    return { ...page, urls: [page.official, modelRepository + record.installerRevision + '/' + filename] };
   }
 
   async function readJson(path) {
@@ -54,28 +87,55 @@
   function loadRoute() {
     if (!routeRequest) {
       routeRequest = readJson('/docs/download-route.json')
+        .then(route => {
+          if (/^[A-Z]{2}$/.test(route?.country)) country = route.country;
+          return route;
+        })
         .finally(() => { routeRequest = undefined; });
     }
     return routeRequest;
   }
 
-  function loadRelease() {
-    if (cachedRelease && cachedRelease.until > Date.now()) return Promise.resolve(cachedRelease.release);
-    if (!releaseRequest) {
+  function loadRelease(fallbackUrl) {
+    const linked = fallbackSource(fallbackUrl)?.url;
+    const embedded = pageRelease();
+    const page = !fallbackUrl || linked === embedded?.official ? embedded : null;
+    const inline = readManifest(embeddedJson('bbtv-installer-manifest'));
+    if (sameBuild(inline, page) && inline.sources.length > 1) {
+      const code = document.getElementById('bbtv-installer-manifest').dataset?.country;
+      if (/^[A-Z]{2}$/.test(code)) country = code;
+      return Promise.resolve(inline);
+    }
+    const key = page ? [page.official, page.size, page.sha256].join('|') : fallbackUrl || '';
+    if (cachedRelease?.key === key && cachedRelease.until > Date.now()) return Promise.resolve(cachedRelease.release);
+    if (releaseRequest?.key !== key) {
       const required = manifest => {
         const release = readManifest(manifest);
-        if (!release) throw new Error('Installer manifest unavailable');
+        if (!release || (page && !sameBuild(release, page))
+          || (embedded && linked && linked !== release.official)) {
+          throw new Error('Installer manifest unavailable');
+        }
         return release;
       };
-      releaseRequest = Promise.any([
+      const primary = Promise.any([
         loadRoute().then(route => required(route?.release)),
         readJson('/releases/latest.json').then(required),
-      ]).catch(() => null).then(release => {
-        if (release) cachedRelease = { release, until: Date.now() + 60_000 };
+      ]);
+      // Older pages have the installer fingerprint but no mirror list. Give
+      // same-origin metadata a head start before consulting the independent host.
+      const requests = [primary];
+      if (page) {
+        const delay = new Promise(resolve => setTimeout(resolve, 350));
+        requests.push(Promise.race([primary.catch(() => null), delay])
+          .then(result => result || publishedMirror(page).then(required)));
+      }
+      const promise = Promise.any(requests).catch(() => null).then(release => {
+        if (release) cachedRelease = { key, release, until: Date.now() + 60_000 };
         return release;
-      }).finally(() => { releaseRequest = undefined; });
+      }).finally(() => { if (releaseRequest?.promise === promise) releaseRequest = undefined; });
+      releaseRequest = { key, promise };
     }
-    return releaseRequest;
+    return releaseRequest.promise;
   }
 
   function fallbackSource(raw) {
@@ -85,12 +145,12 @@
   }
 
   async function mirrors({ fallbackUrl } = {}) {
-    const release = await loadRelease();
+    const release = await loadRelease(fallbackUrl);
     const fallback = fallbackSource(fallbackUrl);
     return release?.sources.map(source => ({ ...source })) || (fallback ? [fallback] : []);
   }
 
-  async function probe(url, size, signal) {
+  async function probe(url, size, signal, deadline) {
     const length = Math.min(size, sampleSize);
     const started = performance.now();
     let response, reader, received = 0;
@@ -119,7 +179,7 @@
       if (received !== length) return 0;
     } catch {
       // A deadline can still leave enough real installer bytes for a throughput measurement.
-      if (!signal.aborted || received < minimumPartialSample) return 0;
+      if (!deadline.aborted || received < minimumPartialSample) return 0;
     } finally {
       if (reader) void reader.cancel().catch(() => {});
       else if (response?.body) void response.body.cancel().catch(() => {});
@@ -128,16 +188,34 @@
   }
 
   async function select({ fallbackUrl } = {}) {
-    const country = loadRoute();
-    const release = await loadRelease();
+    const pending = loadRelease(fallbackUrl);
+    if (!country) void loadRoute();
+    const release = await pending;
     if (!release) return fallbackSource(fallbackUrl)?.url || '';
 
-    const signal = AbortSignal.timeout(probeTimeout);
-    const measurements = Promise.all(release.sources.map(async source => ({
-      ...source, rate: await probe(source.url, release.size, signal),
-    })));
-    const [route, results] = await Promise.all([country, measurements]);
-    const china = route?.country === 'CN';
+    const deadline = AbortSignal.timeout(probeTimeout);
+    const controller = new AbortController();
+    const stop = () => controller.abort();
+    deadline.addEventListener('abort', stop, { once: true });
+    let timer, finish;
+    const enough = new Promise(resolve => { finish = resolve; });
+    const results = [];
+    try {
+      const measurements = Promise.all(release.sources.map(async source => {
+        const rate = await probe(source.url, release.size, controller.signal, deadline);
+        if (controller.signal.aborted && !deadline.aborted) return;
+        results.push({ ...source, rate });
+        // Only a complete, quick sample can cut short the other probes. Allow
+        // close finishes so a comparable regional mirror can still win.
+        if (!timer && rate >= sampleSize / fastSampleMs) timer = setTimeout(finish, graceMs);
+      }));
+      await Promise.race([measurements, enough]);
+    } finally {
+      stop();
+      clearTimeout(timer);
+      deadline.removeEventListener('abort', stop);
+    }
+    const china = country === 'CN' || (!country && typeof navigator !== 'undefined' && /^zh-CN$/i.test(navigator.language));
     const preference = china ? ['modelscope', 'official', 'github'] : ['official', 'modelscope', 'github'];
     results.sort((a, b) => b.rate - a.rate || preference.indexOf(a.id) - preference.indexOf(b.id));
     const fastest = results[0];

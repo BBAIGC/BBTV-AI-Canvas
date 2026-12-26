@@ -1,12 +1,12 @@
 # BBTV 開発者ドキュメント
 
-- [Windows 版 BBTV の正式版をインストールする](https://bbtv.ainivox.cn/ja/docs/install-windows/) BBTV 0.2.5 をダウンロードし、最初のキャンバスを開くまでの手順です。初回起動時にクラウド API を選ぶか、セットアップに沿ってローカルの推論エンジンとモデルを準備します。
-- [最初のローカルモデルを準備する](https://bbtv.ainivox.cn/ja/docs/prepare-local-model/) BBTV 0.2.2 に付属する構成ガイドを使用してローカル推論エンジンを準備し、モデル リストに従ってテキストから画像ファイルへのセットを完成させます。
+- [Windows 版 BBTV の正式版をインストールする](https://bbtv.ainivox.cn/ja/docs/install-windows/) 从下载 BBTV 0.2.5 到打开第一张画布。第一次启动时可以选云端 API，也可以按引导准备本地引擎和模型。
+- [最初のローカルモデルを準備する](https://bbtv.ainivox.cn/ja/docs/prepare-local-model/) 用 BBTV 0.2.2 自带的配置引导准备本地推理引擎，再按模型清单补齐一套文生图文件。
 - [既存の ComfyUI モデルを共用する](https://bbtv.ainivox.cn/ja/docs/share-comfyui/) ComfyUI モデルのセットがすでにある場合は、BBTV にこれらのファイルを直接読み取らせることができます。すでに開始されている ComfyUI サービスに生成タスクをオフロードすることもできます。
-- [正式版、エンジン、モデルをダウンロードする](https://bbtv.ainivox.cn/ja/docs/downloads/) 初めてインストールする場合は、まず Windows デスクトップアプリをダウンロードします。クラウドで生成する場合は API 接続を追加してください。自分の GPU を使う場合は、推論エンジンと最初のタスクに必要なモデルもダウンロードします。
-- [BBTV の公式リソース配布先](https://bbtv.ainivox.cn/ja/docs/resource-platforms/) BBTV は BBAIGC アカウントでデスクトップ正式版を GitHub に公開し、推論エンジン、モデル、テンプレート素材を ModelScope で配布しています。一部のモデルは Hugging Face にある各提供元のリポジトリからもダウンロードできます。
-- [正式版と独立したベータ版を見分ける](https://bbtv.ainivox.cn/ja/docs/internal-edition/) 公式サイトの現在の正式版は BBTV 0.2.2 です。両方をインストールしている場合は、Windows のショートカットとアプリ内のバージョン番号で見分けます。以下では独立したベータ版 0.2.3 の第 14 ビルドを例に説明します。
-- [ベータテスターの交流](https://bbtv.ainivox.cn/ja/docs/settings-community/) QQ でコードをスキャンすると BBTV のベータテスターグループに参加できます。グループ番号をコピーして QQ で検索することもできます。
+- [下载正式版、引擎与模型](https://bbtv.ainivox.cn/ja/docs/downloads/) 第一次安装，先下载 Windows 桌面程序。准备用云端 API 创作，可以直接去添加接口；准备用本机显卡，再下载推理引擎和第一项创作任务需要的模型。
+- [BBTV の公式リソース配布先](https://bbtv.ainivox.cn/ja/docs/resource-platforms/) BBTV 以 BBAIGC 的名义在 GitHub 发布桌面正式版，在魔搭社区提供推理引擎、模型和模板资源。部分模型还可以从 Hugging Face 上的模型发布者仓库下载。
+- [正式版と独立したベータ版を見分ける](https://bbtv.ainivox.cn/ja/docs/internal-edition/) 両方をインストールしている場合は、Windows のショートカットとアプリ内のバージョン番号で見分けます。以下では独立したベータ版 0.2.3 の第 14 ビルドを例に説明します。
+- [ベータテスターの交流](https://bbtv.ainivox.cn/ja/docs/settings-community/) BBTV 0.2.9 の「設定 → ベータ版コミュニティ」で交流先を選び、QR コードを読み取るか、招待リンクを開くか、グループ番号をコピーします。
 - [BBTV に BBAPI 接続を追加する](https://bbtv.ainivox.cn/ja/docs/bbapi-desktop-setup/) 0.2.2 デスクトップ バージョンでは、接続はアドレス、キー、および目的のセットを保持します。デスクトップからサービス プロバイダーのページを開いてキーを取得し、戻って構成を完了できます。
 - [BBAPI にログインまたは新規登録する](https://bbtv.ainivox.cn/ja/docs/bbapi-register/) BBTV から BBAPI に初めてアクセスする場合は、まずブラウザで BBAPI アカウントにログインします。すでにアカウントをお持ちの場合は、直接キー管理に入ることができます。
 - [BBTV 固有の API キーを作成する](https://bbtv.ainivox.cn/ja/docs/bbapi-create-key/) BBTV 接続に別の名前を付け、メーカーとグループを選択して、キーの量と有効期間を設定します。
@@ -17,13 +17,14 @@
 - [テキスト・画像理解モデルを設定する](https://bbtv.ainivox.cn/ja/docs/bbapi-language-models/) テキスト モデルを使用してストーリーボードを作成し、プロンプトの単語を磨きます。アシスタントがマテリアルの内容を説明できるようにするには、モデルが画像入力をサポートする必要もあります。
 - [キャンバスアシスタントでモデルを選び、メッセージを送る](https://bbtv.ainivox.cn/ja/docs/bbapi-assistant/) アシスタント入力ボックスには、クリエイティブ要件を書き込んだり、@ を介してキャンバス マテリアルを参照したりできます。このページでは、クラウドモデルの選択から応答の確認までを説明します。
 - [画像ノードで生成・編集用のクラウドモデルを選ぶ](https://bbtv.ainivox.cn/ja/docs/bbapi-cloud-image/) 画像ノードの下のモデルを選択します。テキストから画像への変換には単語プロンプトのみが必要で、既存の画像を編集する場合は、元の画像を参照領域に送信する必要があります。
-- [動画ノードでローカルモデルとクラウドモデルを切り替える](https://bbtv.ainivox.cn/ja/docs/cloud-video-models/) BBTV 0.2.6 でローカルまたはクラウドモデルを選択し、ショットに合わせて長さ、比率、参照素材を設定します。
+- [動画ノードでローカルモデルとクラウドモデルを切り替える](https://bbtv.ainivox.cn/ja/docs/cloud-video-models/) ローカルまたはクラウドの動画モデルを選び、シーンに合わせて長さ、縦横比、参照素材を設定します。
 - [キャンバス、アートボード、ノード](https://bbtv.ainivox.cn/ja/docs/canvas/) BBTV 0.2.2 ジョブのアートボードをキャンバス プロジェクトとして保存します。画像、ビデオ、テキストはそれぞれ 1 つのノードを占有することができ、入力は接続を通じて次のステップに送信できます。
 - [プロジェクトを作成し、保存してコピーを作成する](https://bbtv.ainivox.cn/ja/docs/canvas-project-management/) 設計タスク用に独立したキャンバスを作成し、最初のドラフトと改訂されたドラフトを 2 つのプロジェクトに保存します。次のエントリは正式バージョン 0.2.2 に適用されます。
 - [生成ノードに参照画像を接続する](https://bbtv.ainivox.cn/ja/docs/canvas-connect-references/) 参照イメージのアイデンティティは、接続線と入力フィールドによって決まります。建築レンダリングとデュアルイメージのポーズ移行を例に挙げると、まずどのイメージが接続されているかを確認してから実行します。
 - [ノードをグループ化して流れを整える](https://bbtv.ainivox.cn/ja/docs/canvas-group-layout/) 参照、プロンプトワード、および一連の出力が分散されている場合、関連するノードをグループ化して、キャンバス全体を水平または垂直のワークフローに編成できます。
-- [キャンバスのツールバーとテンプレート](https://bbtv.ainivox.cn/ja/docs/canvas-toolbar/) 0.2.3 のキャンバスでは、プロジェクト、表示、制作の操作が分かれています。アイコンにポインターを合わせると名前と現在のショートカットが表示されます。
+- [キャンバスのツールバーとテンプレート](https://bbtv.ainivox.cn/ja/docs/canvas-toolbar/) キャンバスのツールバーでプロジェクトや素材を管理します。アイコンにポインターを合わせると、名前と現在のショートカットが表示されます。
 - [ノードの複数選択と一括操作](https://bbtv.ainivox.cn/ja/docs/canvas-selection-actions/) 選択ツールで最初のノードをクリックし、Shift を押しながら他のノードを追加します。空白から範囲をドラッグしても選べます。選択範囲の上に出る個数を確認して、素材に合う操作を選びます。
+- [3D モデルの読み込み、ウォークスルー、分解表示](https://bbtv.ainivox.cn/ja/docs/canvas-model-viewer/) BBTV 0.2.8 正式版が対象です。読み込み、ウォークスルー、分解表示には有効なメンバーシップが必要です。キャンバスに保存済みのモデルは引き続き回転、拡大・縮小、全画面表示ができます。
 - [3Dディレクターで構図・絵コンテ・動画を作る](https://bbtv.ainivox.cn/ja/docs/canvas-director/) 立ち位置とカメラの角度を決めるときは、下部の制作ツールまたは左上のプロジェクトツールのカメラアイコンで3Dディレクターを開きます。3Dで構図を試し、絵コンテ画像やタイムライン動画をキャンバスへ戻せます。
 - [キャンバスで声をクローンして台詞を作る](https://bbtv.ainivox.cn/ja/docs/voice-cloning/) キャンバスに音声クローン機能がある場合は、この手順を使用できます。キャンバスで音声サンプルを録音またはアップロードし、新しい台本からナレーションを生成して、声をローカルの音声ライブラリに保存できます。
 - [画像ノードと生成パラメータ](https://bbtv.ainivox.cn/ja/docs/image-nodes/) カフェのポートレートから開始して、その隣に色の変更結果が生成され、比較のためにブランチが保持されます。 0.2.2 では次のボタンが利用可能で、パラメータは選択したモデルによって異なります。
@@ -45,7 +46,7 @@
 - [顔のディテールを修復する](https://bbtv.ainivox.cn/ja/docs/image-face-restore/) インストールされた顔検出および修復モデルを使用して、元の画像の顔を処理します。まず顔のある写真を選択し、修復の強さを調整します。
 - [画像から重畳された透かしを削除します](https://bbtv.ainivox.cn/ja/docs/image-remove-watermark/) 独自のマテリアルでクリーンアップする必要がある透かしカテゴリを選択し、画像編集をサポートするモデルを使用して、遮られた領域を塗りつぶします。
 - [グリッドを個別の画像に分割する](https://bbtv.ainivox.cn/ja/docs/image-grid-split/) パズルに行、列、分割線を設定し、必要なマス目を取り出します。 BBTV は選択したグリッドをキャンバス上に配置します。
-- [ローカルとクラウドのレイヤー分離](https://bbtv.ainivox.cn/ja/docs/image-layer-separation/) 画像を選んで「レイヤー分離」を開きます。ローカルでは選択範囲から対象を抽出し、クラウドでは Nano Banana 3 で画像全体を分けます。
+- [層分離の手動選択と自動検出](https://bbtv.ainivox.cn/ja/docs/image-layer-separation/) 元画像を選び、画像ツールバーの「層分離」をクリックします。特定の対象を切り出す場合は「手動で範囲選択」、画像全体を分割する場合は「自動検出」を選びます。
 - [画像の回転と鏡像化](https://bbtv.ainivox.cn/ja/docs/image-rotate/) 画像ツールバーの右端にある回転ボタンをクリックして、保存する前に角度とミラー効果をプレビューします。
 - [ノード内のイメージをダウンロードする](https://bbtv.ainivox.cn/ja/docs/image-download/) 納品が必要な完成画像を選択し、画像ツールバーの右側にあるダウンロード ボタンからファイルを保存します。
 - [画像を拡大して細部を確認する](https://bbtv.ainivox.cn/ja/docs/image-preview/) エクスポートするかどうかを決定する前に、独立した大きな画像プレビューで現在のノードの画面と解像度を確認してください。
@@ -107,26 +108,28 @@
 - [動画の続きを生成する](https://bbtv.ainivox.cn/ja/docs/video-continue/) ローカル ビデオ モデルを準備するには、明確な終わりを持つクリップを選択します。
 - [絵コンテのショットを撮り直す](https://bbtv.ainivox.cn/ja/docs/video-remake-shots/) 変更する必要があるセグメントを選択します。ローカルビデオモデルが利用可能である必要があります。サブジェクト参照を含むキーフレーム ルートには、画像編集モデルも必要です。
 - [連続した長尺動画を生成する](https://bbtv.ainivox.cn/ja/docs/video-continuum/) ローカルの MiniMax H3 連続長時間ビデオ機能とサポート リソースの準備ができたら、開始点として既存のビデオを選択します。
-- [動画の被写体を置き換える](https://bbtv.ainivox.cn/ja/docs/video-replacement/) 元のビデオを使用してショットとアクションを提供し、参照画像を使用して新しい主題を指定します。 BBTV 0.2.2 デスクトップで利用できます。
+- [動作転送と被写体の置換](https://bbtv.ainivox.cn/ja/docs/video-replacement/) BBTV 0.2.8 正式版向けです。元動画の動作やカメラワークに、参照画像の被写体の外見を組み合わせます。
 - [動画のフレーム補間](https://bbtv.ainivox.cn/ja/docs/video-interpolation/) BBTV 0.2.2 のネイティブ フレーム補間ツールを使用して、既存のビデオのフレーム レートを上げます。たとえば、24 フレーム/秒のショットを 48 フレーム/秒に処理すると、トラバース中の動きの連続性を確認しやすくなります。
+- [動画のモザイク補正と追跡モザイク](https://bbtv.ainivox.cn/ja/docs/video-mosaic-restore/) BBTV 0.2.8 テスト版 6 では自動検出・修復と部分補正でローカル LTX 2.5 再描画が標準でオンになります。部分モザイクは CPU で動作し、モデルは不要です。
 - [音声ライブラリで試聴・読み上げ](https://bbtv.ainivox.cn/ja/docs/voice-library-presets/) この手順は現在の開発版向けです。公開されている正式版は 0.2.2 です。開発版では阿里雲のプリセット 12 種を試聴し、自分の台本を読み上げられます。
 - [テンプレートライブラリと実写の作例](https://bbtv.ainivox.cn/ja/docs/templates/) BBTV に付属のテンプレート エントリから完全なケースをキャンバスに配置します。最初に元の入力と既存の結果を確認してから、独自のマテリアルを置き換えます。
 - [テンプレート素材パックをダウンロードして読み込む](https://bbtv.ainivox.cn/ja/docs/template-pack-install/) テンプレート スクリプト、サンプル アセット、およびローカル モデルは、さまざまな目的を果たします。まずマテリアル パッケージをデスクトップにインポートし、次にターゲット テンプレートのプロンプトに従ってモデル サポート リソースを完成させます。
 - [テンプレート内の参照資料を置き換えて例を保持します](https://bbtv.ainivox.cn/ja/docs/template-replace-references/) テンプレートを使用して独自のバージョンを初めて作成する場合は、元の参照関係が失われないように、サンプルと改訂されたドラフトを 2 つのキャンバス プロジェクトに保存できます。
 - [内部ベータ版 5 テンプレート「Star Ring Breakout」](https://bbtv.ainivox.cn/ja/docs/template-star-ring/) 「Pi-H3 2 Steps・Star Ring Breakout」は、0.2.3 内部ベータ版 5 に含まれています。 公式サイト 0.2.2 正式版ユーザーは、このページで同じサンプルを再生できます。
-- [キャンバス・一般](https://bbtv.ainivox.cn/ja/docs/settings-general/) BBTV 0.2.3 の「設定 → キャンバス → 一般」で、表示言語、入力欄の位置、素材フォルダー、カードの配置を変更できます。
-- [キャンバス · 生成](https://bbtv.ainivox.cn/ja/docs/settings-generation/) BBTV 0.2.3 の「設定 → キャンバス → 生成」で、新規ノードのパラメーター、完了通知、画像の書き出しを設定します。
-- [キャンバス・外観](https://bbtv.ainivox.cn/ja/docs/settings-appearance/) BBTV 0.2.3 の「設定 → キャンバス → 外観」でグリッド、接続線、結果のラベルを設定します。生成結果があるキャンバスで切り替えると、表示の変化を確認できます。
-- [キャンバス全体のすりガラス効果](https://bbtv.ainivox.cn/ja/docs/settings-frosted-glass/) 「設定 → キャンバス → 外観 → すりガラスのツールバー」で背景を透かすパネルを選びます。12 項目を一括または個別に切り替えられます。
-- [キャンバス・エージェント](https://bbtv.ainivox.cn/ja/docs/settings-agent/) 0.2.2の「設定→キャンバス→エージェント」は、キャンバスに入るときのアシスタントパネルを制御します。アシスタントがメッセージに応答できるようにするには、使用可能な言語モデルを構成する必要もあります。
-- [キャンバス・ショートカットキー](https://bbtv.ainivox.cn/ja/docs/settings-shortcuts/) 「設定 → キャンバス → ショートカット」で、このパソコンのキー割り当てを確認または変更できます。表は Windows の初期設定です。操作の右にあるキーをクリックして現在の割り当てを変更します。
-- [モデルとエンジン · エンジン](https://bbtv.ainivox.cn/ja/docs/settings-engine/) 「設定 → モデルとエンジン → エンジン」を開き、この作成に BBTV 管理環境、外部 ComfyUI またはクラウド API のいずれを使用するかを決定します。以下は0.2.2の設定です。
+- [マイページ](https://bbtv.ainivox.cn/ja/docs/settings-profile/) BBTV 0.2.9 で「設定 → マイページ」を開くと、このパソコンでの制作履歴が表示されます。画像はサンプルデータを使用しています。
+- [表示 · 一般](https://bbtv.ainivox.cn/ja/docs/settings-general/) BBTV 0.2.8 正式版では、キャンバス右上の「設定」から「マイページ」が開きます。2 番目の「表示」に「一般」と「外観」があります。ショートカット、モデル、API の専用ボタンでは該当ページが直接開きます。
+- [表示 · 外観](https://bbtv.ainivox.cn/ja/docs/settings-appearance/) BBTV 0.2.8 正式版では「設定 → 表示 → 外観」でグリッド、接続線、結果のラベルを調整します。生成済みの結果があるキャンバスで効果を確認してください。
+- [キャンバス全体のすりガラス効果](https://bbtv.ainivox.cn/ja/docs/settings-frosted-glass/) 「設定 → 表示 → 外観 → マステツールバー」で背景を透かすパネルを選びます。一括でも個別でも切り替えられます。
+- [生成設定](https://bbtv.ainivox.cn/ja/docs/settings-generation/) BBTV 0.2.9 の「設定 → 生成設定」では、新規ノードのパラメーター、完了通知、画像の書き出しを設定できます。
+- [キーボードショートカット](https://bbtv.ainivox.cn/ja/docs/settings-shortcuts/) BBTV 0.2.8 正式版の「設定 → キーボードショートカット」でこの端末の割り当てを確認・変更します。表は Windows の既定値です。操作の右側にあるキーをクリックすると変更できます。
+- [エージェント](https://bbtv.ainivox.cn/ja/docs/settings-agent/) BBTV 0.2.8 で「設定 → エージェント」を開き、アシスタントの表示と新しい会話の既定値を設定します。
+- [模型与引擎 · 引擎](https://bbtv.ainivox.cn/ja/docs/settings-engine/) 打开「设置 → 模型与引擎 → 引擎」，决定这次创作使用 BBTV 管理的环境、外部 ComfyUI 或云端 API。以下为 0.2.2 的设置项。
 - [ハードウェア監視とモデルのメモリ管理](https://bbtv.ainivox.cn/ja/docs/settings-model-memory/) BBTV 0.2.3 のキャンバス左側で「リソース使用状況」を開くと、PC 全体の負荷を確認できます。個々のモデルの確認、事前読み込み、解放は「モデル接続状態」から行います。
-- [モデルとエンジン · モデル](https://bbtv.ainivox.cn/ja/docs/settings-models/) 0.2.2 の「モデル」ページには、モデルで使用されるファイルが目的別にリストされています。モデルが見つからない場合は、ファイル名、カテゴリ、状態を確認し、既存のファイルをダウンロードするか再利用するかを決定してください。
-- [モデルとエンジン · インストール方法](https://bbtv.ainivox.cn/ja/docs/settings-installation/) 0.2.2 は、完全なエンジン パッケージのインポート、解凍されたエンジンの選択をサポートし、既存の ComfyUI を検出することもできます。 「設定 → モデルとエンジン → インストール方法」に移動し、手元のリソースに基づいてパスを選択します。
+- [模型与引擎 · 模型](https://bbtv.ainivox.cn/ja/docs/settings-models/) 0.2.2 の「モデル」ページには、モデルで使用されるファイルが目的別にリストされています。モデルが見つからない場合は、ファイル名、カテゴリ、状態を確認し、既存のファイルをダウンロードするか再利用するかを決定してください。
+- [模型与引擎 · 安装方式](https://bbtv.ainivox.cn/ja/docs/settings-installation/) 0.2.2 支持导入完整引擎包、选择已解压引擎，也可以检测已有的 ComfyUI。进入「设置 → 模型与引擎 → 安装方式」按手上的资源选一条路径。
 - [API 接続設定](https://bbtv.ainivox.cn/ja/docs/settings-api/) 0.2.3 ベータ15では、設定 → API 接続で一覧を開きます。鉛筆で接続を編集し、左のハンドルをドラッグして順番を変えられます。
-- [API 接続リストとクイックテスト](https://bbtv.ainivox.cn/ja/docs/settings-api-quick-test/) BBTV 0.2.3 ベータ19の API 画面を対象に、接続の応答時間の確認、接続先の編集、テスト用タスクをキャンバスに開く手順を紹介します。
-- [素材の保存先](https://bbtv.ainivox.cn/ja/docs/settings-storage/) 0.2.2 素材保管方法とローカル素材ディレクトリを 2 つの入り口に置きます。新しく生成した写真やビデオを他のディスクに保存したい場合は、キャンバスの一般設定を使用してください。
+- [API 接続リストとクイックテスト](https://bbtv.ainivox.cn/ja/docs/settings-api-quick-test/) API 一覧で応答時間を確認し、接続を編集したりテスト用タスクをキャンバスで開いたりできます。ボタンの位置はバージョンにより異なります。
+- [素材の保存先](https://bbtv.ainivox.cn/ja/docs/settings-storage/) BBTV 0.2.9 で「設定 → 素材の保存先」を開くと、実行データと制作素材の保存先を直接確認できます。
 - [前置プロンプト · 処理と最適化](https://bbtv.ainivox.cn/ja/docs/settings-prompts/) 0.2.2の「設定→デフォルトのプレフィックスプロンプトワード→処理と最適化」では、画像を編集して説明の生成、プロンプトワードの最適化、テキスト処理、画像に基づいたターゲットモデルの説明を生成できます。左側で項目を選択し、右側でそのテキストを編集します。
 - [前置プロンプト · スタイルプリセット](https://bbtv.ainivox.cn/ja/docs/settings-styles/) 0.2.2の「設定→デフォルトのプレフィックスプロンプトワード→スタイルのデフォルトプロンプトワード」でデフォルトを編集し、次回使用する際には該当の画像ツールでスタイルを選択してください。
 - [MCP 接続設定](https://bbtv.ainivox.cn/ja/docs/settings-mcp/) 0.2.2の「設定→MCP」は、開いたキャンバスをローカルエージェントが操作できるかどうかを制御します。クライアント構成には、現在のウィンドウに表示されているアドレスとアクセス トークンが必要です。
@@ -138,7 +141,7 @@
 - [モデルを手動で追加し、ノードで選択します](https://bbtv.ainivox.cn/ja/docs/api-register-model/) 正確なモデル ID はわかっているが、サービス プロバイダーから返されたカタログが不完全な場合は、現在の接続でモデル タイプを手動で登録できます。
 - [API 接続、権限、およびクォータのエラーのトラブルシューティング](https://bbtv.ainivox.cn/ja/docs/api-errors/) エラーが発生したときにノードとプロンプトを保持し、エラーが報告されたステップに基づいてモデルのプルの失敗と生成の失敗を区別します。
 - [診断レポートを送信して受付番号を確認する](https://bbtv.ainivox.cn/ja/docs/api-feedback-report/) 同じモデルをサービス プロバイダーの API で呼び出すことができます。 BBTV がエラーを報告し続ける場合、まず、このエラーに関連付けられる可能性のある番号を残します。エントリは使用するデスクトップのバージョンによって異なります。
-- [API互換性申請書に記入します。](https://bbtv.ainivox.cn/ja/docs/api-feedback-request/) 0.2.3 スタンドアロン内部ベータ 5 のクラウド障害ノード。最初に同じアップストリーム API が結果を生成できることを確認し、診断レシートから申請フォームを入力します。
+- [API互換性申請書に記入します。](https://bbtv.ainivox.cn/ja/docs/api-feedback-request/) 「設定 → API インターフェース」から互換性を申請できます。以下の即時結果表示は次のテスト版で利用できます。旧版では「自分の申請」で結果を確認してください。
 - [利用回数を制限したテストキーを安全に提出する](https://bbtv.ainivox.cn/ja/docs/api-feedback-test-key/) インターフェイスの互換性を申請する場合、サポート スタッフはアップストリーム コールを再現する必要がある場合があります。テストを完了するために最大 1 ～ 3 回呼び出すことができる、別途作成された一時キーを使用します。
 - [MCP 接続を有効にする](https://bbtv.ainivox.cn/ja/docs/mcp-connect/) BBTV でキャンバスを開き、同じパソコン上のエージェントに接続設定と操作ガイドを送ります。あとはチャットで写真の編集を頼めます。ここでは正方形のプロフィール画像を作ります。
 - [Codex を使用して BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-codex/) Codex に2枚の画像を比較してもらいます。BBTV を起動したパソコンで Codex のローカルチャットを開き、比較したい画像をキャンバスに置きます。
@@ -146,7 +149,7 @@
 - [WorkBuddy で BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-workbuddy/) このパソコンで WorkBuddy のローカルタスクを開き、「エキスパート・スキル・コネクタ → コネクタ」で BBTV を有効にします。リモートで実行するタスクからは、このパソコンのキャンバスに直接アクセスできません。
 - [豆包工作から BBTV に接続する](https://bbtv.ainivox.cn/ja/docs/mcp-doubao/) 豆包工作でこのパソコンの BBTV を操作できるタスクを開き、目的のキャンバスに接続できることを確認します。設定を渡すのは信頼済みのローカルタスクだけにし、通常のクラウドチャットには送らないでください。
 - [ローカルの stdio ブリッジでクライアントを接続する](https://bbtv.ainivox.cn/ja/docs/mcp-stdio/) クライアントの MCP 設定がローカルコマンドと引数だけに対応している場合は、BBTV 同梱の stdio ブリッジを使います。ブリッジ、タスク、キャンバスを同じパソコンで実行します。
-- [MCP を使用して最初のイメージを生成する](https://bbtv.ainivox.cn/ja/docs/mcp-first-run/) ローカル画像モデルを使用して、表示ウィンドウの読み取りから最終画像の取得まで、正方形の静物画像を作成します。 BBTV 0.2.2 で利用可能です。開始する前に、エンジン設定でローカル エンジンを起動し、テキストから画像へのモデルが準備されていることを確認してください。
+- [MCP を使用して最初のイメージを生成する](https://bbtv.ainivox.cn/ja/docs/mcp-first-run/) 以本地图片模型做一张方形静物图，从读取可见窗口到取回成图。适用于 BBTV 0.2.2。开始前先在引擎设置里启动本地引擎，确认准备好一个文生图模型。
 - [MCP 接続と生成のトラブルシューティング](https://bbtv.ainivox.cn/ja/docs/mcp-troubleshooting/) 最後に成功したステップに基づいて、BBTV 0.2.2 でクライアント接続、ウィンドウ、ノード、またはビルド タスクの問題を特定します。
 - [よくある質問](https://bbtv.ainivox.cn/ja/docs/faq/) BBTV を初めて使用する場合のコンピューターの構成、ダウンロード、既存のモデル、および起動の問題に対する回答。
 - [トラブルシューティングを行い、診断番号を提供する](https://bbtv.ainivox.cn/ja/docs/troubleshooting/) Canvas 0.2.2 正式版に適用されます。エラーが発生したノードを保持し、時刻と最後にクリックされたボタンを記録します。一度に 1 つの項目を変更すると、どの手順で問題が解決されたかがわかります。
