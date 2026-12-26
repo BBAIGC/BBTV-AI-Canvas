@@ -256,7 +256,7 @@
     "unapproved user project media",
     "internal task logs"
   ],
-  "screenshotPolicy": "The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures. Motion transfer uses two silent example videos. The personal statistics screenshot is labeled as simulated data from a preview build. BBTV 0.2.9 adds a synchronized motion-transfer MP4, its poster and a real settings capture with labeled demonstration data.",
+  "screenshotPolicy": "The two TELA views in the embedded MP4 share the original motion audio. The 2560x1440 profile capture uses labeled demonstration statistics. The eight existing author-authorized screenshots remain byte-for-byte unchanged. PRD4 explicitly adds one full original H3 Image screenshot plus the exact dog-image, dance-replacement and dialogue-reproduction examples; no diagnostic screenshots or synthetic UI captures. The personal statistics screenshot is labeled as simulated data from a preview build. BBTV 0.2.9 adds a synchronized motion-transfer MP4, its poster and a real settings capture with labeled demonstration data.",
   "sanitizedInventoryFields": [
     "relative model paths",
     "sizes",
@@ -288,8 +288,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 41142,
-      "sha256": "b7d8b217c0513654c85f964e69d3948cf52390249beb163cc82fa96edb0e94a4"
+      "bytes": 42290,
+      "sha256": "68f0657382c26df4449af7c1831a3d2b6a98bd425c1c2c00fedfb85b88bfae8c"
     },
     {
       "path": "docs/BBTV-MCP操作说明.md",
@@ -938,8 +938,8 @@
     },
     {
       "path": "release-notes/0.2.9.md",
-      "bytes": 1630,
-      "sha256": "ee20c79451cbd750ae3d9f90e4e1741d824d0ee43915bfc438668bc6a6cca5c6"
+      "bytes": 4412,
+      "sha256": "f5cbfc551e6636e60e8238a7767400aed4454942e344e6dd98338f64ad156a17"
     },
     {
       "path": "skills/bbtv-canvas-mcp/SKILL.md",
