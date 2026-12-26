@@ -41,9 +41,9 @@ BBTV AI Canvas is a free Windows local AI infinite canvas for ComfyUI image and 
 
 ## 从白模到成片 · 动作迁移
 
-左边是白模原片，右边是 Tela H3 生成的角色。播放时留意转身时肩膀和手腕的节奏、前景人物经过时的遮挡，以及镜头从平视转为仰拍时，木梁和光影如何跟着变化。
+左边是白模动作，右边是 Tela H3 生成的角色。两边共用白模原声，慢放可对照同一段动作。播放时留意转身时肩膀和手腕的节奏、前景人物经过时的遮挡，以及镜头从平视转为仰拍时，木梁和光影如何跟着变化。
 
-https://github.com/user-attachments/assets/0e9c14b1-9685-4e8c-8189-0ad662783939
+https://github.com/user-attachments/assets/5e7efffe-b781-41a0-ae8b-976c2b416763
 
 模板由 [@池鱼](https://bbtv.ainivox.cn/community/chiyu.html) 提供 · [查看生成参数](https://bbtv.ainivox.cn/docs/video-replacement/#tela-swap-028)
 
