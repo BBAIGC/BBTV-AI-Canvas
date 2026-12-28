@@ -104,7 +104,8 @@
     "docs/assets/tela-swap-result.mp4",
     "docs/assets/tela-swap-pair.mp4",
     "docs/assets/tela-swap-sync.webp",
-    "release-notes/0.2.9.md"
+    "release-notes/0.2.9.md",
+    "release-notes/0.2.91.md"
   ],
   "outputAllowlist": [
     "README.md",
@@ -247,7 +248,8 @@
     "docs/assets/tela-swap-result.mp4",
     "docs/assets/tela-swap-pair.mp4",
     "docs/assets/tela-swap-sync.webp",
-    "release-notes/0.2.9.md"
+    "release-notes/0.2.9.md",
+    "release-notes/0.2.91.md"
   ],
   "prohibitedContent": [
     "program source",
@@ -264,7 +266,7 @@
     "public sources",
     "dependency references"
   ],
-  "generatedFromVersion": "0.2.9",
+  "generatedFromVersion": "0.2.91",
   "files": [
     {
       "path": "AGENT_INSTALL.md",
@@ -288,8 +290,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 42290,
-      "sha256": "68f0657382c26df4449af7c1831a3d2b6a98bd425c1c2c00fedfb85b88bfae8c"
+      "bytes": 42342,
+      "sha256": "30662ce175be202f9df4165276502f784c6d9aa18b2dd16e30970e7b3ca411a9"
     },
     {
       "path": "docs/BBTV-MCP操作说明.md",
@@ -940,6 +942,11 @@
       "path": "release-notes/0.2.9.md",
       "bytes": 4412,
       "sha256": "f5cbfc551e6636e60e8238a7767400aed4454942e344e6dd98338f64ad156a17"
+    },
+    {
+      "path": "release-notes/0.2.91.md",
+      "bytes": 143,
+      "sha256": "b40c6fa30ce8bb8bb74b157536a5da99599e52c2108148531a48be6ce2f531bd"
     },
     {
       "path": "skills/bbtv-canvas-mcp/SKILL.md",

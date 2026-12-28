@@ -5,7 +5,7 @@
 
 # BBTV 无限画布 · Windows 本地 AI 图片、视频与声音创作
 
-<a href="https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest"><img height="32" alt="版本 v0.2.9" src="https://img.shields.io/badge/版本-v0.2.9-2563eb?style=for-the-badge"></a>
+<a href="https://github.com/BBAIGC/BBTV-AI-Canvas/releases/latest"><img height="32" alt="版本 v0.2.91" src="https://img.shields.io/badge/版本-v0.2.91-2563eb?style=for-the-badge"></a>
 <a href="https://bbtv.ainivox.cn"><img height="32" alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078d4?style=for-the-badge"></a>
 <a href="#开始使用下载与安装"><img height="32" alt="本地永久免费" src="https://img.shields.io/badge/本地功能-永久免费-16a34a?style=for-the-badge"></a>
 <a href="#开始使用下载与安装"><img height="32" alt="无需购买 API" src="https://img.shields.io/badge/API-无需购买-0891b2?style=for-the-badge"></a>
@@ -23,7 +23,7 @@
 <a href="https://huggingface.co/numz/SeedVR2_comfyUI"><img height="32" alt="SeedVR2" src="https://img.shields.io/badge/SeedVR2-放大-278a6a?style=for-the-badge"></a>
 <a href="https://huggingface.co/Qwen"><img height="32" alt="Qwen 视觉" src="https://img.shields.io/badge/Qwen-视觉反推-615ced?style=for-the-badge"></a>
 
-[使用说明](#从参考素材到完整创作) · [下载安装](#开始使用下载与安装) · [模型下载](MODELS.md) · [智能体部署](#让智能体协助部署) · [版本清单](release-notes/0.2.9.md) · [Agent 控制](#agent-control)
+[使用说明](#从参考素材到完整创作) · [下载安装](#开始使用下载与安装) · [模型下载](MODELS.md) · [智能体部署](#让智能体协助部署) · [版本清单](release-notes/0.2.91.md) · [Agent 控制](#agent-control)
 
 </div>
 
@@ -99,6 +99,8 @@ BBTV 0.2.4 内测版 3 实机截图 · [声音克隆与音色库使用说明](ht
 2. **准备引擎与模型。** 打开[统一资源库](https://pan.baidu.com/s/1DNzXSlrRB0bNPPT78RdrRQ?pwd=rpmx)，提取码 **rpmx**；已有 ComfyUI 和匹配模型可直接复用。
 3. **连接本地引擎。** 在设置中选择引擎目录，并参考 [MODELS.md](MODELS.md) 核对所选模型的编码器、VAE 和其他依赖。
 4. **开始第一次创作。** 新建项目，导入参考图片，选择模型，输入要求并生成。
+
+[v0.2.91 更新内容](release-notes/0.2.91.md)
 
 [v0.2.9 更新内容](release-notes/0.2.9.md)
 
